@@ -12,5 +12,10 @@ served_with:
 - okro-soup
 - ogbono-soup
 - efo-riro
-images: []
+images:
+- file: eba-1.jpg
+  license: public-domain
+  kind: ai-generated
+  credit: mawy7
+  alt: A smooth yellow mound of eba on a dark speckled plate
 verified: false
