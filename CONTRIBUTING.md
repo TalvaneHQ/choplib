@@ -68,6 +68,21 @@ Records start as `verified: false`. If you know a dish well, check its name, oth
 description and photo, then open a pull request setting `verified: true` and say in the
 description what you checked.
 
+## For maintainers: accepting a photo
+
+Photos sent through the site's form arrive as issues titled "Photo: ...". To accept one:
+
+1. Open the issue and look at the image. Check that it shows the dish, that the licence and
+   kind are honest, and that it is not taken from a stock site or a restaurant.
+2. Add the `accept-photo` label.
+
+That is all. Within a few minutes the image is in the catalogue, the issue is closed with a
+thank-you, and the site and API show it. If something is wrong with the submission, the issue
+gets a comment saying what to fix and the label is removed.
+
+To turn a photo down, close the issue as "not planned" with a short reason. Closing an issue
+without the label adds nothing.
+
 ## Working on the code
 
 ```bash

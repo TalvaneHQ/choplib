@@ -50,6 +50,13 @@ These checks are tested against real attack samples in `tests/test_security.py`.
 - Pull requests, including from forks, run with **read-only** permissions and no secrets.
 - Publishing the API and the packages only happens from `main` or a version tag, after a
   maintainer has merged or tagged.
+- One workflow can write to `main` without a pull request: accepting a photo
+  (`accept-photo.yml`). It starts only when the `accept-photo` label is added to an issue, and
+  checks that the person who added it has write access. Opening or editing an issue starts
+  nothing. The issue text is passed to the script as data and never run. The script accepts
+  only an existing dish and one image uploaded to GitHub itself (no other site is fetched),
+  then runs every check on this page before anything is kept. Tested in
+  `tests/test_photo_issue.py`.
 - Package releases use **trusted publishing**: short-lived tokens issued per release, so
   there is no PyPI or npm password stored anywhere to steal. Releases also need a
   maintainer's approval in the `release` environment.
