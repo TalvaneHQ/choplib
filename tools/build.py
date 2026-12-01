@@ -151,7 +151,8 @@ def build(root: Path = ROOT) -> int:
     )
 
     (dist / ".nojekyll").write_text("", encoding="utf-8")
-    shutil.copy(root / "site" / "index.html", dist / "index.html")
+    # The site is static files only; copy it as it is next to the API.
+    shutil.copytree(root / "site", dist, dirs_exist_ok=True)
     print(f"Built {len(full)} foods into {dist.relative_to(root)}/ (base URL {base})")
     return 0
 
