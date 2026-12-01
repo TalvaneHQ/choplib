@@ -15,6 +15,6 @@
   "keywords": ["food", "menu", "nigeria", "ghana", "west-africa", "dataset"],
   "license": "MIT",
   "author": "Talvane",
-  "homepage": "https://github.com/talvane/choplib",
-  "repository": { "type": "git", "url": "git+https://github.com/talvane/choplib.git", "directory": "packages/js" }
+  "homepage": "https://github.com/TalvaneHQ/choplib",
+  "repository": { "type": "git", "url": "git+https://github.com/TalvaneHQ/choplib.git", "directory": "packages/js" }
 }

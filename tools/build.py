@@ -131,7 +131,7 @@ def build(root: Path = ROOT) -> int:
         "count": len(full),
         "data_license": "CC0-1.0",
         "image_license": "CC0-1.0 or public domain",
-        "homepage": "https://github.com/talvane/choplib",
+        "homepage": "https://github.com/TalvaneHQ/choplib",
     }
     _write_json(api / "meta.json", meta)
     _write_json(api / "categories.json", [{"slug": k, "name": v} for k, v in categories.items()])

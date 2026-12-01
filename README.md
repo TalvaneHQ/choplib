@@ -13,9 +13,9 @@ An open source project by **Talvane**. Data: CC0. Code: MIT.
 **Any app (React, mobile, anything that can fetch JSON)**
 
 ```
-GET https://talvane.github.io/choplib/api/v1/search-index.json   # for autocomplete
-GET https://talvane.github.io/choplib/api/v1/foods/amala.json    # one dish
-GET https://talvane.github.io/choplib/api/v1/foods.json          # everything
+GET https://talvanehq.github.io/choplib/api/v1/search-index.json   # for autocomplete
+GET https://talvanehq.github.io/choplib/api/v1/foods/amala.json    # one dish
+GET https://talvanehq.github.io/choplib/api/v1/foods.json          # everything
 ```
 
 The search index is small, so load it once, cache it and filter as the user types. No API key

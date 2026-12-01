@@ -21,8 +21,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/talvane/choplib"
-Issues = "https://github.com/talvane/choplib/issues"
+Homepage = "https://github.com/TalvaneHQ/choplib"
+Issues = "https://github.com/TalvaneHQ/choplib/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/choplib"]

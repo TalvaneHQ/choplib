@@ -66,7 +66,7 @@ These checks are tested against real attack samples in `tests/test_security.py`.
   require review from code owners, no force pushes.
 - Settings, Actions: "Require approval for all outside collaborators" for workflows from forks.
 - Environment `release`: required reviewers = core maintainers.
-- On PyPI and npm: configure trusted publishing for `talvane/choplib`, workflow `release.yml`,
+- On PyPI and npm: configure trusted publishing for `TalvaneHQ/choplib`, workflow `release.yml`,
   environment `release`.
 - Enable private vulnerability reporting, secret scanning and push protection.
 - Two-factor authentication required for everyone in the org.

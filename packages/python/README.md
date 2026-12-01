@@ -17,4 +17,4 @@ food.image.thumb if food.image else None
 The data is bundled. No network calls, no runtime dependencies.
 
 Data is CC0. Images are CC0 or public domain. Code is MIT.
-See https://github.com/talvane/choplib to contribute dishes and photos.
+See https://github.com/TalvaneHQ/choplib to contribute dishes and photos.
