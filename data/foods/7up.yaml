@@ -1,0 +1,10 @@
+name: 7Up
+category: soft-drink
+aliases:
+- name: Seven Up
+- name: 7 Up
+description: A clear lemon-lime fizzy drink.
+tags:
+- brand
+images: []
+verified: false

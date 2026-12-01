@@ -1,0 +1,12 @@
+name: Club Beer
+category: beer
+aliases:
+- name: Club
+eaten_in:
+- GH
+description: A lager beer brewed in Ghana.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

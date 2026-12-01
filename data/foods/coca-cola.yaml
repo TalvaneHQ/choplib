@@ -1,0 +1,10 @@
+name: Coca-Cola
+category: soft-drink
+aliases:
+- name: Coke
+- name: Coca Cola
+description: A cola soft drink.
+tags:
+- brand
+images: []
+verified: false

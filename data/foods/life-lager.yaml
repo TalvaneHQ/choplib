@@ -1,0 +1,13 @@
+name: Life Lager
+category: beer
+aliases:
+- name: Life
+- name: Life Continental
+eaten_in:
+- NG
+description: A lager beer brewed in Nigeria.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

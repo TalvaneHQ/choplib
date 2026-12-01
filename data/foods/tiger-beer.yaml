@@ -1,0 +1,10 @@
+name: Tiger Beer
+category: beer
+aliases:
+- name: Tiger
+description: A lager beer.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

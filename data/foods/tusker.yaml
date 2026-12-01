@@ -1,0 +1,14 @@
+name: Tusker
+category: beer
+aliases:
+- name: Tusker Lager
+eaten_in:
+- KE
+- TZ
+- UG
+description: A lager beer brewed in Kenya.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

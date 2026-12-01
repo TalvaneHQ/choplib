@@ -1,0 +1,9 @@
+name: Predator
+category: soft-drink
+aliases:
+- name: Predator energy drink
+description: An energy drink with caffeine.
+tags:
+- brand
+images: []
+verified: false

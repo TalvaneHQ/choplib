@@ -1,0 +1,11 @@
+name: Fearless
+category: soft-drink
+aliases:
+- name: Fearless energy drink
+eaten_in:
+- NG
+description: An energy drink with caffeine.
+tags:
+- brand
+images: []
+verified: false

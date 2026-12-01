@@ -1,0 +1,13 @@
+name: 33 Export
+category: beer
+aliases:
+- name: '33'
+eaten_in:
+- NG
+- CM
+description: A lager beer.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

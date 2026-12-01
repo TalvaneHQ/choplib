@@ -1,0 +1,12 @@
+name: Guinness
+category: beer
+aliases:
+- name: Guinness Stout
+- name: Guinness Foreign Extra Stout
+- name: Odeku
+description: A dark stout beer.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

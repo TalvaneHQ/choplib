@@ -73,6 +73,10 @@ place to look. Consequences:
   and the packages keep it in results for any country filter.
 - Drinks have their own categories: local drinks, soft drinks, hot drinks, cocktails, beer,
   wine and spirits.
+- Common drink brands (Coca-Cola, Star Lager, Hennessy) are records of their own, tagged
+  `brand`, next to the generic drink (Cola, Lager Beer). People search and build menus by
+  brand name. A brand record holds the name and a plain description only. Logos and
+  packaging artwork are trademarks: images for brand records need extra care.
 - International dishes carry a cuisine tag such as `italian` or `chinese` where one clearly
   applies.
 
@@ -81,5 +85,4 @@ place to look. Consequences:
 - The pull-request web form (approach C).
 - Server-side search, only if the catalogue outgrows client-side search.
 - Deeper coverage of each region. The scope is already worldwide (see below).
-- Branded drinks and packaged products. These belong in ShelfLib; ChopLib lists the generic
-  drink, such as cola or lager.
+- Packaged food products and barcodes. These belong in ShelfLib.

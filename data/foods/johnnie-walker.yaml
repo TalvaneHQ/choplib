@@ -1,0 +1,13 @@
+name: Johnnie Walker
+category: spirit
+aliases:
+- name: Johnnie Walker Black Label
+- name: Johnnie Walker Red Label
+- name: Black Label
+- name: Red Label
+description: A blended Scotch whisky.
+tags:
+- brand
+- alcoholic
+images: []
+verified: false

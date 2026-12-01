@@ -1,0 +1,9 @@
+name: Pepsi
+category: soft-drink
+aliases:
+- name: Pepsi Cola
+description: A cola soft drink.
+tags:
+- brand
+images: []
+verified: false

@@ -83,7 +83,7 @@ Security model and reporting: [SECURITY.md](SECURITY.md). Design: [docs/design.m
 
 ## Status
 
-v0.1: 439 dishes and drinks. Nigeria and Ghana are covered most deeply, with a first set from
+v0.1: 521 dishes and drinks, including common drink brands. Nigeria and Ghana are covered most deeply, with a first set from
 the rest of Africa, international staples and drinks. All are waiting for photos and for people
 who know each one to verify them.
 

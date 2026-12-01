@@ -1,0 +1,9 @@
+name: Monster Energy
+category: soft-drink
+aliases:
+- name: Monster
+description: A fizzy energy drink with caffeine.
+tags:
+- brand
+images: []
+verified: false
