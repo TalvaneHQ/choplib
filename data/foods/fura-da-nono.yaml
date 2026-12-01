@@ -1,0 +1,14 @@
+name: Fura da Nono
+category: drink
+aliases:
+- name: Fura
+eaten_in:
+- NG
+- NE
+description: Spiced millet dough balls mashed into fermented cow milk.
+main_ingredients:
+- millet
+- fermented milk
+- ginger
+images: []
+verified: false

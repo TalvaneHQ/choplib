@@ -1,0 +1,17 @@
+name: Ayamase
+category: stew
+aliases:
+- name: Ofada stew
+- name: Designer stew
+eaten_in:
+- NG
+description: A green pepper stew cooked in bleached palm oil with locust beans and assorted meat.
+main_ingredients:
+- green pepper
+- palm oil
+- locust beans
+- assorted meat
+served_with:
+- ofada-rice
+images: []
+verified: false

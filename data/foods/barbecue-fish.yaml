@@ -1,0 +1,20 @@
+name: Barbecue Fish
+category: protein
+aliases:
+- name: Grilled fish
+- name: Grilled catfish
+- name: Barbecue catfish
+eaten_in:
+- NG
+description: A whole fish, often catfish or croaker, marinated in pepper sauce and grilled over charcoal.
+main_ingredients:
+- fish
+- pepper
+- onion
+served_with:
+- fried-plantain
+- fried-yam
+tags:
+- bar-food
+images: []
+verified: false

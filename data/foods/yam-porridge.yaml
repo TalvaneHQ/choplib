@@ -1,0 +1,15 @@
+name: Yam Porridge
+category: porridge
+aliases:
+- name: Asaro
+  language: Yoruba
+- name: Yam pottage
+eaten_in:
+- NG
+description: Yam cooked soft in a pepper and palm oil sauce.
+main_ingredients:
+- yam
+- palm oil
+- pepper
+images: []
+verified: false

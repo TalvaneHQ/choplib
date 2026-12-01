@@ -1,0 +1,12 @@
+name: Cow Leg
+category: protein
+aliases:
+- name: Bokoto
+- name: Cow foot
+eaten_in:
+- NG
+description: Cow foot cooked slowly until soft and gelatinous, served in soup, stew or pepper soup.
+main_ingredients:
+- cow foot
+images: []
+verified: false

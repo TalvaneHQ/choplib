@@ -1,0 +1,15 @@
+name: Tuwo Shinkafa
+category: swallow
+aliases:
+- name: Tuwo
+  language: Hausa
+eaten_in:
+- NG
+- NE
+description: A soft swallow made from short-grain rice cooked until it can be shaped.
+main_ingredients:
+- rice
+served_with:
+- miyan-kuka
+images: []
+verified: false

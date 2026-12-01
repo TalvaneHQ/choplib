@@ -1,0 +1,16 @@
+name: Adalu
+category: beans
+aliases:
+- name: Beans and corn
+eaten_in:
+- NG
+description: Beans and sweet corn cooked together in a palm oil pepper sauce.
+main_ingredients:
+- beans
+- sweet corn
+- palm oil
+- pepper
+served_with:
+- fried-plantain
+images: []
+verified: false

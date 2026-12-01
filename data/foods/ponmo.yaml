@@ -1,0 +1,13 @@
+name: Ponmo
+category: protein
+aliases:
+- name: Kpomo
+- name: Cow skin
+- name: Kanda
+eaten_in:
+- NG
+description: Cow skin cooked until soft, served in stew, soup or pepper sauce.
+main_ingredients:
+- cow skin
+images: []
+verified: false

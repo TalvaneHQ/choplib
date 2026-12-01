@@ -1,0 +1,13 @@
+name: Ofada Rice
+category: rice
+aliases:
+- name: Ofada
+eaten_in:
+- NG
+description: Unpolished local rice with a distinctive aroma, traditionally served on leaves.
+main_ingredients:
+- ofada rice
+served_with:
+- ayamase
+images: []
+verified: false

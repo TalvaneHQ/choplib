@@ -1,0 +1,15 @@
+name: Gbegiri
+category: soup
+aliases:
+- name: Bean soup
+eaten_in:
+- NG
+description: A smooth soup made from peeled, mashed beans.
+main_ingredients:
+- beans
+- palm oil
+served_with:
+- amala
+- ewedu
+images: []
+verified: false

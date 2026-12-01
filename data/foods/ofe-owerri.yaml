@@ -1,0 +1,19 @@
+name: Ofe Owerri
+category: soup
+aliases:
+- name: Owerri soup
+eaten_in:
+- NG
+description: A generous soup from Owerri made with ugu and okazi leaves, cocoyam, assorted meat and stockfish.
+main_ingredients:
+- ugu leaves
+- okazi leaves
+- cocoyam
+- assorted meat
+- stockfish
+served_with:
+- fufu
+- pounded-yam
+- eba
+images: []
+verified: false

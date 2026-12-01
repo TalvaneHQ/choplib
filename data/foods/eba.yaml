@@ -1,0 +1,16 @@
+name: Eba
+category: swallow
+aliases:
+- name: Garri
+eaten_in:
+- NG
+description: A firm swallow made by stirring garri (processed cassava) into hot water.
+main_ingredients:
+- garri
+served_with:
+- egusi-soup
+- okro-soup
+- ogbono-soup
+- efo-riro
+images: []
+verified: false

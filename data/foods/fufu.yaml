@@ -1,0 +1,24 @@
+name: Fufu
+category: swallow
+aliases:
+- name: Akpu
+  language: Igbo
+- name: Foufou
+eaten_in:
+- GH
+- NG
+- CI
+- CM
+- TG
+description: A soft swallow. In Ghana it is pounded cassava and plantain; in Nigeria it is usually fermented
+  cassava.
+main_ingredients:
+- cassava
+- plantain
+served_with:
+- light-soup
+- groundnut-soup
+- palm-nut-soup
+- egusi-soup
+images: []
+verified: false

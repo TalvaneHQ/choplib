@@ -1,0 +1,20 @@
+name: Nsala Soup
+category: soup
+aliases:
+- name: White soup
+- name: Ofe nsala
+  language: Igbo
+eaten_in:
+- NG
+description: A light, peppery soup made without palm oil, thickened with yam and usually cooked with fresh
+  catfish.
+main_ingredients:
+- catfish
+- yam
+- utazi leaves
+- pepper
+served_with:
+- pounded-yam
+- fufu
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Pepper Soup
+category: soup
+aliases:
+- name: Goat meat pepper soup
+- name: Catfish pepper soup
+eaten_in:
+- NG
+description: A light, very spicy broth made with meat or fish and aromatic spices.
+main_ingredients:
+- meat or fish
+- pepper
+- pepper soup spice
+images: []
+verified: false

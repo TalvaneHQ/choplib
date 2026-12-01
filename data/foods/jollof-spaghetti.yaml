@@ -1,0 +1,17 @@
+name: Jollof Spaghetti
+category: pasta
+aliases:
+- name: Spaghetti jollof
+eaten_in:
+- NG
+description: Spaghetti cooked in a jollof-style tomato and pepper sauce.
+main_ingredients:
+- spaghetti
+- tomato
+- pepper
+- onion
+served_with:
+- fried-plantain
+- peppered-chicken
+images: []
+verified: false

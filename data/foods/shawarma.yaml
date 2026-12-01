@@ -1,0 +1,14 @@
+name: Shawarma
+category: street-food
+eaten_in:
+- NG
+- GH
+description: Grilled chicken or beef wrapped in flatbread with cabbage, carrot and a creamy sauce, often
+  with a sausage.
+main_ingredients:
+- flatbread
+- chicken
+- cabbage
+- mayonnaise
+images: []
+verified: false

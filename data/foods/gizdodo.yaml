@@ -1,0 +1,19 @@
+name: Gizdodo
+category: protein
+aliases:
+- name: Gizzard and plantain
+eaten_in:
+- NG
+description: Fried gizzard and fried ripe plantain tossed together in a pepper sauce.
+main_ingredients:
+- chicken gizzard
+- plantain
+- pepper
+- onion
+served_with:
+- jollof-rice
+- fried-rice
+tags:
+- party-food
+images: []
+verified: false

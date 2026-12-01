@@ -1,0 +1,13 @@
+name: Ampesi
+category: side
+eaten_in:
+- GH
+description: Boiled yam, plantain or cocoyam served whole.
+main_ingredients:
+- yam
+- plantain
+- cocoyam
+served_with:
+- kontomire-stew
+images: []
+verified: false

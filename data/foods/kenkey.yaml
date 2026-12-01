@@ -1,0 +1,18 @@
+name: Kenkey
+category: swallow
+aliases:
+- name: Komi
+  language: Ga
+- name: Dokon
+  language: Fante
+eaten_in:
+- GH
+description: Fermented corn dough wrapped in corn husks or plantain leaves and steamed.
+main_ingredients:
+- fermented corn dough
+served_with:
+- shito
+tags:
+- street-food
+images: []
+verified: false

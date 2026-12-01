@@ -1,0 +1,12 @@
+name: Kokonte
+category: swallow
+eaten_in:
+- GH
+description: A brownish swallow made from dried cassava flour.
+main_ingredients:
+- dried cassava flour
+served_with:
+- groundnut-soup
+- palm-nut-soup
+images: []
+verified: false

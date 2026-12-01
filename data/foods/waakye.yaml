@@ -1,0 +1,18 @@
+name: Waakye
+category: rice
+eaten_in:
+- GH
+description: Rice and beans cooked together with dried sorghum leaves, which give it a deep reddish-brown
+  colour.
+main_ingredients:
+- rice
+- black-eyed beans
+- sorghum leaves
+served_with:
+- shito
+- tomato-stew
+tags:
+- breakfast
+- street-food
+images: []
+verified: false

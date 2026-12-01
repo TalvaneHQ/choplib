@@ -1,0 +1,13 @@
+name: Kokoro
+category: snack
+eaten_in:
+- NG
+description: Crunchy fried sticks of corn flour, a popular snack from south-west Nigeria.
+main_ingredients:
+- corn flour
+- sugar
+- oil
+tags:
+- street-food
+images: []
+verified: false

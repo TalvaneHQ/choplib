@@ -1,0 +1,15 @@
+name: Miyan Kuka
+category: soup
+aliases:
+- name: Baobab leaf soup
+eaten_in:
+- NG
+- NE
+description: A soup made from dried, powdered baobab leaves.
+main_ingredients:
+- baobab leaves
+- dried fish
+served_with:
+- tuwo-shinkafa
+images: []
+verified: false

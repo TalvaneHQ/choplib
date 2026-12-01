@@ -1,0 +1,20 @@
+name: Masa
+category: snack
+aliases:
+- name: Waina
+- name: Rice cakes
+eaten_in:
+- NG
+- NE
+description: Round, slightly sour cakes of fermented rice batter cooked in a special pan.
+main_ingredients:
+- rice
+- yeast
+- sugar
+served_with:
+- miyan-taushe
+- suya
+tags:
+- breakfast
+images: []
+verified: false

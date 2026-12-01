@@ -1,0 +1,16 @@
+name: Ogi
+category: breakfast
+aliases:
+- name: Pap
+- name: Akamu
+  language: Igbo
+eaten_in:
+- NG
+description: A smooth porridge made from fermented corn, millet or sorghum.
+main_ingredients:
+- fermented corn
+served_with:
+- akara
+- moi-moi
+images: []
+verified: false

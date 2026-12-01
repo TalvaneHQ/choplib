@@ -1,0 +1,15 @@
+name: Banku
+category: swallow
+eaten_in:
+- GH
+- TG
+description: A slightly sour swallow made from fermented corn and cassava dough, cooked and stirred until
+  smooth.
+main_ingredients:
+- fermented corn dough
+- cassava dough
+served_with:
+- okro-soup
+- shito
+images: []
+verified: false

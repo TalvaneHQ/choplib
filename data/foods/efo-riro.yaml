@@ -1,0 +1,18 @@
+name: Efo Riro
+category: soup
+aliases:
+- name: Vegetable soup
+eaten_in:
+- NG
+description: A rich vegetable soup of spinach cooked in a pepper and palm oil base.
+main_ingredients:
+- spinach
+- palm oil
+- pepper
+- locust beans
+served_with:
+- amala
+- pounded-yam
+- eba
+images: []
+verified: false

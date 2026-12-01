@@ -1,0 +1,20 @@
+name: Groundnut Soup
+category: soup
+aliases:
+- name: Nkatenkwan
+  language: Twi
+- name: Peanut soup
+eaten_in:
+- GH
+- NG
+description: A creamy soup made with peanut paste, tomatoes and meat or fish.
+main_ingredients:
+- groundnut paste
+- tomato
+- pepper
+served_with:
+- fufu
+- omo-tuo
+- kokonte
+images: []
+verified: false

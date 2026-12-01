@@ -1,0 +1,16 @@
+name: Kontomire Stew
+category: stew
+aliases:
+- name: Kontomire
+- name: Palava sauce
+eaten_in:
+- GH
+description: A stew of cocoyam leaves cooked with palm oil and often ground melon seeds.
+main_ingredients:
+- cocoyam leaves
+- palm oil
+- melon seeds
+served_with:
+- ampesi
+images: []
+verified: false

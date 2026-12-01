@@ -1,0 +1,13 @@
+name: Rice and Beans
+category: rice
+eaten_in:
+- NG
+description: Rice and beans boiled together and served with stew.
+main_ingredients:
+- rice
+- beans
+served_with:
+- tomato-stew
+- fried-plantain
+images: []
+verified: false

@@ -1,0 +1,24 @@
+name: Akara
+category: snack
+aliases:
+- name: Koose
+- name: Kosai
+  language: Hausa
+- name: Bean cakes
+eaten_in:
+- NG
+- GH
+- BJ
+description: Deep-fried fritters made from blended beans and peppers.
+main_ingredients:
+- beans
+- pepper
+- onion
+- oil
+served_with:
+- ogi
+- hausa-koko
+tags:
+- breakfast
+images: []
+verified: false

@@ -1,0 +1,19 @@
+name: Native Rice
+category: rice
+aliases:
+- name: Palm oil rice
+- name: Iwuk edesi
+  language: Efik
+eaten_in:
+- NG
+description: Rice cooked in palm oil with smoked fish, crayfish, locust beans and scent leaves.
+main_ingredients:
+- rice
+- palm oil
+- smoked fish
+- crayfish
+- locust beans
+served_with:
+- fried-plantain
+images: []
+verified: false

@@ -1,0 +1,19 @@
+name: Fried Rice
+category: rice
+eaten_in:
+- NG
+- GH
+description: Rice stir-fried with mixed vegetables, curry and thyme. Often served alongside jollof at
+  parties.
+main_ingredients:
+- rice
+- carrot
+- green beans
+- sweet corn
+- curry powder
+served_with:
+- fried-plantain
+tags:
+- party-food
+images: []
+verified: false

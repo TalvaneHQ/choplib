@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChopLib API</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; color: #222; }
+  code { background: #f3f0ea; padding: .1rem .3rem; border-radius: 4px; }
+  h1 { margin-bottom: 0; } p.sub { margin-top: .2rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>ChopLib</h1>
+<p class="sub">An open catalogue of local dishes, with names and freely reusable images. An open source project by Talvane.</p>
+<h2>Endpoints</h2>
+<ul>
+  <li><code>api/v1/search-index.json</code>: everything an autocomplete needs</li>
+  <li><code>api/v1/foods.json</code>: every dish in full</li>
+  <li><code>api/v1/foods/&lt;slug&gt;.json</code>: one dish, e.g. <a href="api/v1/foods/amala.json">amala</a></li>
+  <li><code>api/v1/categories.json</code></li>
+  <li><code>api/v1/meta.json</code>: version, count, licence</li>
+</ul>
+<h2>Packages</h2>
+<p><code>pip install choplib</code> and <code>npm install choplib</code></p>
+<p>Data: CC0. Images: CC0 or public domain. Contribute on <a href="https://github.com/talvane/choplib">GitHub</a>.</p>
+</body>
+</html>

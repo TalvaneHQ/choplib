@@ -1,0 +1,17 @@
+name: Peppered Beef
+category: protein
+aliases:
+- name: Fried beef
+- name: Peppered meat
+eaten_in:
+- NG
+description: Boiled and fried beef tossed in a spicy pepper sauce.
+main_ingredients:
+- beef
+- pepper
+- onion
+served_with:
+- jollof-rice
+- white-rice
+images: []
+verified: false

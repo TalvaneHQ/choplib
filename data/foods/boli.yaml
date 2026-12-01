@@ -1,0 +1,11 @@
+name: Boli
+category: street-food
+aliases:
+- name: Roasted plantain
+eaten_in:
+- NG
+description: Ripe plantain roasted over open fire, usually with groundnuts or fish.
+main_ingredients:
+- ripe plantain
+images: []
+verified: false

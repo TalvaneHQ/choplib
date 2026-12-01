@@ -1,0 +1,23 @@
+name: Egusi Soup
+category: soup
+aliases:
+- name: Ofe egusi
+  language: Igbo
+- name: Obe egusi
+  language: Yoruba
+- name: Agushi
+eaten_in:
+- NG
+- GH
+description: A thick soup made with ground melon seeds, leafy greens and palm oil.
+main_ingredients:
+- melon seeds
+- palm oil
+- leafy greens
+- pepper
+served_with:
+- pounded-yam
+- eba
+- fufu
+images: []
+verified: false

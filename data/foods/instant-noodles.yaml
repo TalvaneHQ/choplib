@@ -1,0 +1,23 @@
+name: Instant Noodles
+category: pasta
+aliases:
+- name: Noodles
+- name: Indomie
+- name: Noodles and egg
+eaten_in:
+- NG
+- GH
+description: Instant noodles stir-cooked with pepper, onion and vegetables, usually topped with a fried
+  egg.
+main_ingredients:
+- instant noodles
+- egg
+- pepper
+- onion
+served_with:
+- fried-plantain
+tags:
+- breakfast
+- street-food
+images: []
+verified: false

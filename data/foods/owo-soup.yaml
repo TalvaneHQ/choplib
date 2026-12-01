@@ -1,0 +1,19 @@
+name: Owo Soup
+category: soup
+aliases:
+- name: Owho
+  language: Urhobo
+eaten_in:
+- NG
+description: A thick yellow soup from the Niger Delta made with palm oil and potash, with fish or meat.
+main_ingredients:
+- palm oil
+- potash
+- fish
+- meat
+served_with:
+- starch
+- boiled-yam
+- boiled-plantain
+images: []
+verified: false

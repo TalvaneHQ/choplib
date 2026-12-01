@@ -1,0 +1,17 @@
+name: Agidi
+category: side
+aliases:
+- name: Eko
+  language: Yoruba
+- name: Corn pudding
+eaten_in:
+- NG
+description: A firm, smooth pudding of set corn starch, served cold in leaf wraps.
+main_ingredients:
+- corn starch
+served_with:
+- pepper-soup
+- akara
+- moi-moi
+images: []
+verified: false

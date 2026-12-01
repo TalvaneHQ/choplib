@@ -1,0 +1,14 @@
+name: Fried Fish
+category: protein
+eaten_in:
+- NG
+- GH
+description: Whole fish or fish steaks, seasoned and deep-fried, often finished in pepper sauce.
+main_ingredients:
+- fish
+- oil
+served_with:
+- white-rice
+- jollof-rice
+images: []
+verified: false

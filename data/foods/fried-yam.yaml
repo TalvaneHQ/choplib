@@ -1,0 +1,21 @@
+name: Fried Yam
+category: side
+aliases:
+- name: Dundun
+  language: Yoruba
+- name: Yam chips
+eaten_in:
+- NG
+- GH
+description: Thick pieces of yam deep-fried until crisp outside and soft inside.
+main_ingredients:
+- yam
+- oil
+served_with:
+- ata-dindin
+- egg-sauce
+- peppered-gizzard
+tags:
+- street-food
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Meat Pie
+category: snack
+eaten_in:
+- NG
+- GH
+description: A baked pastry filled with minced beef, potato and carrot.
+main_ingredients:
+- flour
+- minced beef
+- potato
+- carrot
+images: []
+verified: false

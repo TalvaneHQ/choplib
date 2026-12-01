@@ -1,0 +1,17 @@
+name: Yamarita
+category: side
+aliases:
+- name: Egg-coated yam
+eaten_in:
+- NG
+description: Boiled yam dipped in seasoned egg and flour, then fried until golden.
+main_ingredients:
+- yam
+- egg
+- flour
+- oil
+served_with:
+- ata-dindin
+- egg-sauce
+images: []
+verified: false

@@ -1,0 +1,16 @@
+name: Tuwo Masara
+category: swallow
+aliases:
+- name: Corn flour swallow
+eaten_in:
+- NG
+- NE
+description: A firm swallow made from maize flour, common in northern Nigeria.
+main_ingredients:
+- maize flour
+served_with:
+- miyan-kuka
+- miyan-taushe
+- okro-soup
+images: []
+verified: false

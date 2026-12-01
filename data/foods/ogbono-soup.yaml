@@ -1,0 +1,19 @@
+name: Ogbono Soup
+category: soup
+aliases:
+- name: Ofe ogbono
+  language: Igbo
+- name: Draw soup
+eaten_in:
+- NG
+description: A thick, slippery soup made from ground wild mango seeds.
+main_ingredients:
+- ogbono seeds
+- palm oil
+- pepper
+served_with:
+- eba
+- pounded-yam
+- fufu
+images: []
+verified: false

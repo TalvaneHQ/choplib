@@ -1,0 +1,14 @@
+name: Chapman
+category: drink
+eaten_in:
+- NG
+description: A red fruity drink mixed from orange and lemon-lime sodas, grenadine and bitters, served
+  over ice with cucumber and citrus slices.
+main_ingredients:
+- orange soda
+- lemon-lime soda
+- grenadine
+- bitters
+- cucumber
+images: []
+verified: false

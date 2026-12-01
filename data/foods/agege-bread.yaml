@@ -1,0 +1,17 @@
+name: Agege Bread
+category: breakfast
+eaten_in:
+- NG
+description: A soft, dense and slightly sweet white loaf that started in the Agege area of Lagos.
+main_ingredients:
+- flour
+- sugar
+- yeast
+served_with:
+- ewa-agoyin
+- akara
+- egg-sauce
+tags:
+- street-food
+images: []
+verified: false

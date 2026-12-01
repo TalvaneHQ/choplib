@@ -1,0 +1,15 @@
+name: Roasted Yam
+category: street-food
+aliases:
+- name: Roast yam
+eaten_in:
+- NG
+description: Yam roasted over charcoal and eaten with a palm oil pepper sauce.
+main_ingredients:
+- yam
+- palm oil
+- pepper
+served_with:
+- ata-dindin
+images: []
+verified: false

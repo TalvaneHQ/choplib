@@ -1,0 +1,18 @@
+name: Ata Dindin
+category: condiment
+aliases:
+- name: Fried pepper sauce
+- name: Ata din din
+eaten_in:
+- NG
+description: A thick sauce of coarsely blended peppers and onions fried in oil.
+main_ingredients:
+- pepper
+- onion
+- oil
+served_with:
+- fried-yam
+- boiled-yam
+- ekuru
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Afang Soup
+category: soup
+eaten_in:
+- NG
+description: A vegetable soup made with afang leaves and waterleaf.
+main_ingredients:
+- afang leaves
+- waterleaf
+- palm oil
+served_with:
+- pounded-yam
+- eba
+- fufu
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Boiled Plantain
+category: side
+eaten_in:
+- NG
+description: Ripe or unripe plantain boiled until tender, eaten with sauce or stew.
+main_ingredients:
+- plantain
+served_with:
+- garden-egg-sauce
+- egg-sauce
+- owo-soup
+images: []
+verified: false

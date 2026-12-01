@@ -1,0 +1,20 @@
+name: Egg Sauce
+category: stew
+aliases:
+- name: Egg stew
+eaten_in:
+- NG
+description: Eggs scrambled into a sauce of tomato, pepper and onion.
+main_ingredients:
+- egg
+- tomato
+- pepper
+- onion
+served_with:
+- boiled-yam
+- agege-bread
+- boiled-plantain
+tags:
+- breakfast
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Omo Tuo
+category: rice
+aliases:
+- name: Rice balls
+eaten_in:
+- GH
+description: Soft-cooked rice pressed into balls and eaten like a swallow with soup.
+main_ingredients:
+- rice
+served_with:
+- groundnut-soup
+- palm-nut-soup
+images: []
+verified: false

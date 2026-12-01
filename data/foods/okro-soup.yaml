@@ -1,0 +1,17 @@
+name: Okro Soup
+category: soup
+aliases:
+- name: Okra soup
+eaten_in:
+- NG
+- GH
+description: A soup made with chopped okra, which gives it a slippery texture.
+main_ingredients:
+- okra
+- pepper
+served_with:
+- banku
+- eba
+- fufu
+images: []
+verified: false

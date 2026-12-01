@@ -1,0 +1,14 @@
+name: Ekuru
+category: beans
+aliases:
+- name: White moi moi
+eaten_in:
+- NG
+description: A plain steamed pudding of peeled beans, crumbled and eaten with a fried pepper sauce.
+main_ingredients:
+- beans
+served_with:
+- ata-dindin
+- ogi
+images: []
+verified: false

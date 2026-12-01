@@ -1,0 +1,14 @@
+name: Peppered Chicken
+category: protein
+eaten_in:
+- NG
+description: Fried or grilled chicken coated in a spicy pepper sauce.
+main_ingredients:
+- chicken
+- pepper
+- onion
+served_with:
+- jollof-rice
+- fried-rice
+images: []
+verified: false

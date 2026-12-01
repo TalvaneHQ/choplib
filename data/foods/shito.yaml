@@ -1,0 +1,14 @@
+name: Shito
+category: condiment
+aliases:
+- name: Black pepper sauce
+eaten_in:
+- GH
+description: A dark, spicy pepper sauce made with dried fish and shrimp fried in oil.
+main_ingredients:
+- pepper
+- dried fish
+- dried shrimp
+- oil
+images: []
+verified: false

@@ -1,0 +1,19 @@
+name: Puff Puff
+category: snack
+aliases:
+- name: Bofrot
+- name: Togbei
+eaten_in:
+- NG
+- GH
+- CM
+description: Sweet, fluffy fried dough balls.
+main_ingredients:
+- flour
+- sugar
+- yeast
+- oil
+tags:
+- party-food
+images: []
+verified: false

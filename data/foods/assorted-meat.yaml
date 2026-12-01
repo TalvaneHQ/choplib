@@ -1,0 +1,15 @@
+name: Assorted Meat
+category: protein
+aliases:
+- name: Orisirisi
+  language: Yoruba
+eaten_in:
+- NG
+description: A mix of beef and offal such as tripe, cow skin and liver, served in soup or stew.
+main_ingredients:
+- beef
+- beef tripe
+- cow skin
+- liver
+images: []
+verified: false

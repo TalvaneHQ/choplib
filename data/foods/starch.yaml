@@ -1,0 +1,16 @@
+name: Starch
+category: swallow
+aliases:
+- name: Usi
+  language: Urhobo
+eaten_in:
+- NG
+description: A stretchy, golden swallow made from cassava starch cooked with palm oil. A Niger Delta staple.
+main_ingredients:
+- cassava starch
+- palm oil
+served_with:
+- palm-nut-soup
+- owo-soup
+images: []
+verified: false

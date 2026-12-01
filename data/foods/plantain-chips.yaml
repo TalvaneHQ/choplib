@@ -1,0 +1,17 @@
+name: Plantain Chips
+category: snack
+aliases:
+- name: Ipekere
+  language: Yoruba
+- name: Kpekere
+eaten_in:
+- NG
+- GH
+description: Thin slices of plantain fried until crisp, sold salted or spiced.
+main_ingredients:
+- plantain
+- oil
+tags:
+- street-food
+images: []
+verified: false

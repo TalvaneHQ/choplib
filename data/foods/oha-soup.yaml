@@ -1,0 +1,21 @@
+name: Oha Soup
+category: soup
+aliases:
+- name: Ofe oha
+  language: Igbo
+- name: Ora soup
+eaten_in:
+- NG
+description: A soup of tender oha leaves thickened with cocoyam, cooked with palm oil, meat and stockfish.
+main_ingredients:
+- oha leaves
+- cocoyam
+- palm oil
+- meat
+- stockfish
+served_with:
+- fufu
+- pounded-yam
+- eba
+images: []
+verified: false

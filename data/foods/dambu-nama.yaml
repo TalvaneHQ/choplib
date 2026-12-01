@@ -1,0 +1,14 @@
+name: Dambu Nama
+category: snack
+aliases:
+- name: Beef floss
+- name: Shredded beef
+eaten_in:
+- NG
+description: Beef cooked, pounded into fine shreds and fried dry with spices.
+main_ingredients:
+- beef
+- pepper
+- onion
+images: []
+verified: false

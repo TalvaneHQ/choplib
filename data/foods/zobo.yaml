@@ -1,0 +1,16 @@
+name: Zobo
+category: drink
+aliases:
+- name: Sobolo
+- name: Bissap
+  language: Wolof
+eaten_in:
+- NG
+- GH
+- SN
+description: A deep red drink made from dried hibiscus petals, often spiced with ginger.
+main_ingredients:
+- hibiscus
+- ginger
+images: []
+verified: false

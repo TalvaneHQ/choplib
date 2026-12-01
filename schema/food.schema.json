@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://choplib.dev/schema/food.schema.json",
+  "title": "ChopLib food record",
+  "description": "One dish. Stored as data/foods/<slug>.yaml. The slug comes from the file name, never from the file contents.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "category"],
+  "properties": {
+    "name": {
+      "description": "Most common name, in plain text.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "category": {
+      "description": "Must be one of the keys in data/categories.yaml.",
+      "type": "string",
+      "pattern": "^[a-z]+(-[a-z]+)*$",
+      "maxLength": 40
+    },
+    "aliases": {
+      "description": "Other names people use, so search works for everyone.",
+      "type": "array",
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "language": { "type": "string", "minLength": 2, "maxLength": 40 }
+        }
+      }
+    },
+    "eaten_in": {
+      "description": "ISO 3166-1 alpha-2 country codes where the dish is commonly eaten. Not a claim about origin.",
+      "type": "array",
+      "maxItems": 30,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[A-Z]{2}$" }
+    },
+    "description": {
+      "description": "One or two plain-text sentences. No HTML or Markdown.",
+      "type": "string",
+      "maxLength": 400
+    },
+    "main_ingredients": {
+      "type": "array",
+      "maxItems": 15,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2, "maxLength": 40 }
+    },
+    "served_with": {
+      "description": "Slugs of other ChopLib dishes this is commonly eaten with.",
+      "type": "array",
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60 }
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 30 }
+    },
+    "images": {
+      "description": "Image files live in data/images/<slug>/. The first image is the main one.",
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file", "license", "kind", "credit"],
+        "properties": {
+          "file": {
+            "description": "File name only, inside data/images/<slug>/.",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\.(jpg|jpeg|png|webp)$",
+            "maxLength": 80
+          },
+          "license": {
+            "description": "ChopLib only accepts images anyone can reuse without conditions.",
+            "enum": ["CC0-1.0", "public-domain"]
+          },
+          "kind": {
+            "description": "photo = a real photo; illustration = drawn; ai-generated = made by an AI model.",
+            "enum": ["photo", "illustration", "ai-generated"]
+          },
+          "credit": {
+            "description": "Who made it. Shown as a courtesy, not a legal requirement.",
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          },
+          "source_url": {
+            "description": "Where the image came from, if it was not made by the contributor.",
+            "type": "string",
+            "maxLength": 300
+          },
+          "alt": {
+            "description": "Short description for screen readers.",
+            "type": "string",
+            "maxLength": 160
+          }
+        }
+      }
+    },
+    "verified": {
+      "description": "True once a maintainer who knows the dish has checked the record.",
+      "type": "boolean"
+    }
+  }
+}

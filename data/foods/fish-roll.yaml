@@ -1,0 +1,10 @@
+name: Fish Roll
+category: snack
+eaten_in:
+- NG
+description: A deep-fried pastry roll filled with seasoned fish.
+main_ingredients:
+- flour
+- fish
+images: []
+verified: false

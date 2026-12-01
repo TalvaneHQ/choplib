@@ -1,0 +1,13 @@
+name: Red Red
+category: beans
+eaten_in:
+- GH
+description: Black-eyed beans stewed in palm oil with tomatoes and pepper.
+main_ingredients:
+- black-eyed beans
+- palm oil
+- tomato
+served_with:
+- fried-plantain
+images: []
+verified: false

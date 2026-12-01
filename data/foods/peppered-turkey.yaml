@@ -1,0 +1,14 @@
+name: Peppered Turkey
+category: protein
+eaten_in:
+- NG
+description: Fried turkey pieces coated in a spicy pepper sauce.
+main_ingredients:
+- turkey
+- pepper
+- onion
+served_with:
+- jollof-rice
+- fried-rice
+images: []
+verified: false

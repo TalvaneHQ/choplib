@@ -1,0 +1,16 @@
+name: Stick Meat
+category: protein
+aliases:
+- name: Beef skewers
+eaten_in:
+- NG
+description: Chunks of seasoned beef threaded on small skewers with peppers and onions.
+main_ingredients:
+- beef
+- pepper
+- onion
+tags:
+- party-food
+- small-chops
+images: []
+verified: false

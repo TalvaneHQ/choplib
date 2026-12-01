@@ -1,0 +1,17 @@
+name: Peppered Snail
+category: protein
+aliases:
+- name: Igbin
+  language: Yoruba
+- name: Congo meat
+eaten_in:
+- NG
+description: Giant land snails cooked until tender and tossed in a hot pepper sauce.
+main_ingredients:
+- snail
+- pepper
+- onion
+tags:
+- bar-food
+images: []
+verified: false

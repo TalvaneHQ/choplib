@@ -1,0 +1,23 @@
+name: Palm Wine
+category: drink
+aliases:
+- name: Emu
+  language: Yoruba
+- name: Nsafufuo
+  language: Twi
+eaten_in:
+- NG
+- GH
+- CM
+- BJ
+- TG
+description: The milky, lightly alcoholic sap of the palm tree, sweet when fresh and sharper as it ferments.
+main_ingredients:
+- palm sap
+served_with:
+- nkwobi
+- isi-ewu
+tags:
+- alcoholic
+images: []
+verified: false

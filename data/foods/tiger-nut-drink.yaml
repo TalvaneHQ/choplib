@@ -1,0 +1,16 @@
+name: Tiger Nut Drink
+category: drink
+aliases:
+- name: Kunu aya
+  language: Hausa
+- name: Tiger nut milk
+eaten_in:
+- NG
+- GH
+description: A sweet, creamy drink made from blended tiger nuts, often with dates and coconut.
+main_ingredients:
+- tiger nut
+- dates
+- coconut
+images: []
+verified: false

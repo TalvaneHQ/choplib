@@ -1,0 +1,17 @@
+name: Coleslaw
+category: salad
+eaten_in:
+- NG
+- GH
+description: Shredded cabbage and carrot dressed with salad cream or mayonnaise, a standard side for rice.
+main_ingredients:
+- cabbage
+- carrot
+- salad cream
+served_with:
+- jollof-rice
+- fried-rice
+tags:
+- party-food
+images: []
+verified: false

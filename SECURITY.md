@@ -1,0 +1,79 @@
+# Security
+
+ChopLib is used inside other people's apps, so one rule comes before everything else:
+**nothing in ChopLib should ever give anyone a way into an app that uses it.** This page
+explains how that rule is enforced and how to report a problem.
+
+## Reporting a vulnerability
+
+Please do not open a public issue. Use GitHub's private "Report a vulnerability" button on
+this repo (Security tab). We aim to reply within 3 working days.
+
+## Why ChopLib is low-risk to use
+
+- **It is data, not a service.** The API is static JSON files on a CDN. There are no logins,
+  no write endpoints, no cookies and no database to break into. Apps only ever read from it.
+- **The packages are inert.** `choplib` on PyPI and npm has zero runtime dependencies, no
+  install scripts, makes no network calls, and never evaluates data as code.
+- **Nothing a contributor sends is ever executed.** Data files are parsed with a safe YAML
+  loader that cannot create code objects, and refuses anchors (memory bombs) and duplicate keys.
+
+## What every contribution is checked for (`tools/validate.py`)
+
+Text fields (names, descriptions, aliases, credits):
+
+- No HTML: `<` and `>` are refused, as are HTML entities.
+- No script or data URLs (`javascript:`, `data:`, `vbscript:`).
+- No template syntax (`{{ }}`, `{% %}`, `${ }`) that a careless app might render.
+- No spreadsheet formulas (text starting with `=`, `+`, `-`, `@`), so exporting a menu to Excel
+  or Google Sheets cannot trigger a formula.
+- No invisible or direction-changing Unicode characters that make text look different from
+  what it is.
+- Strict shape: only known fields, with length limits on everything.
+
+Files and images:
+
+- Only `.yaml` files in `data/foods`, only real JPEG, PNG or WebP images (checked by their
+  actual bytes, not their name) in `data/images`. No SVG, no symlinks, no hidden files,
+  nothing else anywhere in `data/`.
+- File names are restricted to lowercase letters, digits and dashes, so no path tricks.
+- Size and pixel limits block oversized files and decompression bombs.
+- Every image must decode fully. During the build, every image is **re-drawn from its pixels
+  into a new WebP file**. Camera data, GPS location, comments, colour profiles and anything
+  hidden after the image data are all dropped.
+- `source_url` must be plain `https://` with no embedded username or password.
+
+These checks are tested against real attack samples in `tests/test_security.py`.
+
+## How the project itself is protected
+
+- Pull requests, including from forks, run with **read-only** permissions and no secrets.
+- Publishing the API and the packages only happens from `main` or a version tag, after a
+  maintainer has merged or tagged.
+- Package releases use **trusted publishing**: short-lived tokens issued per release, so
+  there is no PyPI or npm password stored anywhere to steal. Releases also need a
+  maintainer's approval in the `release` environment.
+- npm packages are published with provenance, so anyone can verify they were built from this
+  repo.
+- Every GitHub Action is pinned to an exact commit, and build tools are pinned with hashes.
+  Dependabot proposes updates weekly.
+- `CODEOWNERS` requires maintainer review for every change, and core-maintainer review for
+  tooling, CI and packages.
+
+## Repository settings to turn on (maintainers)
+
+- Branch protection on `main`: require pull requests, require the `Check` workflow to pass,
+  require review from code owners, no force pushes.
+- Settings, Actions: "Require approval for all outside collaborators" for workflows from forks.
+- Environment `release`: required reviewers = core maintainers.
+- On PyPI and npm: configure trusted publishing for `talvane/choplib`, workflow `release.yml`,
+  environment `release`.
+- Enable private vulnerability reporting, secret scanning and push protection.
+- Two-factor authentication required for everyone in the org.
+
+## Advice for apps using ChopLib
+
+ChopLib's checks are strong, but treat any outside data as untrusted. Use your framework's
+normal escaping when you display text (Django templates and React do this by default). Do not
+mark ChopLib text as "safe" or insert it with `innerHTML`. If you load images straight from
+our CDN, a normal `<img>` tag is all you need.

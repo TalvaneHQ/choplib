@@ -1,0 +1,22 @@
+name: Nigerian Salad
+category: salad
+aliases:
+- name: Mixed salad
+eaten_in:
+- NG
+description: A layered salad of lettuce, cabbage, carrot, tomato, boiled egg and baked beans with salad
+  cream.
+main_ingredients:
+- lettuce
+- cabbage
+- carrot
+- egg
+- baked beans
+- salad cream
+served_with:
+- jollof-rice
+- fried-rice
+tags:
+- party-food
+images: []
+verified: false

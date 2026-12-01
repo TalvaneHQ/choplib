@@ -1,0 +1,21 @@
+name: Beans Porridge
+category: beans
+aliases:
+- name: Ewa riro
+  language: Yoruba
+- name: Stewed beans
+- name: Beans pottage
+eaten_in:
+- NG
+description: Soft-cooked beans stewed with palm oil, pepper and onion.
+main_ingredients:
+- beans
+- palm oil
+- pepper
+- onion
+served_with:
+- fried-plantain
+- agege-bread
+- boiled-yam
+images: []
+verified: false

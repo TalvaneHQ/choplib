@@ -1,0 +1,15 @@
+name: Ewedu
+category: soup
+aliases:
+- name: Jute leaf soup
+eaten_in:
+- NG
+description: A light, slippery soup made from blended jute leaves.
+main_ingredients:
+- jute leaves
+- locust beans
+served_with:
+- amala
+- gbegiri
+images: []
+verified: false

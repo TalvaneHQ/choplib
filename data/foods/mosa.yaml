@@ -1,0 +1,16 @@
+name: Mosa
+category: snack
+aliases:
+- name: Plantain fritters
+- name: Plantain puffs
+eaten_in:
+- NG
+description: Small fritters made from mashed overripe plantain and flour.
+main_ingredients:
+- plantain
+- flour
+- oil
+tags:
+- small-chops
+images: []
+verified: false

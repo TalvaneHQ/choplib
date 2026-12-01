@@ -1,0 +1,21 @@
+name: Bitterleaf Soup
+category: soup
+aliases:
+- name: Ofe onugbu
+  language: Igbo
+- name: Onugbu soup
+eaten_in:
+- NG
+description: A rich soup of washed bitterleaf thickened with cocoyam, with meat, stockfish and palm oil.
+main_ingredients:
+- bitterleaf
+- cocoyam
+- palm oil
+- meat
+- stockfish
+served_with:
+- fufu
+- pounded-yam
+- eba
+images: []
+verified: false

@@ -1,0 +1,17 @@
+name: Buka Stew
+category: stew
+eaten_in:
+- NG
+description: A deep red pepper stew fried in palm oil and loaded with assorted meats, as served in local
+  canteens.
+main_ingredients:
+- pepper
+- tomato
+- palm oil
+- assorted meat
+served_with:
+- white-rice
+- amala
+- eba
+images: []
+verified: false

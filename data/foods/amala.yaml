@@ -1,0 +1,19 @@
+name: Amala
+category: swallow
+aliases:
+- name: Àmàlà
+  language: Yoruba
+- name: Amala isu
+- name: Elubo
+eaten_in:
+- NG
+description: A smooth, dark swallow made from yam flour. Also made from cassava flour or unripe plantain
+  flour.
+main_ingredients:
+- yam flour
+served_with:
+- ewedu
+- gbegiri
+- efo-riro
+images: []
+verified: false

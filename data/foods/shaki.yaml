@@ -1,0 +1,12 @@
+name: Shaki
+category: protein
+aliases:
+- name: Tripe
+- name: Saki
+eaten_in:
+- NG
+description: Beef tripe, boiled until tender and served in soups and stews.
+main_ingredients:
+- beef tripe
+images: []
+verified: false

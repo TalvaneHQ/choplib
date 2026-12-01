@@ -1,0 +1,12 @@
+name: Kunu
+category: drink
+aliases:
+- name: Kunun zaki
+eaten_in:
+- NG
+description: A drink made from millet or sorghum, often spiced with ginger.
+main_ingredients:
+- millet
+- ginger
+images: []
+verified: false

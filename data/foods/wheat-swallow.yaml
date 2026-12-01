@@ -1,0 +1,15 @@
+name: Wheat Swallow
+category: swallow
+aliases:
+- name: Wheat
+- name: Wheat meal
+eaten_in:
+- NG
+description: A light brown swallow made from whole wheat flour, often chosen as a lighter option.
+main_ingredients:
+- wheat flour
+served_with:
+- egusi-soup
+- ogbono-soup
+images: []
+verified: false

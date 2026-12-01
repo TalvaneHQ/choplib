@@ -1,0 +1,6 @@
+# Every change needs a maintainer's review. Tooling, CI and packages need a core maintainer.
+*                     @talvane/choplib-maintainers
+/tools/               @talvane/choplib-core
+/.github/             @talvane/choplib-core
+/packages/            @talvane/choplib-core
+/schema/              @talvane/choplib-core

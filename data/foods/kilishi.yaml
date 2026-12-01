@@ -1,0 +1,15 @@
+name: Kilishi
+category: snack
+aliases:
+- name: Spiced beef jerky
+eaten_in:
+- NG
+- NE
+- CM
+description: Thin sheets of beef dried in the sun, coated in a spicy groundnut paste and roasted.
+main_ingredients:
+- beef
+- groundnut
+- pepper
+images: []
+verified: false

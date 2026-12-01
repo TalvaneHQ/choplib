@@ -1,0 +1,17 @@
+name: Lafun
+category: swallow
+aliases:
+- name: White amala
+- name: Amala lafun
+eaten_in:
+- NG
+- BJ
+description: A white swallow made from fermented, dried cassava flour.
+main_ingredients:
+- cassava flour
+served_with:
+- ewedu
+- gbegiri
+- efo-riro
+images: []
+verified: false

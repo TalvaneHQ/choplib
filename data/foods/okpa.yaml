@@ -1,0 +1,17 @@
+name: Okpa
+category: street-food
+aliases:
+- name: Bambara nut pudding
+eaten_in:
+- NG
+description: A firm, yellow steamed pudding made from Bambara nut flour and palm oil.
+main_ingredients:
+- bambara nut flour
+- palm oil
+- pepper
+served_with:
+- ogi
+tags:
+- breakfast
+images: []
+verified: false

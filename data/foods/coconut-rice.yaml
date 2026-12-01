@@ -1,0 +1,16 @@
+name: Coconut Rice
+category: rice
+eaten_in:
+- NG
+- GH
+description: Rice cooked in coconut milk, often with vegetables, prawns or fish.
+main_ingredients:
+- rice
+- coconut milk
+- pepper
+- onion
+served_with:
+- fried-plantain
+- peppered-chicken
+images: []
+verified: false

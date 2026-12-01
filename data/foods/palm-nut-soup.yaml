@@ -1,0 +1,22 @@
+name: Palm Nut Soup
+category: soup
+aliases:
+- name: Abenkwan
+  language: Twi
+- name: Ofe akwu
+  language: Igbo
+- name: Banga soup
+eaten_in:
+- GH
+- NG
+description: A soup made from the pulp of palm fruit, rich and deep red.
+main_ingredients:
+- palm fruit
+- pepper
+- onion
+served_with:
+- fufu
+- omo-tuo
+- kokonte
+images: []
+verified: false

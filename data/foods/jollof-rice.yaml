@@ -1,0 +1,28 @@
+name: Jollof Rice
+category: rice
+aliases:
+- name: Benachin
+  language: Wolof
+- name: Party Jollof
+eaten_in:
+- NG
+- GH
+- SN
+- SL
+- LR
+- GM
+description: Rice cooked in a rich tomato and pepper base with onions and spices. A fixture at parties
+  across West Africa.
+main_ingredients:
+- rice
+- tomato
+- pepper
+- onion
+- oil
+served_with:
+- fried-plantain
+- moi-moi
+tags:
+- party-food
+images: []
+verified: false

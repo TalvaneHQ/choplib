@@ -1,0 +1,17 @@
+name: Asun
+category: protein
+aliases:
+- name: Peppered goat meat
+- name: Spicy goat meat
+eaten_in:
+- NG
+description: Smoky grilled goat meat chopped small and tossed with hot peppers and onions.
+main_ingredients:
+- goat meat
+- pepper
+- onion
+tags:
+- bar-food
+- party-food
+images: []
+verified: false

@@ -1,0 +1,12 @@
+name: Roasted Corn
+category: street-food
+aliases:
+- name: Roast corn
+eaten_in:
+- NG
+- GH
+description: Fresh corn on the cob roasted over charcoal, often eaten with coconut or African pear.
+main_ingredients:
+- corn
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Buns
+category: snack
+aliases:
+- name: Nigerian buns
+eaten_in:
+- NG
+description: Round fried dough balls, denser and crunchier than puff puff.
+main_ingredients:
+- flour
+- sugar
+- oil
+tags:
+- street-food
+images: []
+verified: false

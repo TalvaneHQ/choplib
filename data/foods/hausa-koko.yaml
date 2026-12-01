@@ -1,0 +1,17 @@
+name: Hausa Koko
+category: breakfast
+aliases:
+- name: Koko
+eaten_in:
+- GH
+description: A spiced millet porridge flavoured with ginger and pepper.
+main_ingredients:
+- millet
+- ginger
+- pepper
+served_with:
+- akara
+tags:
+- street-food
+images: []
+verified: false

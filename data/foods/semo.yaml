@@ -1,0 +1,16 @@
+name: Semo
+category: swallow
+aliases:
+- name: Semovita
+- name: Semolina
+eaten_in:
+- NG
+description: A smooth, pale swallow made by stirring semolina flour into boiling water.
+main_ingredients:
+- semolina
+served_with:
+- egusi-soup
+- okro-soup
+- efo-riro
+images: []
+verified: false

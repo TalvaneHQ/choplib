@@ -1,0 +1,17 @@
+name: Tomato Stew
+category: stew
+aliases:
+- name: Red stew
+- name: Obe ata
+  language: Yoruba
+eaten_in:
+- NG
+- GH
+description: A red stew of blended tomatoes and peppers fried in oil, eaten with rice, yam and more.
+main_ingredients:
+- tomato
+- pepper
+- onion
+- oil
+images: []
+verified: false

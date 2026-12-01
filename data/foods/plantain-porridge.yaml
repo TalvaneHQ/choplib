@@ -1,0 +1,15 @@
+name: Plantain Porridge
+category: porridge
+aliases:
+- name: Plantain pottage
+eaten_in:
+- NG
+description: Plantain simmered in a palm oil and pepper sauce with fish and leafy greens.
+main_ingredients:
+- plantain
+- palm oil
+- pepper
+- fish
+- ugu leaves
+images: []
+verified: false
