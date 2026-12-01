@@ -1,0 +1,15 @@
+name: Spring Rolls
+category: snack
+aliases:
+- name: Spring roll
+description: Thin pastry rolled around vegetables or meat and fried crisp.
+main_ingredients:
+- pastry
+- cabbage
+- carrot
+- chicken
+tags:
+- small-chops
+- chinese
+images: []
+verified: false

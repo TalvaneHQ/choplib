@@ -1,0 +1,18 @@
+name: Kapenta
+category: protein
+aliases:
+- name: Matemba
+eaten_in:
+- ZM
+- ZW
+- MW
+description: Small dried freshwater sardines fried with onion and tomato.
+main_ingredients:
+- dried sardines
+- onion
+- tomato
+served_with:
+- nshima
+- sadza
+images: []
+verified: false

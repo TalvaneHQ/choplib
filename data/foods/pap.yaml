@@ -1,0 +1,22 @@
+name: Pap
+category: swallow
+aliases:
+- name: Mieliepap
+  language: Afrikaans
+- name: Phutu
+- name: Bogobe
+eaten_in:
+- ZA
+- LS
+- SZ
+- BW
+- NA
+description: Maize meal cooked soft, stiff or crumbly, the everyday partner for grilled meat and relish.
+main_ingredients:
+- maize flour
+served_with:
+- chakalaka
+- boerewors
+- braai-meat
+images: []
+verified: false

@@ -1,0 +1,10 @@
+name: Banana Split
+category: dessert
+description: A split banana served with scoops of ice cream, sauce and cream.
+main_ingredients:
+- banana
+- ice cream
+- chocolate sauce
+- cream
+images: []
+verified: false

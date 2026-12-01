@@ -1,0 +1,13 @@
+name: Whisky Sour
+category: cocktail
+aliases:
+- name: Whiskey sour
+description: Whisky shaken with lemon juice and sugar.
+main_ingredients:
+- whisky
+- lemon
+- sugar
+tags:
+- alcoholic
+images: []
+verified: false

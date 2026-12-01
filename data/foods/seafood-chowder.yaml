@@ -1,0 +1,12 @@
+name: Seafood Chowder
+category: soup
+aliases:
+- name: Chowder
+description: A thick, creamy soup of fish, shellfish and potato.
+main_ingredients:
+- fish
+- prawns
+- potato
+- cream
+images: []
+verified: false

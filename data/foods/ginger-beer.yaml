@@ -1,0 +1,9 @@
+name: Ginger Beer
+category: soft-drink
+description: A cloudy, strongly spiced ginger soft drink.
+main_ingredients:
+- ginger
+- sugar
+- carbonated water
+images: []
+verified: false

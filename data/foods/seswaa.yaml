@@ -1,0 +1,14 @@
+name: Seswaa
+category: protein
+aliases:
+- name: Chotlho
+eaten_in:
+- BW
+description: Beef or goat boiled until tender with salt, then pounded into shreds.
+main_ingredients:
+- beef
+- salt
+served_with:
+- pap
+images: []
+verified: false

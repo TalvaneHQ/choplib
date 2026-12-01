@@ -1,0 +1,9 @@
+name: Vodka
+category: spirit
+description: A clear, neutral spirit.
+main_ingredients:
+- grain
+tags:
+- alcoholic
+images: []
+verified: false

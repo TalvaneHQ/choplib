@@ -1,0 +1,9 @@
+name: Cognac
+category: spirit
+description: Brandy from the Cognac region of France.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

@@ -1,0 +1,9 @@
+name: Red Wine
+category: wine
+description: Wine made from dark grapes, served at room temperature.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

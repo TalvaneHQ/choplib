@@ -1,0 +1,11 @@
+name: Non-Alcoholic Beer
+category: beer
+aliases:
+- name: Alcohol-free beer
+- name: Zero beer
+description: Beer brewed with little or no alcohol.
+main_ingredients:
+- barley malt
+- hops
+images: []
+verified: false

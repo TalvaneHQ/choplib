@@ -1,0 +1,13 @@
+name: Minestrone
+category: soup
+description: A thick Italian soup of vegetables, beans and small pasta.
+main_ingredients:
+- vegetables
+- beans
+- pasta
+- tomato
+tags:
+- italian
+- vegetarian
+images: []
+verified: false

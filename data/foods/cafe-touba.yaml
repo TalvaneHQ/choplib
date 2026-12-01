@@ -1,0 +1,13 @@
+name: Café Touba
+category: hot-drink
+aliases:
+- name: Cafe Touba
+eaten_in:
+- SN
+description: Coffee roasted and brewed with Guinea pepper and sometimes cloves.
+main_ingredients:
+- coffee
+- guinea pepper
+- sugar
+images: []
+verified: false

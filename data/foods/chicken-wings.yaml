@@ -1,0 +1,16 @@
+name: Chicken Wings
+category: protein
+aliases:
+- name: Hot wings
+- name: Buffalo wings
+- name: BBQ wings
+description: Chicken wings fried or grilled and tossed in a spicy or barbecue sauce.
+main_ingredients:
+- chicken wings
+- pepper sauce
+served_with:
+- french-fries
+tags:
+- bar-food
+images: []
+verified: false

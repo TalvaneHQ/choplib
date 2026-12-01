@@ -1,0 +1,9 @@
+name: Orange Juice
+category: soft-drink
+aliases:
+- name: Fresh orange juice
+description: Juice pressed from oranges.
+main_ingredients:
+- orange
+images: []
+verified: false

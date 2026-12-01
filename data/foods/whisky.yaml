@@ -1,0 +1,13 @@
+name: Whisky
+category: spirit
+aliases:
+- name: Whiskey
+- name: Scotch
+- name: Bourbon
+description: A spirit distilled from grain and aged in wooden casks.
+main_ingredients:
+- grain
+tags:
+- alcoholic
+images: []
+verified: false

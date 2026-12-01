@@ -1,0 +1,12 @@
+name: Sangria
+category: cocktail
+description: Red wine mixed with chopped fruit, fruit juice and a little spirit.
+main_ingredients:
+- red wine
+- fruit
+- orange juice
+- brandy
+tags:
+- alcoholic
+images: []
+verified: false

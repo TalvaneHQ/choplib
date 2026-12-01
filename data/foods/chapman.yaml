@@ -1,5 +1,5 @@
 name: Chapman
-category: drink
+category: cocktail
 eaten_in:
 - NG
 description: A red fruity drink mixed from orange and lemon-lime sodas, grenadine and bitters, served
@@ -10,5 +10,7 @@ main_ingredients:
 - grenadine
 - bitters
 - cucumber
+tags:
+- mocktail
 images: []
 verified: false

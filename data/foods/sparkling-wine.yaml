@@ -1,0 +1,12 @@
+name: Sparkling Wine
+category: wine
+aliases:
+- name: Prosecco
+- name: Cava
+description: Wine with bubbles, served chilled.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

@@ -1,0 +1,11 @@
+name: Grilled Lobster
+category: protein
+aliases:
+- name: Lobster
+description: Lobster split and grilled with garlic butter.
+main_ingredients:
+- lobster
+- garlic
+- butter
+images: []
+verified: false

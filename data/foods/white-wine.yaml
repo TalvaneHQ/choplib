@@ -1,0 +1,9 @@
+name: White Wine
+category: wine
+description: Wine made from pale grapes, served chilled.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

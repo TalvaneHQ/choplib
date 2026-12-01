@@ -1,0 +1,9 @@
+name: Brandy
+category: spirit
+description: A spirit distilled from wine and aged in wood.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

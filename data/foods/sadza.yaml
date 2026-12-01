@@ -1,0 +1,11 @@
+name: Sadza
+category: swallow
+eaten_in:
+- ZW
+description: A stiff maize meal staple eaten with meat stew, greens or dried fish.
+main_ingredients:
+- maize flour
+served_with:
+- kapenta
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Meat Feast Pizza
+category: pizza
+aliases:
+- name: Meat lovers pizza
+- name: Beef pizza
+description: Pizza loaded with several meats such as beef, sausage, ham and pepperoni.
+main_ingredients:
+- pizza dough
+- beef
+- sausage
+- pepperoni
+- mozzarella
+images: []
+verified: false

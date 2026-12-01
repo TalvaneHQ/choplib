@@ -1,0 +1,23 @@
+name: Moambe Chicken
+category: stew
+aliases:
+- name: Poulet moambe
+  language: French
+- name: Muamba de galinha
+  language: Portuguese
+eaten_in:
+- CD
+- CG
+- AO
+- GA
+description: Chicken cooked in a rich sauce of palm nut pulp.
+main_ingredients:
+- chicken
+- palm nut
+- onion
+- garlic
+served_with:
+- white-rice
+- fufu
+images: []
+verified: false

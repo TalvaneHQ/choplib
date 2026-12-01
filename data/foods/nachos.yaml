@@ -1,0 +1,12 @@
+name: Nachos
+category: snack
+description: Corn tortilla chips topped with melted cheese, salsa and other toppings.
+main_ingredients:
+- tortilla chips
+- cheese
+- salsa
+tags:
+- mexican
+- bar-food
+images: []
+verified: false

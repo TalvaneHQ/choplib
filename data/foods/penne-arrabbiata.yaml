@@ -1,0 +1,15 @@
+name: Penne Arrabbiata
+category: pasta
+aliases:
+- name: Arrabiata
+description: Penne pasta in a spicy tomato, garlic and chilli sauce.
+main_ingredients:
+- penne
+- tomato
+- garlic
+- chilli
+tags:
+- italian
+- vegetarian
+images: []
+verified: false

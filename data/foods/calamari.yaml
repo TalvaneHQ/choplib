@@ -1,0 +1,12 @@
+name: Calamari
+category: protein
+aliases:
+- name: Fried squid
+- name: Calamari rings
+description: Rings of squid coated in batter or flour and deep-fried.
+main_ingredients:
+- squid
+- flour
+- oil
+images: []
+verified: false

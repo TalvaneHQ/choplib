@@ -1,0 +1,13 @@
+name: Bobotie
+category: protein
+eaten_in:
+- ZA
+description: Spiced minced meat baked under a golden egg custard.
+main_ingredients:
+- minced beef
+- egg
+- curry powder
+- bread
+- raisins
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Crème Caramel
+category: dessert
+aliases:
+- name: Creme caramel
+- name: Caramel custard
+- name: Flan
+description: A set egg custard with a layer of soft caramel on top.
+main_ingredients:
+- egg
+- milk
+- sugar
+images: []
+verified: false

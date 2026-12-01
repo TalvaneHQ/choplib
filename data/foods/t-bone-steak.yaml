@@ -1,0 +1,10 @@
+name: T-Bone Steak
+category: protein
+description: A large steak cut with a T-shaped bone, grilled to order.
+main_ingredients:
+- beef
+served_with:
+- french-fries
+- mashed-potatoes
+images: []
+verified: false

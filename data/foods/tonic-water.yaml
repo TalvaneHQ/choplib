@@ -1,0 +1,11 @@
+name: Tonic Water
+category: soft-drink
+aliases:
+- name: Tonic
+description: A bitter fizzy mixer flavoured with quinine.
+main_ingredients:
+- carbonated water
+- quinine
+- sugar
+images: []
+verified: false

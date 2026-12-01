@@ -1,0 +1,12 @@
+name: Mixed Vegetable Soup
+category: soup
+description: A light soup of chopped mixed vegetables in broth.
+main_ingredients:
+- carrot
+- potato
+- peas
+- onion
+tags:
+- vegetarian
+images: []
+verified: false

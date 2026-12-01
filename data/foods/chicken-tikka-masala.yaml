@@ -1,0 +1,18 @@
+name: Chicken Tikka Masala
+category: curry
+aliases:
+- name: Tikka masala
+description: Grilled marinated chicken pieces in a spiced, creamy tomato sauce.
+main_ingredients:
+- chicken
+- yoghurt
+- tomato
+- cream
+- spices
+served_with:
+- naan
+- basmati-rice
+tags:
+- indian
+images: []
+verified: false

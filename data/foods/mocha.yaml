@@ -1,0 +1,11 @@
+name: Mocha
+category: hot-drink
+aliases:
+- name: Caffe mocha
+description: Espresso mixed with chocolate and steamed milk.
+main_ingredients:
+- coffee
+- chocolate
+- milk
+images: []
+verified: false

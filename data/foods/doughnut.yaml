@@ -1,0 +1,12 @@
+name: Doughnut
+category: dessert
+aliases:
+- name: Donut
+description: Sweet fried dough, ring-shaped or filled, glazed or sugared.
+main_ingredients:
+- flour
+- sugar
+- yeast
+- oil
+images: []
+verified: false

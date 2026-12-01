@@ -1,0 +1,12 @@
+name: Risotto
+category: rice
+description: Short-grain rice cooked slowly in stock until creamy, with mushrooms, seafood or vegetables.
+main_ingredients:
+- arborio rice
+- stock
+- butter
+- cheese
+tags:
+- italian
+images: []
+verified: false

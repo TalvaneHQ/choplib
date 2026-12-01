@@ -1,0 +1,15 @@
+name: Tacos
+category: sandwich
+aliases:
+- name: Taco
+description: Small folded tortillas filled with seasoned meat, salsa and salad.
+main_ingredients:
+- tortilla
+- beef
+- salsa
+- lettuce
+- cheese
+tags:
+- mexican
+images: []
+verified: false

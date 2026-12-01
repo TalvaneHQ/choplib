@@ -1,0 +1,11 @@
+name: Coffee Liqueur
+category: spirit
+description: A sweet liqueur flavoured with coffee.
+main_ingredients:
+- coffee
+- sugar
+- alcohol
+tags:
+- alcoholic
+images: []
+verified: false

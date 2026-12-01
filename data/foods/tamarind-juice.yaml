@@ -1,0 +1,10 @@
+name: Tamarind Juice
+category: soft-drink
+aliases:
+- name: Tamarind drink
+description: A sweet and sour drink made from tamarind pulp.
+main_ingredients:
+- tamarind
+- sugar
+images: []
+verified: false

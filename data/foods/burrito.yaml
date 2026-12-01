@@ -1,0 +1,13 @@
+name: Burrito
+category: sandwich
+description: A large flour tortilla wrapped around rice, beans, meat and salsa.
+main_ingredients:
+- tortilla
+- rice
+- beans
+- beef
+- salsa
+tags:
+- mexican
+images: []
+verified: false

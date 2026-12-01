@@ -1,0 +1,15 @@
+name: Grilled Chicken
+category: protein
+aliases:
+- name: Barbecue chicken
+- name: BBQ chicken
+description: Marinated chicken grilled over charcoal or a hot grill.
+main_ingredients:
+- chicken
+- garlic
+- spices
+served_with:
+- french-fries
+- garden-salad
+images: []
+verified: false

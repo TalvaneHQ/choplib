@@ -1,0 +1,7 @@
+name: Apple Juice
+category: soft-drink
+description: Juice pressed from apples.
+main_ingredients:
+- apple
+images: []
+verified: false

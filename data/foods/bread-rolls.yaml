@@ -1,0 +1,11 @@
+name: Bread Rolls
+category: bread
+aliases:
+- name: Dinner rolls
+description: Small soft rolls of bread, served warm with butter.
+main_ingredients:
+- flour
+- yeast
+- butter
+images: []
+verified: false

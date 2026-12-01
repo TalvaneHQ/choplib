@@ -1,0 +1,16 @@
+name: Biryani
+category: rice
+aliases:
+- name: Biriyani
+- name: Chicken biryani
+description: Fragrant rice layered and cooked with spiced meat, onions and herbs.
+main_ingredients:
+- basmati rice
+- chicken
+- onion
+- spices
+- yoghurt
+tags:
+- indian
+images: []
+verified: false

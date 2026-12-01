@@ -1,0 +1,17 @@
+name: Milk Tart
+category: dessert
+aliases:
+- name: Melktert
+  language: Afrikaans
+eaten_in:
+- ZA
+- NA
+description: A pastry case filled with a light milk custard and dusted with cinnamon.
+main_ingredients:
+- milk
+- pastry
+- egg
+- sugar
+- cinnamon
+images: []
+verified: false

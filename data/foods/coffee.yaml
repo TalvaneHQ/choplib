@@ -1,0 +1,10 @@
+name: Coffee
+category: hot-drink
+aliases:
+- name: Black coffee
+- name: Filter coffee
+description: Brewed coffee, served black or with milk.
+main_ingredients:
+- coffee
+images: []
+verified: false

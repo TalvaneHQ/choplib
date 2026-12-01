@@ -1,0 +1,21 @@
+name: Dal
+category: curry
+aliases:
+- name: Dhal
+- name: Daal
+- name: Lentil curry
+description: Lentils cooked soft and finished with fried spices, garlic and onion.
+main_ingredients:
+- lentils
+- onion
+- garlic
+- spices
+served_with:
+- basmati-rice
+- chapati
+- naan
+tags:
+- indian
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Tibs
+category: protein
+eaten_in:
+- ET
+- ER
+description: Cubes of beef or lamb fried with onion, pepper and rosemary.
+main_ingredients:
+- beef
+- onion
+- pepper
+- rosemary
+served_with:
+- injera
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Roast Chicken
+category: protein
+aliases:
+- name: Rotisserie chicken
+description: A whole or half chicken roasted until the skin is golden.
+main_ingredients:
+- chicken
+- herbs
+- butter
+served_with:
+- mashed-potatoes
+- steamed-vegetables
+images: []
+verified: false

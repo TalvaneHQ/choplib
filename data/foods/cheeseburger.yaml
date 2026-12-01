@@ -1,0 +1,15 @@
+name: Cheeseburger
+category: sandwich
+description: A beef burger with a slice of melted cheese.
+main_ingredients:
+- beef patty
+- bun
+- cheese
+- lettuce
+- tomato
+served_with:
+- french-fries
+tags:
+- american
+images: []
+verified: false

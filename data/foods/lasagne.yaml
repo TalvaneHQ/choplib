@@ -1,0 +1,15 @@
+name: Lasagne
+category: pasta
+aliases:
+- name: Lasagna
+description: Sheets of pasta layered with meat sauce, white sauce and cheese, then baked.
+main_ingredients:
+- pasta sheets
+- minced beef
+- tomato
+- white sauce
+- cheese
+tags:
+- italian
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Mushroom Soup
+category: soup
+aliases:
+- name: Cream of mushroom soup
+description: A creamy soup of blended mushrooms.
+main_ingredients:
+- mushroom
+- cream
+- onion
+tags:
+- vegetarian
+images: []
+verified: false

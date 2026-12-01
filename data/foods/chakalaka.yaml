@@ -1,0 +1,19 @@
+name: Chakalaka
+category: side
+eaten_in:
+- ZA
+- LS
+description: A spicy relish of onion, tomato, pepper, carrot and beans.
+main_ingredients:
+- onion
+- tomato
+- pepper
+- carrot
+- baked beans
+served_with:
+- pap
+- braai-meat
+tags:
+- vegetarian
+images: []
+verified: false

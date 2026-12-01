@@ -1,0 +1,11 @@
+name: Popcorn
+category: snack
+description: Corn kernels heated until they burst, salted or sweetened.
+main_ingredients:
+- corn
+- oil
+- salt
+tags:
+- vegetarian
+images: []
+verified: false

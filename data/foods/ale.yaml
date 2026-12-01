@@ -1,0 +1,13 @@
+name: Ale
+category: beer
+aliases:
+- name: Pale ale
+- name: Craft beer
+description: A fuller-flavoured, fruitier style of beer.
+main_ingredients:
+- barley malt
+- hops
+tags:
+- alcoholic
+images: []
+verified: false

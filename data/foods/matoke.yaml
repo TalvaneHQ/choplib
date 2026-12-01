@@ -1,0 +1,17 @@
+name: Matoke
+category: side
+aliases:
+- name: Matooke
+eaten_in:
+- UG
+- RW
+- TZ
+description: Green cooking bananas steamed and mashed, or stewed with onion and tomato.
+main_ingredients:
+- green banana
+- onion
+- tomato
+served_with:
+- luwombo
+images: []
+verified: false

@@ -1,0 +1,16 @@
+name: Tatale
+category: snack
+aliases:
+- name: Plantain pancakes
+eaten_in:
+- GH
+description: Spiced pancakes made from mashed overripe plantain.
+main_ingredients:
+- plantain
+- flour
+- ginger
+- pepper
+served_with:
+- red-red
+images: []
+verified: false

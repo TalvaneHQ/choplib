@@ -1,0 +1,15 @@
+name: Chocolate Brownie
+category: dessert
+aliases:
+- name: Brownie
+description: A dense, fudgy square of baked chocolate cake.
+main_ingredients:
+- chocolate
+- flour
+- sugar
+- egg
+- butter
+served_with:
+- ice-cream
+images: []
+verified: false

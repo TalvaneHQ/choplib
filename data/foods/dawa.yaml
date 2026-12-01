@@ -1,0 +1,13 @@
+name: Dawa
+category: cocktail
+eaten_in:
+- KE
+description: A Kenyan cocktail of vodka, lime and honey over crushed ice.
+main_ingredients:
+- vodka
+- lime
+- honey
+tags:
+- alcoholic
+images: []
+verified: false

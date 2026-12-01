@@ -1,0 +1,19 @@
+name: Baobab Juice
+category: drink
+aliases:
+- name: Bouye
+  language: Wolof
+- name: Jus de bouye
+eaten_in:
+- SN
+- GM
+- ML
+- GN
+- BF
+description: A creamy, tangy drink made from the pulp of baobab fruit.
+main_ingredients:
+- baobab fruit
+- sugar
+- milk
+images: []
+verified: false

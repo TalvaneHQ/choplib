@@ -1,0 +1,12 @@
+name: Fish and Chips
+category: protein
+description: Fish fried in batter and served with thick-cut fried potatoes.
+main_ingredients:
+- white fish
+- batter
+- potato
+- oil
+tags:
+- british
+images: []
+verified: false

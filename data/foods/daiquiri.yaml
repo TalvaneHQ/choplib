@@ -1,0 +1,13 @@
+name: Daiquiri
+category: cocktail
+aliases:
+- name: Strawberry daiquiri
+description: Rum shaken with lime juice and sugar, sometimes blended with fruit.
+main_ingredients:
+- rum
+- lime
+- sugar
+tags:
+- alcoholic
+images: []
+verified: false

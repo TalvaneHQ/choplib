@@ -1,4 +1,4 @@
-"""ChopLib: an open catalogue of local dishes with names and freely reusable images.
+"""ChopLib: an open catalogue of dishes and drinks with names and freely reusable images.
 
     >>> import choplib
     >>> choplib.search("ama")[0].name
@@ -160,7 +160,8 @@ def search(query: str, limit: int = 10, *, category: str | None = None,
     for food in _foods().values():
         if category and food.category != category:
             continue
-        if country and country.upper() not in food.eaten_in:
+        # No eaten_in means the dish is eaten worldwide, so it passes any country filter.
+        if country and food.eaten_in and country.upper() not in food.eaten_in:
             continue
         best = max(
             _score(q, words, term, i == 0) for i, term in enumerate(food._search)

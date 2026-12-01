@@ -1,0 +1,12 @@
+name: Croissant
+category: bread
+description: A flaky, buttery crescent-shaped pastry.
+main_ingredients:
+- flour
+- butter
+- yeast
+tags:
+- breakfast
+- french
+images: []
+verified: false

@@ -1,0 +1,19 @@
+name: Misir Wat
+category: stew
+aliases:
+- name: Misir wot
+- name: Red lentil stew
+eaten_in:
+- ET
+- ER
+description: Red lentils stewed with berbere spice and onion.
+main_ingredients:
+- red lentils
+- berbere
+- onion
+served_with:
+- injera
+tags:
+- vegetarian
+images: []
+verified: false

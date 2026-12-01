@@ -1,0 +1,9 @@
+name: Energy Drink
+category: soft-drink
+description: A sweet fizzy drink with caffeine.
+main_ingredients:
+- carbonated water
+- sugar
+- caffeine
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Harira
+category: soup
+eaten_in:
+- MA
+- DZ
+description: A tomato soup with lentils, chickpeas, herbs and a little meat.
+main_ingredients:
+- tomato
+- lentils
+- chickpeas
+- lamb
+- coriander
+images: []
+verified: false

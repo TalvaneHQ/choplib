@@ -13,7 +13,7 @@ name: Waakye
 category: rice                 # one of data/categories.yaml
 aliases:                       # other names people search for
   - name: Wakye
-eaten_in: [GH]                 # country codes where it's commonly eaten
+eaten_in: [GH]                 # country codes where it's commonly eaten; leave out if worldwide
 description: Rice and beans cooked together with dried sorghum leaves.
 main_ingredients: [rice, black-eyed beans, sorghum leaves]
 served_with: [shito]           # slugs of other ChopLib dishes

@@ -1,0 +1,13 @@
+name: Beef Curry
+category: curry
+description: Beef cooked slowly in a spiced curry sauce.
+main_ingredients:
+- beef
+- onion
+- tomato
+- curry spices
+served_with:
+- basmati-rice
+- white-rice
+images: []
+verified: false

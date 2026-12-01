@@ -1,0 +1,20 @@
+name: Molokhia
+category: soup
+aliases:
+- name: Mulukhiyah
+- name: Molokhiya
+eaten_in:
+- EG
+- SD
+- TN
+- LB
+description: A green soup of finely chopped jute leaves cooked in broth with garlic and coriander.
+main_ingredients:
+- jute leaves
+- garlic
+- coriander
+- chicken
+served_with:
+- white-rice
+images: []
+verified: false

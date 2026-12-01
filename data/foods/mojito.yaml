@@ -1,0 +1,13 @@
+name: Mojito
+category: cocktail
+description: White rum, lime, mint and sugar topped with soda water.
+main_ingredients:
+- white rum
+- lime
+- mint
+- sugar
+- soda water
+tags:
+- alcoholic
+images: []
+verified: false

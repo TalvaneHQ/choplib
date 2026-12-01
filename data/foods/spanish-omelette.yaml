@@ -1,0 +1,14 @@
+name: Spanish Omelette
+category: breakfast
+aliases:
+- name: Tortilla espanola
+description: A thick omelette of eggs, potato and onion.
+main_ingredients:
+- egg
+- potato
+- onion
+tags:
+- spanish
+- vegetarian
+images: []
+verified: false

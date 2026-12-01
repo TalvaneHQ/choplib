@@ -1,0 +1,13 @@
+name: Cuba Libre
+category: cocktail
+aliases:
+- name: Rum and cola
+description: Rum and cola over ice with a squeeze of lime.
+main_ingredients:
+- rum
+- cola
+- lime
+tags:
+- alcoholic
+images: []
+verified: false

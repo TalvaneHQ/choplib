@@ -1,0 +1,7 @@
+name: Green Tea
+category: hot-drink
+description: A light tea brewed from unfermented tea leaves.
+main_ingredients:
+- green tea
+images: []
+verified: false

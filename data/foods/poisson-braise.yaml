@@ -1,0 +1,26 @@
+name: Poisson Braisé
+category: protein
+aliases:
+- name: Poisson braise
+- name: Braised fish
+eaten_in:
+- CM
+- CI
+- SN
+- TG
+- BJ
+- GA
+- CG
+description: A whole fish marinated in spices and grilled over charcoal.
+main_ingredients:
+- fish
+- garlic
+- ginger
+- pepper
+served_with:
+- attieke
+- fried-plantain
+tags:
+- street-food
+images: []
+verified: false

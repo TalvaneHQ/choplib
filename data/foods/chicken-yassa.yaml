@@ -1,0 +1,21 @@
+name: Chicken Yassa
+category: protein
+aliases:
+- name: Yassa
+- name: Poulet yassa
+  language: French
+eaten_in:
+- SN
+- GM
+- ML
+- GN
+description: Chicken marinated in lemon and mustard, grilled and simmered with plenty of onions.
+main_ingredients:
+- chicken
+- onion
+- lemon
+- mustard
+served_with:
+- white-rice
+images: []
+verified: false

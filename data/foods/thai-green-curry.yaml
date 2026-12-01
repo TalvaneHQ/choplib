@@ -1,0 +1,16 @@
+name: Thai Green Curry
+category: curry
+aliases:
+- name: Green curry
+description: Chicken or vegetables in a coconut milk sauce made with green chilli paste and basil.
+main_ingredients:
+- chicken
+- coconut milk
+- green curry paste
+- basil
+served_with:
+- basmati-rice
+tags:
+- thai
+images: []
+verified: false

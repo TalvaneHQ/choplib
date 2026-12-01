@@ -1,0 +1,15 @@
+name: French Fries
+category: side
+aliases:
+- name: Chips
+- name: Fries
+- name: Potato chips
+description: Strips of potato deep-fried until golden.
+main_ingredients:
+- potato
+- oil
+- salt
+tags:
+- vegetarian
+images: []
+verified: false

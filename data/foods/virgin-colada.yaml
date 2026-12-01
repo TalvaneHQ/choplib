@@ -1,0 +1,12 @@
+name: Virgin Colada
+category: cocktail
+aliases:
+- name: Virgin pina colada
+description: Coconut cream blended with pineapple juice, with no alcohol.
+main_ingredients:
+- coconut cream
+- pineapple juice
+tags:
+- mocktail
+images: []
+verified: false

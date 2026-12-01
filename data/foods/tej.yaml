@@ -1,0 +1,15 @@
+name: Tej
+category: drink
+aliases:
+- name: Honey wine
+eaten_in:
+- ET
+- ER
+description: A golden honey wine flavoured with gesho leaves.
+main_ingredients:
+- honey
+- gesho
+tags:
+- alcoholic
+images: []
+verified: false

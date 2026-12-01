@@ -1,0 +1,9 @@
+name: Basmati Rice
+category: rice
+aliases:
+- name: Steamed basmati rice
+description: Long-grain aromatic rice, steamed plain as a side for curries and stews.
+main_ingredients:
+- basmati rice
+images: []
+verified: false

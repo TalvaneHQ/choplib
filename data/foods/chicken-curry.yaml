@@ -1,0 +1,16 @@
+name: Chicken Curry
+category: curry
+aliases:
+- name: Curry chicken
+description: Chicken cooked in a spiced sauce of onion, tomato and curry spices.
+main_ingredients:
+- chicken
+- onion
+- tomato
+- curry spices
+served_with:
+- basmati-rice
+- naan
+- white-rice
+images: []
+verified: false

@@ -1,0 +1,16 @@
+name: Vegetable Pizza
+category: pizza
+aliases:
+- name: Veggie pizza
+- name: Vegetarian pizza
+description: Pizza topped with mixed vegetables such as peppers, onion, mushroom and sweetcorn.
+main_ingredients:
+- pizza dough
+- tomato
+- mozzarella
+- peppers
+- mushroom
+tags:
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Beef Steak
+category: protein
+aliases:
+- name: Steak
+- name: Sirloin steak
+- name: Grilled steak
+description: A thick cut of beef grilled or pan-fried to order.
+main_ingredients:
+- beef
+served_with:
+- french-fries
+- mashed-potatoes
+- steamed-vegetables
+images: []
+verified: false

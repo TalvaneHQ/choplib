@@ -1,0 +1,12 @@
+name: Apple Pie
+category: dessert
+description: A pastry pie filled with spiced cooked apples.
+main_ingredients:
+- apple
+- pastry
+- sugar
+- cinnamon
+served_with:
+- ice-cream
+images: []
+verified: false

@@ -1,0 +1,16 @@
+name: Goat Curry
+category: curry
+aliases:
+- name: Curry goat
+- name: Mutton curry
+description: Goat meat cooked slowly on the bone in a spiced curry sauce.
+main_ingredients:
+- goat meat
+- onion
+- curry spices
+- potato
+served_with:
+- white-rice
+- chapati
+images: []
+verified: false

@@ -1,0 +1,12 @@
+name: Hot Chocolate
+category: hot-drink
+aliases:
+- name: Cocoa
+- name: Chocolate drink
+description: A hot drink of chocolate or cocoa mixed with milk.
+main_ingredients:
+- cocoa
+- milk
+- sugar
+images: []
+verified: false

@@ -1,0 +1,16 @@
+name: Luwombo
+category: stew
+aliases:
+- name: Oluwombo
+eaten_in:
+- UG
+description: Chicken, beef or groundnut sauce steamed slowly in banana leaves.
+main_ingredients:
+- chicken
+- groundnut
+- onion
+- tomato
+served_with:
+- matoke
+images: []
+verified: false

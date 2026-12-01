@@ -1,0 +1,16 @@
+name: Tom Yum
+category: soup
+aliases:
+- name: Tom yam
+- name: Tom yum soup
+description: A hot and sour Thai soup with prawns, lemongrass, lime and chilli.
+main_ingredients:
+- prawns
+- lemongrass
+- lime
+- chilli
+- mushroom
+tags:
+- thai
+images: []
+verified: false

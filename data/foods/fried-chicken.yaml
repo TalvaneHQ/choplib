@@ -1,0 +1,15 @@
+name: Fried Chicken
+category: protein
+aliases:
+- name: Crispy chicken
+description: Chicken pieces coated in seasoned flour and deep-fried until crisp.
+main_ingredients:
+- chicken
+- flour
+- spices
+- oil
+served_with:
+- french-fries
+- coleslaw
+images: []
+verified: false

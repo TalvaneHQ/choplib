@@ -1,0 +1,12 @@
+name: Chicken Cordon Bleu
+category: protein
+description: Chicken breast stuffed with ham and cheese, breaded and fried or baked.
+main_ingredients:
+- chicken breast
+- ham
+- cheese
+- breadcrumbs
+served_with:
+- mashed-potatoes
+images: []
+verified: false

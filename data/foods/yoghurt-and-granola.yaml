@@ -1,0 +1,15 @@
+name: Yoghurt and Granola
+category: breakfast
+aliases:
+- name: Yoghurt parfait
+- name: Granola
+description: Yoghurt served with toasted oats, nuts and fresh fruit.
+main_ingredients:
+- yoghurt
+- oats
+- nuts
+- fruit
+tags:
+- vegetarian
+images: []
+verified: false

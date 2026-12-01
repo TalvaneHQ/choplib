@@ -1,0 +1,12 @@
+name: Stout
+category: beer
+aliases:
+- name: Dark beer
+description: A dark, rich beer brewed with roasted malt.
+main_ingredients:
+- roasted barley
+- hops
+tags:
+- alcoholic
+images: []
+verified: false

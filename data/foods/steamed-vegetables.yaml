@@ -1,0 +1,14 @@
+name: Steamed Vegetables
+category: side
+aliases:
+- name: Mixed vegetables
+- name: Sauteed vegetables
+description: Mixed vegetables such as carrot, green beans and broccoli, steamed or lightly fried in butter.
+main_ingredients:
+- carrot
+- green beans
+- broccoli
+tags:
+- vegetarian
+images: []
+verified: false

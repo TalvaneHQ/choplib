@@ -1,0 +1,12 @@
+name: Boiled Eggs
+category: breakfast
+aliases:
+- name: Boiled egg
+- name: Hard-boiled eggs
+description: Eggs boiled in their shells, soft or hard.
+main_ingredients:
+- egg
+tags:
+- vegetarian
+images: []
+verified: false

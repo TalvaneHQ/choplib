@@ -1,0 +1,10 @@
+name: Shandy
+category: beer
+description: Beer mixed with lemonade.
+main_ingredients:
+- lager
+- lemonade
+tags:
+- alcoholic
+images: []
+verified: false

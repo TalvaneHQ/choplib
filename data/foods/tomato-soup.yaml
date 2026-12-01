@@ -1,0 +1,13 @@
+name: Tomato Soup
+category: soup
+aliases:
+- name: Cream of tomato soup
+description: A smooth soup of cooked tomatoes, often finished with cream.
+main_ingredients:
+- tomato
+- onion
+- cream
+tags:
+- vegetarian
+images: []
+verified: false

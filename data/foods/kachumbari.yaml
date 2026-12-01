@@ -1,0 +1,18 @@
+name: Kachumbari
+category: salad
+eaten_in:
+- KE
+- TZ
+- UG
+- RW
+description: A fresh salad of chopped tomato, onion and chilli with lime juice.
+main_ingredients:
+- tomato
+- onion
+- chilli
+- lime
+served_with:
+- nyama-choma
+- pilau
+images: []
+verified: false

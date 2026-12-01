@@ -1,0 +1,14 @@
+name: Mukimo
+category: side
+eaten_in:
+- KE
+description: Potatoes mashed with maize, beans and pumpkin leaves.
+main_ingredients:
+- potato
+- maize
+- beans
+- pumpkin leaves
+served_with:
+- nyama-choma
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Pork Ribs
+category: protein
+aliases:
+- name: BBQ ribs
+- name: Spare ribs
+description: Pork ribs cooked slowly and glazed with barbecue sauce.
+main_ingredients:
+- pork ribs
+- barbecue sauce
+served_with:
+- french-fries
+- coleslaw
+images: []
+verified: false

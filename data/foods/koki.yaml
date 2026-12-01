@@ -1,0 +1,16 @@
+name: Koki
+category: beans
+aliases:
+- name: Koki beans
+eaten_in:
+- CM
+description: A steamed pudding of ground black-eyed beans and palm oil, wrapped in leaves.
+main_ingredients:
+- black-eyed beans
+- palm oil
+- pepper
+served_with:
+- boiled-plantain
+- boiled-yam
+images: []
+verified: false

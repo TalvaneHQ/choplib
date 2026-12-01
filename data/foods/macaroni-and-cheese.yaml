@@ -1,0 +1,15 @@
+name: Macaroni and Cheese
+category: pasta
+aliases:
+- name: Mac and cheese
+- name: Macaroni cheese
+description: Macaroni baked or stirred in a creamy cheese sauce.
+main_ingredients:
+- macaroni
+- cheese
+- milk
+- butter
+tags:
+- vegetarian
+images: []
+verified: false

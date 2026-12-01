@@ -1,0 +1,18 @@
+name: Mint Tea
+category: hot-drink
+aliases:
+- name: Maghrebi mint tea
+- name: Atay
+eaten_in:
+- MA
+- DZ
+- TN
+- LY
+- MR
+description: Green tea brewed with fresh mint and plenty of sugar, poured from a height.
+main_ingredients:
+- green tea
+- mint
+- sugar
+images: []
+verified: false

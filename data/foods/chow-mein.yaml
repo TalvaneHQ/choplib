@@ -1,0 +1,14 @@
+name: Chow Mein
+category: pasta
+aliases:
+- name: Stir-fried noodles
+description: Egg noodles stir-fried with vegetables, soy sauce and chicken, beef or prawns.
+main_ingredients:
+- egg noodles
+- vegetables
+- soy sauce
+- chicken
+tags:
+- chinese
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Gin and Tonic
+category: cocktail
+aliases:
+- name: G and T
+description: Gin topped with tonic water over ice, with a slice of lime or lemon.
+main_ingredients:
+- gin
+- tonic water
+- lime
+tags:
+- alcoholic
+images: []
+verified: false

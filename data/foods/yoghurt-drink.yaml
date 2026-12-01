@@ -1,0 +1,10 @@
+name: Yoghurt Drink
+category: soft-drink
+aliases:
+- name: Drinking yoghurt
+description: A sweetened, pourable yoghurt.
+main_ingredients:
+- yoghurt
+- sugar
+images: []
+verified: false

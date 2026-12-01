@@ -1,0 +1,12 @@
+name: Waffles
+category: breakfast
+description: Crisp cakes of batter cooked in a patterned iron, served with syrup or fruit.
+main_ingredients:
+- flour
+- egg
+- milk
+- butter
+tags:
+- vegetarian
+images: []
+verified: false

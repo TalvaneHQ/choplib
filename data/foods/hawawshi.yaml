@@ -1,0 +1,14 @@
+name: Hawawshi
+category: sandwich
+eaten_in:
+- EG
+description: Flatbread stuffed with spiced minced meat and baked until crisp.
+main_ingredients:
+- flatbread
+- minced beef
+- onion
+- pepper
+tags:
+- street-food
+images: []
+verified: false

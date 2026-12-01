@@ -1,0 +1,12 @@
+name: Caesar Salad
+category: salad
+aliases:
+- name: Chicken Caesar salad
+description: Romaine lettuce and croutons in a creamy dressing with hard cheese, often topped with chicken.
+main_ingredients:
+- lettuce
+- croutons
+- cheese
+- caesar dressing
+images: []
+verified: false

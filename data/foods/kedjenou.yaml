@@ -1,0 +1,15 @@
+name: Kedjenou
+category: stew
+eaten_in:
+- CI
+description: Chicken or guinea fowl stewed slowly with vegetables in a sealed pot, with no added water.
+main_ingredients:
+- chicken
+- tomato
+- onion
+- aubergine
+- pepper
+served_with:
+- attieke
+images: []
+verified: false

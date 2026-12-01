@@ -1,0 +1,15 @@
+name: Chicken Nuggets
+category: protein
+aliases:
+- name: Chicken bites
+description: Small pieces of breaded chicken, fried and served with a dip.
+main_ingredients:
+- chicken
+- breadcrumbs
+- oil
+served_with:
+- french-fries
+tags:
+- kids
+images: []
+verified: false

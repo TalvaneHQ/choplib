@@ -1,0 +1,15 @@
+name: Dumplings
+category: snack
+aliases:
+- name: Steamed dumplings
+- name: Fried dumplings
+description: Small parcels of dough filled with meat or vegetables, steamed or fried.
+main_ingredients:
+- flour
+- pork
+- chicken
+- vegetables
+tags:
+- chinese
+images: []
+verified: false

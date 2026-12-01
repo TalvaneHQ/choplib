@@ -1,0 +1,14 @@
+name: Cosmopolitan
+category: cocktail
+aliases:
+- name: Cosmo
+description: Vodka, orange liqueur, cranberry juice and lime.
+main_ingredients:
+- vodka
+- orange liqueur
+- cranberry juice
+- lime
+tags:
+- alcoholic
+images: []
+verified: false

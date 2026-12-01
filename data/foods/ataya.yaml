@@ -1,0 +1,16 @@
+name: Ataya
+category: hot-drink
+aliases:
+- name: Attaya
+eaten_in:
+- SN
+- GM
+- ML
+- MR
+description: Strong, sweet green tea brewed and served in three rounds.
+main_ingredients:
+- green tea
+- sugar
+- mint
+images: []
+verified: false

@@ -1,0 +1,17 @@
+name: Mishkaki
+category: protein
+aliases:
+- name: Mshikaki
+eaten_in:
+- TZ
+- KE
+description: Cubes of marinated beef grilled on skewers over charcoal.
+main_ingredients:
+- beef
+- ginger
+- garlic
+- pepper
+tags:
+- street-food
+images: []
+verified: false

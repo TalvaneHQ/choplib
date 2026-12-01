@@ -1,0 +1,12 @@
+name: Ramen
+category: pasta
+description: Wheat noodles in a hot savoury broth, topped with meat, egg and vegetables.
+main_ingredients:
+- wheat noodles
+- broth
+- pork
+- egg
+tags:
+- japanese
+images: []
+verified: false

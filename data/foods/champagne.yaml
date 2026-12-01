@@ -1,0 +1,9 @@
+name: Champagne
+category: wine
+description: Sparkling wine from the Champagne region of France.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

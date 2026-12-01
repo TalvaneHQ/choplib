@@ -1,0 +1,20 @@
+name: Koshari
+category: rice
+aliases:
+- name: Kushari
+- name: Koshary
+eaten_in:
+- EG
+description: Rice, lentils and pasta topped with spiced tomato sauce, chickpeas and crispy onions.
+main_ingredients:
+- rice
+- lentils
+- pasta
+- tomato
+- chickpeas
+- onion
+tags:
+- street-food
+- vegetarian
+images: []
+verified: false

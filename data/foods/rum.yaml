@@ -1,0 +1,12 @@
+name: Rum
+category: spirit
+aliases:
+- name: White rum
+- name: Dark rum
+description: A spirit distilled from sugar cane or molasses.
+main_ingredients:
+- sugar cane
+tags:
+- alcoholic
+images: []
+verified: false

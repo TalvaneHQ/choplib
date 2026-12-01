@@ -1,0 +1,12 @@
+name: Sushi
+category: rice
+description: Vinegared rice shaped with raw fish, seafood or vegetables, often rolled in seaweed.
+main_ingredients:
+- rice
+- fish
+- seaweed
+- rice vinegar
+tags:
+- japanese
+images: []
+verified: false

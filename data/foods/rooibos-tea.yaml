@@ -1,0 +1,12 @@
+name: Rooibos Tea
+category: hot-drink
+aliases:
+- name: Rooibos
+- name: Red bush tea
+eaten_in:
+- ZA
+description: A caffeine-free red herbal tea from the rooibos plant.
+main_ingredients:
+- rooibos
+images: []
+verified: false

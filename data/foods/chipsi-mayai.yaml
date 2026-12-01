@@ -1,0 +1,16 @@
+name: Chipsi Mayai
+category: street-food
+aliases:
+- name: Zege
+- name: Chips omelette
+eaten_in:
+- TZ
+description: Fried potato chips set in an omelette.
+main_ingredients:
+- potato
+- egg
+- oil
+served_with:
+- kachumbari
+images: []
+verified: false

@@ -1,0 +1,9 @@
+name: Bacon
+category: breakfast
+aliases:
+- name: Bacon rashers
+description: Thin slices of cured pork, fried or grilled until crisp.
+main_ingredients:
+- pork
+images: []
+verified: false

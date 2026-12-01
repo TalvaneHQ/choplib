@@ -1,0 +1,15 @@
+name: Virgin Mojito
+category: cocktail
+aliases:
+- name: Mojito mocktail
+- name: Nojito
+description: Lime, mint and sugar topped with soda water, with no alcohol.
+main_ingredients:
+- lime
+- mint
+- sugar
+- soda water
+tags:
+- mocktail
+images: []
+verified: false

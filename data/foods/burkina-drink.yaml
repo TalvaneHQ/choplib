@@ -1,0 +1,15 @@
+name: Burkina
+category: drink
+aliases:
+- name: Brukina
+- name: Deger
+eaten_in:
+- GH
+- BF
+description: A thick drink of steamed millet grains mixed into fresh milk or yoghurt.
+main_ingredients:
+- millet
+- milk
+- sugar
+images: []
+verified: false

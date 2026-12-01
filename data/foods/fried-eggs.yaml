@@ -1,0 +1,15 @@
+name: Fried Eggs
+category: breakfast
+aliases:
+- name: Sunny side up
+- name: Fried egg
+description: Eggs fried whole in oil or butter.
+main_ingredients:
+- egg
+- oil
+served_with:
+- toast
+tags:
+- vegetarian
+images: []
+verified: false

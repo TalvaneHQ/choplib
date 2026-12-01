@@ -1,0 +1,11 @@
+name: Potato Salad
+category: salad
+description: Boiled potatoes dressed with mayonnaise, onion and herbs.
+main_ingredients:
+- potato
+- mayonnaise
+- onion
+tags:
+- vegetarian
+images: []
+verified: false

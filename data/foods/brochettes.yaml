@@ -1,0 +1,17 @@
+name: Brochettes
+category: protein
+aliases:
+- name: Goat brochettes
+eaten_in:
+- RW
+- BI
+- CD
+description: Skewers of goat, beef or fish grilled over charcoal.
+main_ingredients:
+- goat meat
+- onion
+- pepper
+tags:
+- bar-food
+images: []
+verified: false

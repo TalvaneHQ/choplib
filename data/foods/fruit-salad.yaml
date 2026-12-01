@@ -1,0 +1,16 @@
+name: Fruit Salad
+category: dessert
+aliases:
+- name: Fruit platter
+- name: Fresh fruit
+description: A mix of fresh fruit, cut and served chilled.
+main_ingredients:
+- pineapple
+- watermelon
+- pawpaw
+- banana
+- orange
+tags:
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Injera
+category: bread
+eaten_in:
+- ET
+- ER
+description: A large, spongy, slightly sour flatbread made from teff, used to scoop up stews.
+main_ingredients:
+- teff flour
+served_with:
+- doro-wat
+- shiro
+- misir-wat
+- tibs
+images: []
+verified: false

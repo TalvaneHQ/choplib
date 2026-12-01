@@ -1,0 +1,10 @@
+name: Sparkling Water
+category: soft-drink
+aliases:
+- name: Fizzy water
+- name: Carbonated water
+description: Bottled water with bubbles.
+main_ingredients:
+- carbonated water
+images: []
+verified: false

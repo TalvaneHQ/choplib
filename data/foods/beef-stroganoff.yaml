@@ -1,0 +1,13 @@
+name: Beef Stroganoff
+category: stew
+description: Strips of beef and mushrooms in a creamy sauce.
+main_ingredients:
+- beef
+- mushroom
+- cream
+- onion
+served_with:
+- white-rice
+- mashed-potatoes
+images: []
+verified: false

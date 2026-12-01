@@ -1,0 +1,13 @@
+name: Hot and Sour Soup
+category: soup
+description: A thick, peppery and tangy soup with mushrooms, tofu and egg.
+main_ingredients:
+- mushroom
+- tofu
+- egg
+- vinegar
+- pepper
+tags:
+- chinese
+images: []
+verified: false

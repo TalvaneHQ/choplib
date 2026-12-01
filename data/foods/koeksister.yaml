@@ -1,0 +1,14 @@
+name: Koeksister
+category: dessert
+aliases:
+- name: Koeksisters
+eaten_in:
+- ZA
+- NA
+description: Plaited dough fried until crisp and dipped in cold syrup.
+main_ingredients:
+- flour
+- sugar syrup
+- oil
+images: []
+verified: false

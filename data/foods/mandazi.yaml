@@ -1,0 +1,21 @@
+name: Mandazi
+category: snack
+aliases:
+- name: Maandazi
+- name: Mahamri
+eaten_in:
+- KE
+- TZ
+- UG
+description: Lightly sweet fried dough, often flavoured with coconut milk or cardamom.
+main_ingredients:
+- flour
+- sugar
+- coconut milk
+- oil
+served_with:
+- masala-chai
+tags:
+- breakfast
+images: []
+verified: false

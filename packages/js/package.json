@@ -1,7 +1,7 @@
 {
   "name": "choplib",
   "version": "0.1.0",
-  "description": "Open catalogue of local dishes with names and freely reusable images, for menus and food apps.",
+  "description": "Open catalogue of dishes and drinks with names and freely reusable images, for restaurant, hotel and food apps.",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -12,7 +12,7 @@
   "files": ["index.js", "index.d.ts", "data/foods.js", "data/foods.json", "README.md"],
   "sideEffects": false,
   "engines": { "node": ">=16" },
-  "keywords": ["food", "menu", "nigeria", "ghana", "west-africa", "dataset"],
+  "keywords": ["food", "drinks", "menu", "restaurant", "hotel", "africa", "dataset"],
   "license": "MIT",
   "author": "Talvane",
   "homepage": "https://github.com/TalvaneHQ/choplib",

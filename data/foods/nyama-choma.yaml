@@ -1,0 +1,20 @@
+name: Nyama Choma
+category: protein
+aliases:
+- name: Roast meat
+eaten_in:
+- KE
+- TZ
+- UG
+description: Goat or beef roasted slowly over charcoal and served chopped on a board.
+main_ingredients:
+- goat meat
+- beef
+- salt
+served_with:
+- ugali
+- kachumbari
+tags:
+- bar-food
+images: []
+verified: false

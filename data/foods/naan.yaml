@@ -1,0 +1,14 @@
+name: Naan
+category: bread
+aliases:
+- name: Nan bread
+- name: Garlic naan
+description: A soft leavened flatbread baked in a very hot clay oven.
+main_ingredients:
+- flour
+- yoghurt
+- yeast
+tags:
+- indian
+images: []
+verified: false

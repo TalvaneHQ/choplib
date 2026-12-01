@@ -1,0 +1,12 @@
+name: Burukutu
+category: drink
+eaten_in:
+- NG
+- GH
+description: A thick, sour traditional beer brewed from sorghum.
+main_ingredients:
+- sorghum
+tags:
+- alcoholic
+images: []
+verified: false

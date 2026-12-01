@@ -1,0 +1,12 @@
+name: Mimosa
+category: cocktail
+aliases:
+- name: Buck's fizz
+description: Sparkling wine mixed with orange juice.
+main_ingredients:
+- sparkling wine
+- orange juice
+tags:
+- alcoholic
+images: []
+verified: false

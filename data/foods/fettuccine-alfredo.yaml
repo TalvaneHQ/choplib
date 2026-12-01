@@ -1,0 +1,15 @@
+name: Fettuccine Alfredo
+category: pasta
+aliases:
+- name: Alfredo pasta
+- name: Chicken alfredo
+description: Ribbon pasta in a rich sauce of butter, cream and cheese, often with chicken.
+main_ingredients:
+- fettuccine
+- cream
+- butter
+- cheese
+tags:
+- italian
+images: []
+verified: false

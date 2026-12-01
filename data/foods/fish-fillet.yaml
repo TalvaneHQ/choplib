@@ -1,0 +1,15 @@
+name: Fish Fillet
+category: protein
+aliases:
+- name: Pan-fried fish fillet
+- name: Grilled fish fillet
+description: A boneless piece of white fish, grilled or pan-fried and served with a sauce.
+main_ingredients:
+- white fish
+- lemon
+- butter
+served_with:
+- french-fries
+- steamed-vegetables
+images: []
+verified: false

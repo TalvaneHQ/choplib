@@ -1,0 +1,12 @@
+name: Pepperoni Pizza
+category: pizza
+description: Pizza topped with tomato sauce, mozzarella and slices of spicy pepperoni sausage.
+main_ingredients:
+- pizza dough
+- tomato
+- mozzarella
+- pepperoni
+tags:
+- italian
+images: []
+verified: false

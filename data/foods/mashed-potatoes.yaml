@@ -1,0 +1,14 @@
+name: Mashed Potatoes
+category: side
+aliases:
+- name: Mash
+- name: Mashed potato
+description: Boiled potatoes mashed smooth with butter and milk.
+main_ingredients:
+- potato
+- butter
+- milk
+tags:
+- vegetarian
+images: []
+verified: false

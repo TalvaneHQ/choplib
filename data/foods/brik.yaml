@@ -1,0 +1,14 @@
+name: Brik
+category: snack
+aliases:
+- name: Brick
+eaten_in:
+- TN
+description: A thin pastry parcel fried crisp around a whole egg, often with tuna and parsley.
+main_ingredients:
+- pastry
+- egg
+- tuna
+- parsley
+images: []
+verified: false

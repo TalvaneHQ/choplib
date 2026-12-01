@@ -1,0 +1,17 @@
+name: Chapati
+category: bread
+aliases:
+- name: Chapo
+- name: Roti
+eaten_in:
+- KE
+- TZ
+- UG
+- IN
+- PK
+description: A soft, layered flatbread cooked on a hot pan.
+main_ingredients:
+- wheat flour
+- oil
+images: []
+verified: false

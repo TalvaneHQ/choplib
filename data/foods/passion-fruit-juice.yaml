@@ -1,0 +1,10 @@
+name: Passion Fruit Juice
+category: soft-drink
+aliases:
+- name: Passion juice
+description: A tangy juice made from passion fruit pulp.
+main_ingredients:
+- passion fruit
+- sugar
+images: []
+verified: false

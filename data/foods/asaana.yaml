@@ -1,0 +1,13 @@
+name: Asaana
+category: drink
+aliases:
+- name: Corn drink
+- name: Aliha
+eaten_in:
+- GH
+description: A dark, sweet drink made from fermented maize and caramelised sugar.
+main_ingredients:
+- maize
+- sugar
+images: []
+verified: false

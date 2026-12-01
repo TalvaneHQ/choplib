@@ -1,0 +1,12 @@
+name: Rolex
+category: street-food
+eaten_in:
+- UG
+description: An omelette with tomato and cabbage rolled inside a chapati.
+main_ingredients:
+- chapati
+- egg
+- tomato
+- cabbage
+images: []
+verified: false

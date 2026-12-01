@@ -1,0 +1,13 @@
+name: Lager Beer
+category: beer
+aliases:
+- name: Lager
+- name: Beer
+description: A pale, crisp beer served cold.
+main_ingredients:
+- barley malt
+- hops
+tags:
+- alcoholic
+images: []
+verified: false

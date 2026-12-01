@@ -1,0 +1,14 @@
+name: Githeri
+category: beans
+aliases:
+- name: Maize and beans
+eaten_in:
+- KE
+description: Maize kernels and beans boiled together, often fried afterwards with onion and tomato.
+main_ingredients:
+- maize
+- beans
+- onion
+- tomato
+images: []
+verified: false

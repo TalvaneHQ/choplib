@@ -1,0 +1,11 @@
+name: Negroni
+category: cocktail
+description: Equal parts gin, sweet vermouth and bitter orange liqueur.
+main_ingredients:
+- gin
+- sweet vermouth
+- bitter liqueur
+tags:
+- alcoholic
+images: []
+verified: false

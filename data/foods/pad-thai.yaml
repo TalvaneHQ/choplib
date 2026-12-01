@@ -1,0 +1,13 @@
+name: Pad Thai
+category: pasta
+description: Rice noodles stir-fried with egg, tamarind, peanuts and prawns or chicken.
+main_ingredients:
+- rice noodles
+- egg
+- tamarind
+- peanuts
+- prawns
+tags:
+- thai
+images: []
+verified: false

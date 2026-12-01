@@ -1,0 +1,26 @@
+name: Samosa
+category: snack
+aliases:
+- name: Sambusa
+- name: Samoosa
+eaten_in:
+- KE
+- TZ
+- UG
+- ET
+- SO
+- ZA
+- NG
+- GH
+- IN
+- PK
+description: A crisp triangular pastry filled with spiced minced meat or vegetables.
+main_ingredients:
+- flour
+- minced beef
+- onion
+- spices
+tags:
+- small-chops
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Tuo Zaafi
+category: swallow
+aliases:
+- name: TZ
+eaten_in:
+- GH
+- BF
+description: A soft maize or millet flour staple from northern Ghana, eaten with green leaf soup.
+main_ingredients:
+- maize flour
+- cassava flour
+served_with:
+- okro-soup
+images: []
+verified: false

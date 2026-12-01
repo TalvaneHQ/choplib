@@ -1,0 +1,15 @@
+name: Egg Fried Rice
+category: rice
+aliases:
+- name: Chinese fried rice
+- name: Special fried rice
+description: Cooked rice stir-fried with egg, spring onion and soy sauce.
+main_ingredients:
+- rice
+- egg
+- spring onion
+- soy sauce
+tags:
+- chinese
+images: []
+verified: false

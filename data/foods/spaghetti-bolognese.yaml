@@ -1,0 +1,16 @@
+name: Spaghetti Bolognese
+category: pasta
+aliases:
+- name: Spag bol
+- name: Spaghetti with meat sauce
+description: Spaghetti served with a slow-cooked sauce of minced beef and tomato.
+main_ingredients:
+- spaghetti
+- minced beef
+- tomato
+- onion
+- garlic
+tags:
+- italian
+images: []
+verified: false

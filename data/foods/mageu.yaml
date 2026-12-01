@@ -1,0 +1,17 @@
+name: Mageu
+category: drink
+aliases:
+- name: Mahewu
+- name: Amahewu
+eaten_in:
+- ZA
+- ZW
+- BW
+- ZM
+- MZ
+description: A thick, slightly sour drink made from fermented maize meal.
+main_ingredients:
+- maize meal
+- sugar
+images: []
+verified: false

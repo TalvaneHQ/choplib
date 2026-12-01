@@ -1,0 +1,22 @@
+name: Ful Medames
+category: beans
+aliases:
+- name: Ful
+- name: Foul
+eaten_in:
+- EG
+- SD
+- ET
+- ER
+description: Slow-cooked broad beans dressed with oil, lemon, garlic and cumin.
+main_ingredients:
+- broad beans
+- oil
+- lemon
+- garlic
+- cumin
+tags:
+- breakfast
+- vegetarian
+images: []
+verified: false

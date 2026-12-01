@@ -1,0 +1,12 @@
+name: Tiramisu
+category: dessert
+description: Layers of coffee-soaked sponge biscuits and mascarpone cream, dusted with cocoa.
+main_ingredients:
+- sponge biscuits
+- mascarpone
+- coffee
+- cocoa
+tags:
+- italian
+images: []
+verified: false

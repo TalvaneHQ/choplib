@@ -1,0 +1,19 @@
+name: Shiro
+category: stew
+aliases:
+- name: Shiro wat
+eaten_in:
+- ET
+- ER
+description: A smooth stew of ground chickpeas simmered with onion, garlic and spices.
+main_ingredients:
+- chickpea flour
+- onion
+- garlic
+- berbere
+served_with:
+- injera
+tags:
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,12 @@
+name: Iced Coffee
+category: hot-drink
+aliases:
+- name: Cold coffee
+- name: Iced latte
+description: Coffee served cold over ice, with or without milk.
+main_ingredients:
+- coffee
+- ice
+- milk
+images: []
+verified: false

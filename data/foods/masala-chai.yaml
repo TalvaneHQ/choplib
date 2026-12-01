@@ -1,0 +1,23 @@
+name: Masala Chai
+category: hot-drink
+aliases:
+- name: Chai
+- name: Spiced tea
+- name: Tea masala
+eaten_in:
+- KE
+- TZ
+- UG
+- IN
+- PK
+description: Black tea boiled with milk, sugar and spices such as ginger and cardamom.
+main_ingredients:
+- black tea
+- milk
+- ginger
+- cardamom
+- sugar
+served_with:
+- mandazi
+images: []
+verified: false

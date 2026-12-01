@@ -1,0 +1,8 @@
+name: Cappuccino
+category: hot-drink
+description: Espresso with steamed milk and a thick layer of milk foam.
+main_ingredients:
+- coffee
+- milk
+images: []
+verified: false

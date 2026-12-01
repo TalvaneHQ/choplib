@@ -1,0 +1,11 @@
+name: Espresso Martini
+category: cocktail
+description: Vodka shaken with espresso and coffee liqueur.
+main_ingredients:
+- vodka
+- espresso
+- coffee liqueur
+tags:
+- alcoholic
+images: []
+verified: false

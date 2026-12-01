@@ -1,0 +1,23 @@
+name: Shakshuka
+category: breakfast
+aliases:
+- name: Shakshouka
+- name: Chakchouka
+eaten_in:
+- TN
+- LY
+- EG
+- MA
+- DZ
+- IL
+description: Eggs poached in a sauce of tomato, pepper and spices.
+main_ingredients:
+- egg
+- tomato
+- pepper
+- onion
+- cumin
+tags:
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,14 @@
+name: Grilled Salmon
+category: protein
+aliases:
+- name: Salmon fillet
+description: A salmon fillet grilled or pan-seared, often with lemon and butter.
+main_ingredients:
+- salmon
+- lemon
+- butter
+served_with:
+- mashed-potatoes
+- steamed-vegetables
+images: []
+verified: false

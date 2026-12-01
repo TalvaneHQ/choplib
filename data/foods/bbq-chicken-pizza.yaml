@@ -1,0 +1,14 @@
+name: BBQ Chicken Pizza
+category: pizza
+aliases:
+- name: Barbecue chicken pizza
+- name: Chicken pizza
+description: Pizza topped with chicken, barbecue sauce, onion and cheese.
+main_ingredients:
+- pizza dough
+- chicken
+- barbecue sauce
+- mozzarella
+- onion
+images: []
+verified: false

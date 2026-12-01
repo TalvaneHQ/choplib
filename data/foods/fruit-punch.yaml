@@ -1,0 +1,11 @@
+name: Fruit Punch
+category: soft-drink
+description: A sweet mixed drink of fruit juices, often with pieces of fruit.
+main_ingredients:
+- fruit juice
+- fruit
+- sugar
+tags:
+- party-food
+images: []
+verified: false

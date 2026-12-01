@@ -1,0 +1,14 @@
+name: Sugarcane Juice
+category: soft-drink
+eaten_in:
+- EG
+- KE
+- TZ
+- IN
+- BR
+description: Fresh juice pressed from sugar cane, often with lime or ginger.
+main_ingredients:
+- sugar cane
+- lime
+images: []
+verified: false

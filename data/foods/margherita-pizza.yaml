@@ -1,0 +1,16 @@
+name: Margherita Pizza
+category: pizza
+aliases:
+- name: Margarita pizza
+- name: Cheese pizza
+description: Pizza topped with tomato sauce, mozzarella and basil.
+main_ingredients:
+- pizza dough
+- tomato
+- mozzarella
+- basil
+tags:
+- italian
+- vegetarian
+images: []
+verified: false

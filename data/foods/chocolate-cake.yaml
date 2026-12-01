@@ -1,0 +1,11 @@
+name: Chocolate Cake
+category: dessert
+description: A rich sponge cake flavoured and iced with chocolate.
+main_ingredients:
+- flour
+- cocoa
+- sugar
+- egg
+- butter
+images: []
+verified: false

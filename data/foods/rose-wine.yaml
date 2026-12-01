@@ -1,0 +1,12 @@
+name: Rosé Wine
+category: wine
+aliases:
+- name: Rose wine
+- name: Rosé
+description: A pink wine, served chilled.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

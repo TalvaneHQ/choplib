@@ -1,0 +1,12 @@
+name: Still Water
+category: soft-drink
+aliases:
+- name: Water
+- name: Bottled water
+- name: Table water
+- name: Mineral water
+description: Plain bottled drinking water.
+main_ingredients:
+- water
+images: []
+verified: false

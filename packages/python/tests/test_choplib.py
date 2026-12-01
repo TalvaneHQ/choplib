@@ -20,7 +20,8 @@ def test_multi_word_prefix():
 
 def test_filters():
     results = choplib.search("soup", limit=50, country="gh")
-    assert results and all("GH" in f.eaten_in for f in results)
+    assert results and all("GH" in f.eaten_in or not f.eaten_in for f in results)
+    assert any("GH" in f.eaten_in for f in results)
     assert all(f.category == "swallow" for f in choplib.search("a", limit=50, category="swallow"))
 
 
@@ -39,3 +40,17 @@ def test_served_with_points_to_real_dishes():
     for food in choplib.all_foods():
         for other in food.served_with:
             assert choplib.get(other) is not None
+
+
+def test_worldwide_dishes_pass_any_country_filter():
+    pizza = choplib.get("margherita-pizza")
+    assert pizza.eaten_in == ()
+    assert pizza in choplib.search("pizza", limit=50, country="NG")
+    assert choplib.get("ugali") not in choplib.search("ugali", country="NG")
+
+
+def test_drinks_and_other_regions_are_searchable():
+    assert choplib.search("mojito")[0].category == "cocktail"
+    assert choplib.search("lager")[0].category == "beer"
+    assert choplib.search("injera")[0].slug == "injera"
+    assert choplib.search("pina colada")[0].slug == "pina-colada"

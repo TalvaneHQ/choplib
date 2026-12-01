@@ -1,0 +1,11 @@
+name: Latte
+category: hot-drink
+aliases:
+- name: Caffe latte
+- name: Cafe latte
+description: Espresso with plenty of steamed milk and a little foam.
+main_ingredients:
+- coffee
+- milk
+images: []
+verified: false

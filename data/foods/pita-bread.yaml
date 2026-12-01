@@ -1,0 +1,12 @@
+name: Pita Bread
+category: bread
+aliases:
+- name: Pitta
+description: A round, soft flatbread with a pocket.
+main_ingredients:
+- flour
+- yeast
+served_with:
+- hummus
+images: []
+verified: false

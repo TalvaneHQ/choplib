@@ -1,0 +1,12 @@
+name: Meatballs
+category: protein
+description: Balls of seasoned minced meat, fried or baked and served in sauce.
+main_ingredients:
+- minced beef
+- onion
+- breadcrumbs
+- tomato
+served_with:
+- mashed-potatoes
+images: []
+verified: false

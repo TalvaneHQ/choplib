@@ -1,0 +1,13 @@
+name: Poulet DG
+category: protein
+eaten_in:
+- CM
+description: Chicken and fried ripe plantain cooked together with vegetables in a tomato sauce.
+main_ingredients:
+- chicken
+- plantain
+- carrot
+- green beans
+- tomato
+images: []
+verified: false

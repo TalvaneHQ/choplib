@@ -1,0 +1,13 @@
+name: Greek Salad
+category: salad
+description: Tomato, cucumber, onion, olives and feta cheese dressed with olive oil.
+main_ingredients:
+- tomato
+- cucumber
+- olives
+- feta cheese
+- olive oil
+tags:
+- vegetarian
+images: []
+verified: false

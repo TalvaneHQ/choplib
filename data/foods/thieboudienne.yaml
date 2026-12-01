@@ -1,0 +1,23 @@
+name: Thieboudienne
+category: rice
+aliases:
+- name: Ceebu jen
+  language: Wolof
+- name: Thiebou dieune
+- name: Tiep
+eaten_in:
+- SN
+- GM
+- MR
+- ML
+- GN
+description: Rice cooked in a tomato sauce with fish and vegetables. The national dish of Senegal.
+main_ingredients:
+- rice
+- fish
+- tomato
+- cassava
+- carrot
+- cabbage
+images: []
+verified: false

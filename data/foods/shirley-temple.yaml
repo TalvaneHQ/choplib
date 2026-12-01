@@ -1,0 +1,11 @@
+name: Shirley Temple
+category: cocktail
+description: Ginger ale or lemon-lime soda with grenadine and a cherry, with no alcohol.
+main_ingredients:
+- ginger ale
+- grenadine
+- cherry
+tags:
+- mocktail
+images: []
+verified: false

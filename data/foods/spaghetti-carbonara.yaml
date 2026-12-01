@@ -1,0 +1,15 @@
+name: Spaghetti Carbonara
+category: pasta
+aliases:
+- name: Carbonara
+description: Spaghetti tossed with egg, hard cheese, cured pork and black pepper.
+main_ingredients:
+- spaghetti
+- egg
+- cheese
+- bacon
+- black pepper
+tags:
+- italian
+images: []
+verified: false

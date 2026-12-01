@@ -1,0 +1,14 @@
+name: Oatmeal
+category: breakfast
+aliases:
+- name: Oats
+- name: Porridge oats
+- name: Oat porridge
+description: Oats cooked soft in water or milk, served with sugar, honey or fruit.
+main_ingredients:
+- oats
+- milk
+tags:
+- vegetarian
+images: []
+verified: false

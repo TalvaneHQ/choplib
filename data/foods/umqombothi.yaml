@@ -1,0 +1,12 @@
+name: Umqombothi
+category: drink
+eaten_in:
+- ZA
+description: A thick, creamy traditional beer brewed from maize and sorghum.
+main_ingredients:
+- maize
+- sorghum malt
+tags:
+- alcoholic
+images: []
+verified: false

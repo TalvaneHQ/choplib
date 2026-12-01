@@ -1,0 +1,11 @@
+name: Fruit Smoothie
+category: soft-drink
+aliases:
+- name: Smoothie
+description: A thick drink of fruit blended with yoghurt, milk or juice.
+main_ingredients:
+- fruit
+- yoghurt
+- milk
+images: []
+verified: false

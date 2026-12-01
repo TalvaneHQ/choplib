@@ -1,0 +1,26 @@
+name: Braai Meat
+category: protein
+aliases:
+- name: Shisa nyama
+- name: Chisa nyama
+- name: Braaivleis
+eaten_in:
+- ZA
+- NA
+- BW
+- ZW
+- LS
+- SZ
+description: Beef, lamb, chicken and sausage grilled over an open wood or charcoal fire.
+main_ingredients:
+- beef
+- lamb
+- chicken
+- sausage
+served_with:
+- pap
+- chakalaka
+tags:
+- bar-food
+images: []
+verified: false

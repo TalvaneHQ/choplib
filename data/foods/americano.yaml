@@ -1,0 +1,8 @@
+name: Americano
+category: hot-drink
+description: Espresso topped up with hot water.
+main_ingredients:
+- coffee
+- water
+images: []
+verified: false

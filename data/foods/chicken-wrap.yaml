@@ -1,0 +1,10 @@
+name: Chicken Wrap
+category: sandwich
+description: Grilled or fried chicken rolled in a flour tortilla with salad and sauce.
+main_ingredients:
+- tortilla
+- chicken
+- lettuce
+- sauce
+images: []
+verified: false

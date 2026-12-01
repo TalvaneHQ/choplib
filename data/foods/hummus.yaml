@@ -1,0 +1,14 @@
+name: Hummus
+category: side
+aliases:
+- name: Houmous
+description: A smooth dip of mashed chickpeas blended with tahini, lemon and garlic.
+main_ingredients:
+- chickpeas
+- tahini
+- lemon
+- garlic
+tags:
+- vegetarian
+images: []
+verified: false

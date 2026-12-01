@@ -1,0 +1,15 @@
+name: Pito
+category: drink
+eaten_in:
+- GH
+- NG
+- BF
+- TG
+description: A traditional beer brewed from fermented millet or sorghum.
+main_ingredients:
+- millet
+- sorghum
+tags:
+- alcoholic
+images: []
+verified: false

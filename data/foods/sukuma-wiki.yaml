@@ -1,0 +1,17 @@
+name: Sukuma Wiki
+category: side
+aliases:
+- name: Collard greens
+eaten_in:
+- KE
+- TZ
+- UG
+description: Collard greens fried with onion and tomato.
+main_ingredients:
+- collard greens
+- onion
+- tomato
+served_with:
+- ugali
+images: []
+verified: false

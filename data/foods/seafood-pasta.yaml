@@ -1,0 +1,13 @@
+name: Seafood Pasta
+category: pasta
+aliases:
+- name: Prawn pasta
+description: Pasta tossed with prawns, squid and other seafood in a tomato or cream sauce.
+main_ingredients:
+- pasta
+- prawns
+- squid
+- garlic
+- tomato
+images: []
+verified: false

@@ -1,0 +1,10 @@
+name: Herbal Tea
+category: hot-drink
+aliases:
+- name: Camomile tea
+- name: Infusion
+description: A caffeine-free hot drink brewed from herbs, flowers or fruit.
+main_ingredients:
+- herbs
+images: []
+verified: false

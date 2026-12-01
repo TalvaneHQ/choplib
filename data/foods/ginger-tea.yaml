@@ -1,0 +1,11 @@
+name: Ginger Tea
+category: hot-drink
+aliases:
+- name: Lemon and ginger tea
+description: A hot drink of fresh ginger steeped in water, often with lemon and honey.
+main_ingredients:
+- ginger
+- lemon
+- honey
+images: []
+verified: false

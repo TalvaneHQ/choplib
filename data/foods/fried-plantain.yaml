@@ -3,9 +3,13 @@ category: side
 aliases:
 - name: Dodo
   language: Yoruba
+- name: Alloco
 eaten_in:
 - NG
 - GH
+- CI
+- CM
+- BF
 description: Slices of ripe plantain fried until golden and sweet.
 main_ingredients:
 - ripe plantain

@@ -1,0 +1,15 @@
+name: Nshima
+category: swallow
+aliases:
+- name: Nsima
+  language: Chichewa
+eaten_in:
+- ZM
+- MW
+description: A thick maize meal staple served with relishes of vegetables, fish or meat.
+main_ingredients:
+- maize flour
+served_with:
+- kapenta
+images: []
+verified: false

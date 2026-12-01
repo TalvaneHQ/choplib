@@ -1,0 +1,13 @@
+name: Omelette
+category: breakfast
+aliases:
+- name: Omelet
+- name: Plain omelette
+description: Beaten eggs fried flat and folded, plain or filled with cheese, onion, tomato or ham.
+main_ingredients:
+- egg
+- butter
+served_with:
+- toast
+images: []
+verified: false

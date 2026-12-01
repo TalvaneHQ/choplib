@@ -1,0 +1,18 @@
+name: Eru
+category: soup
+aliases:
+- name: Eru soup
+eaten_in:
+- CM
+- NG
+description: Shredded eru leaves cooked with waterleaf, palm oil, cow skin and smoked fish.
+main_ingredients:
+- eru leaves
+- waterleaf
+- palm oil
+- cow skin
+- smoked fish
+served_with:
+- fufu
+images: []
+verified: false

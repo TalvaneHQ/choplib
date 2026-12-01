@@ -1,0 +1,13 @@
+name: Scrambled Eggs
+category: breakfast
+description: Eggs stirred gently over heat until softly set.
+main_ingredients:
+- egg
+- butter
+- milk
+served_with:
+- toast
+tags:
+- vegetarian
+images: []
+verified: false

@@ -1,0 +1,11 @@
+name: Lemonade
+category: soft-drink
+aliases:
+- name: Fresh lemonade
+description: A drink of lemon juice, water and sugar.
+main_ingredients:
+- lemon
+- sugar
+- water
+images: []
+verified: false

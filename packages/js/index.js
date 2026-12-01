@@ -1,4 +1,4 @@
-// ChopLib: an open catalogue of local dishes with names and freely reusable images.
+// ChopLib: an open catalogue of dishes and drinks with names and freely reusable images.
 // The data ships inside the package. No network calls, no dependencies, no install scripts.
 import bundle from "./data/foods.js";
 
@@ -47,7 +47,8 @@ export function search(query, { limit = 10, category, country } = {}) {
   const hits = [];
   for (const food of FOODS) {
     if (category && food.category !== category) continue;
-    if (cc && !(food.eaten_in || []).includes(cc)) continue;
+    // No eaten_in means the dish is eaten worldwide, so it passes any country filter.
+    if (cc && food.eaten_in?.length && !food.eaten_in.includes(cc)) continue;
     let best = 0;
     food._search.forEach((term, i) => {
       best = Math.max(best, score(q, words, term, i === 0));

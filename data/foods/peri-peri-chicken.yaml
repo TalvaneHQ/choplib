@@ -1,0 +1,21 @@
+name: Peri-Peri Chicken
+category: protein
+aliases:
+- name: Piri-piri chicken
+- name: Frango piri-piri
+  language: Portuguese
+eaten_in:
+- MZ
+- AO
+- ZA
+- PT
+description: Chicken marinated in a hot chilli, garlic and lemon sauce, then flame-grilled.
+main_ingredients:
+- chicken
+- chilli
+- garlic
+- lemon
+served_with:
+- french-fries
+images: []
+verified: false

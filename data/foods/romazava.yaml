@@ -1,0 +1,14 @@
+name: Romazava
+category: soup
+eaten_in:
+- MG
+description: A light broth of beef and mixed leafy greens, eaten with rice.
+main_ingredients:
+- beef
+- leafy greens
+- ginger
+- tomato
+served_with:
+- white-rice
+images: []
+verified: false

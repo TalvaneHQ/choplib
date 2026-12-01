@@ -1,0 +1,12 @@
+name: Diet Cola
+category: soft-drink
+aliases:
+- name: Sugar-free cola
+- name: Zero sugar cola
+description: A cola drink sweetened without sugar.
+main_ingredients:
+- carbonated water
+- sweetener
+- cola flavour
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Cream Liqueur
+category: spirit
+aliases:
+- name: Irish cream
+description: A sweet liqueur of cream blended with whisky or another spirit.
+main_ingredients:
+- cream
+- whisky
+- sugar
+tags:
+- alcoholic
+images: []
+verified: false

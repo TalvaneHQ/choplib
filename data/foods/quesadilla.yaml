@@ -1,0 +1,11 @@
+name: Quesadilla
+category: sandwich
+description: A tortilla filled with melted cheese and often chicken, folded and toasted.
+main_ingredients:
+- tortilla
+- cheese
+- chicken
+tags:
+- mexican
+images: []
+verified: false

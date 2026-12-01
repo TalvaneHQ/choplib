@@ -1,0 +1,9 @@
+name: Tuna Sandwich
+category: sandwich
+description: A sandwich filled with tuna mixed with mayonnaise, often with sweetcorn or cucumber.
+main_ingredients:
+- bread
+- tuna
+- mayonnaise
+images: []
+verified: false

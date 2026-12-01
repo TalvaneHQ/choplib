@@ -1,0 +1,14 @@
+name: Grilled Cheese Sandwich
+category: sandwich
+aliases:
+- name: Cheese toastie
+- name: Toasted cheese sandwich
+description: Bread filled with cheese and toasted until golden and melted.
+main_ingredients:
+- bread
+- cheese
+- butter
+tags:
+- vegetarian
+images: []
+verified: false

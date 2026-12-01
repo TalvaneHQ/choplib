@@ -1,0 +1,10 @@
+name: Tea
+category: hot-drink
+aliases:
+- name: Black tea
+- name: English tea
+description: Black tea brewed with hot water, served with milk and sugar on the side.
+main_ingredients:
+- black tea
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Kitfo
+category: protein
+eaten_in:
+- ET
+description: Finely minced beef seasoned with spiced butter and chilli, served raw or lightly cooked.
+main_ingredients:
+- beef
+- spiced butter
+- chilli
+served_with:
+- injera
+images: []
+verified: false

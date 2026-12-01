@@ -1,0 +1,13 @@
+name: French Toast
+category: breakfast
+aliases:
+- name: Eggy bread
+description: Bread soaked in beaten egg and milk, then fried until golden.
+main_ingredients:
+- bread
+- egg
+- milk
+tags:
+- vegetarian
+images: []
+verified: false

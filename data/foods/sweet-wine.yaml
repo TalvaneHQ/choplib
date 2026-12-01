@@ -1,0 +1,12 @@
+name: Sweet Wine
+category: wine
+aliases:
+- name: Dessert wine
+- name: Sweet red wine
+description: A wine with noticeable sweetness.
+main_ingredients:
+- grapes
+tags:
+- alcoholic
+images: []
+verified: false

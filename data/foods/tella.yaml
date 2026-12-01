@@ -1,0 +1,16 @@
+name: Tella
+category: drink
+aliases:
+- name: Suwa
+eaten_in:
+- ET
+- ER
+description: A home-brewed beer made from teff, barley or sorghum with gesho leaves.
+main_ingredients:
+- barley
+- teff
+- gesho
+tags:
+- alcoholic
+images: []
+verified: false

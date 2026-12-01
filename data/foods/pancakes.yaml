@@ -1,0 +1,14 @@
+name: Pancakes
+category: breakfast
+aliases:
+- name: Flapjacks
+description: Soft, flat cakes of fried batter, served with syrup, honey or fruit.
+main_ingredients:
+- flour
+- egg
+- milk
+- syrup
+tags:
+- vegetarian
+images: []
+verified: false

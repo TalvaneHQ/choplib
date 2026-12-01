@@ -1,0 +1,14 @@
+name: Chicken Burger
+category: sandwich
+aliases:
+- name: Crispy chicken burger
+description: A fried or grilled chicken fillet in a bun with lettuce and mayonnaise.
+main_ingredients:
+- chicken fillet
+- bun
+- lettuce
+- mayonnaise
+served_with:
+- french-fries
+images: []
+verified: false

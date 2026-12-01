@@ -1,0 +1,13 @@
+name: Baguette
+category: bread
+aliases:
+- name: French bread
+- name: French stick
+description: A long loaf of bread with a crisp crust.
+main_ingredients:
+- flour
+- yeast
+tags:
+- french
+images: []
+verified: false

@@ -11,7 +11,8 @@ test("alias search", () => {
 test("multi-word prefix", () => assert.equal(search("pou ya")[0].slug, "pounded-yam"));
 test("country filter", () => {
   const r = search("soup", { limit: 50, country: "gh" });
-  assert.ok(r.length && r.every((f) => f.eaten_in.includes("GH")));
+  assert.ok(r.length && r.every((f) => !f.eaten_in?.length || f.eaten_in.includes("GH")));
+  assert.ok(r.some((f) => f.eaten_in?.includes("GH")));
 });
 test("get and missing", () => {
   assert.equal(get("waakye").name, "Waakye");
@@ -26,4 +27,15 @@ test("empty query and limits", () => {
 test("every bundled dish is returned", () => {
   assert.ok(meta.count > 0);
   assert.equal(allFoods().length, meta.count);
+});
+test("worldwide dishes pass any country filter", () => {
+  assert.equal(get("margherita-pizza").eaten_in, undefined);
+  assert.ok(search("pizza", { limit: 50, country: "NG" }).some((f) => f.slug === "margherita-pizza"));
+  assert.equal(search("ugali", { country: "NG" }).some((f) => f.slug === "ugali"), false);
+});
+test("drinks and other regions are searchable", () => {
+  assert.equal(search("mojito")[0].category, "cocktail");
+  assert.equal(search("lager")[0].category, "beer");
+  assert.equal(search("injera")[0].slug, "injera");
+  assert.equal(search("pina colada")[0].slug, "pina-colada");
 });

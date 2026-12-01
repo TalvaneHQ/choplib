@@ -1,0 +1,14 @@
+name: Club Sandwich
+category: sandwich
+description: A layered toasted sandwich of chicken, bacon, egg, lettuce and tomato.
+main_ingredients:
+- bread
+- chicken
+- bacon
+- egg
+- lettuce
+- tomato
+served_with:
+- french-fries
+images: []
+verified: false

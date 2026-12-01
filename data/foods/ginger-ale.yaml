@@ -1,0 +1,9 @@
+name: Ginger Ale
+category: soft-drink
+description: A light fizzy drink flavoured with ginger, often used as a mixer.
+main_ingredients:
+- carbonated water
+- sugar
+- ginger
+images: []
+verified: false

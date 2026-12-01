@@ -1,0 +1,11 @@
+name: Moscow Mule
+category: cocktail
+description: Vodka, ginger beer and lime, served over ice.
+main_ingredients:
+- vodka
+- ginger beer
+- lime
+tags:
+- alcoholic
+images: []
+verified: false

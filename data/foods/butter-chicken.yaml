@@ -1,0 +1,18 @@
+name: Butter Chicken
+category: curry
+aliases:
+- name: Murgh makhani
+description: Grilled chicken in a mild, creamy tomato and butter sauce.
+main_ingredients:
+- chicken
+- tomato
+- butter
+- cream
+- spices
+served_with:
+- naan
+- basmati-rice
+tags:
+- indian
+images: []
+verified: false

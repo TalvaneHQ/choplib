@@ -1,0 +1,13 @@
+name: Cachupa
+category: stew
+eaten_in:
+- CV
+description: A slow-cooked stew of hominy corn and beans with fish or meat.
+main_ingredients:
+- hominy corn
+- beans
+- pork
+- fish
+- cassava
+images: []
+verified: false

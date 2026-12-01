@@ -1,0 +1,14 @@
+name: Lamb Chops
+category: protein
+aliases:
+- name: Grilled lamb chops
+description: Lamb cutlets on the bone, seasoned and grilled.
+main_ingredients:
+- lamb
+- garlic
+- rosemary
+served_with:
+- mashed-potatoes
+- steamed-vegetables
+images: []
+verified: false

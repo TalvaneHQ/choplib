@@ -1,0 +1,11 @@
+name: Cider
+category: beer
+aliases:
+- name: Apple cider
+description: An alcoholic drink made from fermented apple juice.
+main_ingredients:
+- apple
+tags:
+- alcoholic
+images: []
+verified: false

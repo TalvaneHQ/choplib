@@ -1,0 +1,11 @@
+name: Old Fashioned
+category: cocktail
+description: Whisky stirred with sugar and bitters over ice.
+main_ingredients:
+- whisky
+- sugar
+- bitters
+tags:
+- alcoholic
+images: []
+verified: false

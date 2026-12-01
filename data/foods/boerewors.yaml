@@ -1,0 +1,19 @@
+name: Boerewors
+category: protein
+aliases:
+- name: Wors
+eaten_in:
+- ZA
+- NA
+- BW
+- ZW
+description: A coiled, coarsely ground beef sausage seasoned with coriander, grilled over coals.
+main_ingredients:
+- beef
+- coriander
+- spices
+served_with:
+- pap
+- chakalaka
+images: []
+verified: false

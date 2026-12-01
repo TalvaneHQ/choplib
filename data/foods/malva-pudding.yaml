@@ -1,0 +1,13 @@
+name: Malva Pudding
+category: dessert
+eaten_in:
+- ZA
+description: A soft, spongy baked pudding made with apricot jam and soaked in a warm cream sauce.
+main_ingredients:
+- flour
+- apricot jam
+- cream
+- sugar
+- butter
+images: []
+verified: false

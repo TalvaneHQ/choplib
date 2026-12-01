@@ -1,0 +1,18 @@
+name: Grilled Tilapia
+category: protein
+aliases:
+- name: Banku and tilapia
+eaten_in:
+- GH
+- TG
+description: Whole tilapia rubbed with ginger, garlic and pepper, then grilled over charcoal.
+main_ingredients:
+- tilapia
+- ginger
+- garlic
+- pepper
+served_with:
+- banku
+- shito
+images: []
+verified: false

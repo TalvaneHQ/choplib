@@ -1,0 +1,17 @@
+name: Chicken Stir-Fry
+category: protein
+aliases:
+- name: Stir-fried chicken
+description: Strips of chicken fried quickly with vegetables and soy sauce.
+main_ingredients:
+- chicken
+- peppers
+- onion
+- soy sauce
+served_with:
+- egg-fried-rice
+- white-rice
+tags:
+- chinese
+images: []
+verified: false

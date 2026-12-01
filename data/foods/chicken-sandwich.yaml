@@ -1,0 +1,10 @@
+name: Chicken Sandwich
+category: sandwich
+description: A sandwich filled with sliced or shredded chicken, lettuce and mayonnaise.
+main_ingredients:
+- bread
+- chicken
+- lettuce
+- mayonnaise
+images: []
+verified: false

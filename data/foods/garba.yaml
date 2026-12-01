@@ -1,0 +1,12 @@
+name: Garba
+category: street-food
+eaten_in:
+- CI
+description: Attiéké served with fried tuna, chopped onion, tomato and chilli.
+main_ingredients:
+- cassava
+- tuna
+- onion
+- chilli
+images: []
+verified: false

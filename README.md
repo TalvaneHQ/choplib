@@ -1,10 +1,11 @@
 # ChopLib
 
-**An open catalogue of local dishes, with names and freely reusable images, for any app.**
+**An open catalogue of dishes and drinks, with names and freely reusable images, for any app.**
 
 Building a menu, an ordering app or a stock list? Type "ama" and get Amala with a photo,
-instead of typing every dish by hand and hunting for images. ChopLib starts with Nigeria and
-Ghana and grows with its contributors.
+instead of typing every dish by hand and hunting for images. ChopLib covers what restaurants and
+hotels actually serve: African dishes from across the continent, international dishes, and
+drinks from water and juice to cocktails, beer, wine and spirits.
 
 An open source project by **Talvane**. Data: CC0. Code: MIT.
 
@@ -72,6 +73,9 @@ and image. The slug lets you pull improvements later, and you can always swap in
 Every image says whether it's a `photo`, an `illustration` or `ai-generated`, so apps can choose
 to show real photos only.
 
+`eaten_in` lists the countries where a dish is commonly eaten. A dish with no `eaten_in`, such
+as pizza or cola, is eaten worldwide: the packages keep it in results for any country filter.
+
 ## Contribute
 
 Add dishes, photos and other names: see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -79,8 +83,9 @@ Security model and reporting: [SECURITY.md](SECURITY.md). Design: [docs/design.m
 
 ## Status
 
-v0.1: 122 dishes from Nigeria and Ghana, waiting for photos and for people who know each dish
-to verify them.
+v0.1: 439 dishes and drinks. Nigeria and Ghana are covered most deeply, with a first set from
+the rest of Africa, international staples and drinks. All are waiting for photos and for people
+who know each one to verify them.
 
 Coming next: photos, a simple web form so non-developers can contribute, and **ShelfLib**, the
 sibling catalogue for packaged products and barcodes.

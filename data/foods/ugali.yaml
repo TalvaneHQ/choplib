@@ -1,0 +1,20 @@
+name: Ugali
+category: swallow
+aliases:
+- name: Posho
+- name: Sima
+eaten_in:
+- KE
+- TZ
+- UG
+- RW
+- BI
+description: A firm maize meal staple, stirred until stiff and eaten by hand with stew, greens or grilled
+  meat.
+main_ingredients:
+- maize flour
+served_with:
+- sukuma-wiki
+- nyama-choma
+images: []
+verified: false

@@ -1,0 +1,12 @@
+name: Hawaiian Pizza
+category: pizza
+aliases:
+- name: Ham and pineapple pizza
+description: Pizza topped with ham, pineapple, tomato sauce and cheese.
+main_ingredients:
+- pizza dough
+- ham
+- pineapple
+- mozzarella
+images: []
+verified: false

@@ -1,0 +1,15 @@
+name: Kebab
+category: protein
+aliases:
+- name: Shish kebab
+- name: Kebabs
+description: Pieces of marinated meat grilled on skewers.
+main_ingredients:
+- lamb
+- chicken
+- onion
+- peppers
+served_with:
+- hummus
+images: []
+verified: false

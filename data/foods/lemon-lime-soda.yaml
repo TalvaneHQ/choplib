@@ -1,0 +1,13 @@
+name: Lemon-Lime Soda
+category: soft-drink
+aliases:
+- name: Lemon soft drink
+- name: Lemonade soda
+description: A clear, sweet fizzy drink flavoured with lemon and lime.
+main_ingredients:
+- carbonated water
+- sugar
+- lemon
+- lime
+images: []
+verified: false

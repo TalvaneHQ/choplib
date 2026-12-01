@@ -1,0 +1,11 @@
+name: Wheat Beer
+category: beer
+description: A cloudy, light beer brewed with a large share of wheat.
+main_ingredients:
+- wheat
+- barley malt
+- hops
+tags:
+- alcoholic
+images: []
+verified: false

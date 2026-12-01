@@ -1,0 +1,20 @@
+name: Vetkoek
+category: snack
+aliases:
+- name: Fat cakes
+- name: Amagwinya
+- name: Magwinya
+eaten_in:
+- ZA
+- BW
+- NA
+- LS
+description: Fried balls of bread dough, eaten plain or filled with mince, jam or cheese.
+main_ingredients:
+- flour
+- yeast
+- oil
+tags:
+- street-food
+images: []
+verified: false

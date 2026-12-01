@@ -1,0 +1,10 @@
+name: Bitter Lemon
+category: soft-drink
+description: A sharp, slightly bitter fizzy lemon drink.
+main_ingredients:
+- carbonated water
+- lemon
+- quinine
+- sugar
+images: []
+verified: false

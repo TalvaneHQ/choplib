@@ -1,0 +1,16 @@
+name: Malt Drink
+category: soft-drink
+aliases:
+- name: Malt
+eaten_in:
+- NG
+- GH
+- CM
+- KE
+- ZA
+description: A dark, sweet, non-alcoholic drink brewed from malted barley.
+main_ingredients:
+- malted barley
+- sugar
+images: []
+verified: false

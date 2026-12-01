@@ -1,0 +1,13 @@
+name: Toast
+category: bread
+aliases:
+- name: Toast bread
+- name: Buttered toast
+description: Sliced bread browned and served with butter or jam.
+main_ingredients:
+- bread
+- butter
+tags:
+- breakfast
+images: []
+verified: false

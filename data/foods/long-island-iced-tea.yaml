@@ -1,0 +1,15 @@
+name: Long Island Iced Tea
+category: cocktail
+aliases:
+- name: Long Island
+description: A strong mix of vodka, gin, rum, tequila and orange liqueur topped with cola.
+main_ingredients:
+- vodka
+- gin
+- rum
+- tequila
+- cola
+tags:
+- alcoholic
+images: []
+verified: false

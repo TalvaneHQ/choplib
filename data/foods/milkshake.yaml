@@ -1,0 +1,11 @@
+name: Milkshake
+category: soft-drink
+aliases:
+- name: Shake
+description: Milk blended with ice cream and flavouring such as vanilla, chocolate or strawberry.
+main_ingredients:
+- milk
+- ice cream
+- flavouring
+images: []
+verified: false

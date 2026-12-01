@@ -1,0 +1,14 @@
+name: Fish Fingers
+category: snack
+aliases:
+- name: Fish sticks
+description: Strips of white fish coated in breadcrumbs and fried.
+main_ingredients:
+- white fish
+- breadcrumbs
+served_with:
+- french-fries
+tags:
+- kids
+images: []
+verified: false

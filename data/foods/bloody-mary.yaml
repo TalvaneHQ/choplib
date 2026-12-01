@@ -1,0 +1,12 @@
+name: Bloody Mary
+category: cocktail
+description: Vodka and tomato juice seasoned with lemon, pepper and hot sauce.
+main_ingredients:
+- vodka
+- tomato juice
+- lemon
+- hot sauce
+tags:
+- alcoholic
+images: []
+verified: false

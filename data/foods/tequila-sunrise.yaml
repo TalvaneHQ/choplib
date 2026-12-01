@@ -1,0 +1,11 @@
+name: Tequila Sunrise
+category: cocktail
+description: Tequila and orange juice with grenadine sinking to the bottom of the glass.
+main_ingredients:
+- tequila
+- orange juice
+- grenadine
+tags:
+- alcoholic
+images: []
+verified: false

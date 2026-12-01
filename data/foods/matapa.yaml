@@ -1,0 +1,14 @@
+name: Matapa
+category: stew
+eaten_in:
+- MZ
+description: Cassava leaves stewed with ground peanuts and coconut milk, often with prawns or crab.
+main_ingredients:
+- cassava leaves
+- peanuts
+- coconut milk
+- prawns
+served_with:
+- white-rice
+images: []
+verified: false

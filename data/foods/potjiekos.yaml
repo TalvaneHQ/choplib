@@ -1,0 +1,17 @@
+name: Potjiekos
+category: stew
+aliases:
+- name: Potjie
+eaten_in:
+- ZA
+- NA
+description: Meat and vegetables layered and cooked slowly in a three-legged cast-iron pot over coals.
+main_ingredients:
+- beef
+- lamb
+- potato
+- vegetables
+served_with:
+- pap
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Piña Colada
+category: cocktail
+aliases:
+- name: Pina colada
+description: Rum blended with coconut cream and pineapple juice.
+main_ingredients:
+- rum
+- coconut cream
+- pineapple juice
+tags:
+- alcoholic
+images: []
+verified: false

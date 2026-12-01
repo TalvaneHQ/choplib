@@ -1,0 +1,12 @@
+name: Chicken Soup
+category: soup
+aliases:
+- name: Cream of chicken soup
+description: A light or creamy soup of chicken and vegetables.
+main_ingredients:
+- chicken
+- carrot
+- onion
+- celery
+images: []
+verified: false

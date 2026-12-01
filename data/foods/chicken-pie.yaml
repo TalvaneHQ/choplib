@@ -1,0 +1,9 @@
+name: Chicken Pie
+category: snack
+description: A baked pastry filled with chicken in a creamy sauce.
+main_ingredients:
+- pastry
+- chicken
+- vegetables
+images: []
+verified: false

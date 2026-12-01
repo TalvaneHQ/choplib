@@ -1,0 +1,11 @@
+name: Margarita
+category: cocktail
+description: Tequila, orange liqueur and lime juice, served in a salt-rimmed glass.
+main_ingredients:
+- tequila
+- orange liqueur
+- lime
+tags:
+- alcoholic
+images: []
+verified: false

@@ -1,0 +1,20 @@
+name: Pilau
+category: rice
+aliases:
+- name: Pilau rice
+- name: Pilaf
+eaten_in:
+- KE
+- TZ
+- UG
+description: Rice cooked in a spiced broth with meat, cumin, cardamom and cloves.
+main_ingredients:
+- rice
+- beef
+- cumin
+- cardamom
+- onion
+served_with:
+- kachumbari
+images: []
+verified: false

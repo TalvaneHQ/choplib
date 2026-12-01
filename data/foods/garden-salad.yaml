@@ -1,0 +1,15 @@
+name: Garden Salad
+category: salad
+aliases:
+- name: Green salad
+- name: Side salad
+description: A simple salad of lettuce, tomato, cucumber and onion.
+main_ingredients:
+- lettuce
+- tomato
+- cucumber
+- onion
+tags:
+- vegetarian
+images: []
+verified: false

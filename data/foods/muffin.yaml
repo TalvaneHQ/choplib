@@ -1,0 +1,10 @@
+name: Muffin
+category: dessert
+description: A small, soft individual cake, plain or with chocolate chips or fruit.
+main_ingredients:
+- flour
+- sugar
+- egg
+- butter
+images: []
+verified: false

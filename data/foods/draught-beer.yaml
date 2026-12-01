@@ -1,0 +1,13 @@
+name: Draught Beer
+category: beer
+aliases:
+- name: Draft beer
+- name: Beer on tap
+description: Beer served from a keg or tap by the glass.
+main_ingredients:
+- barley malt
+- hops
+tags:
+- alcoholic
+images: []
+verified: false

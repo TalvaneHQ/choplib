@@ -1,0 +1,17 @@
+name: Ndolé
+category: stew
+aliases:
+- name: Ndole
+eaten_in:
+- CM
+description: Bitterleaf stewed with ground peanuts, with beef, fish or prawns.
+main_ingredients:
+- bitterleaf
+- peanuts
+- beef
+- prawns
+served_with:
+- boiled-plantain
+- white-rice
+images: []
+verified: false

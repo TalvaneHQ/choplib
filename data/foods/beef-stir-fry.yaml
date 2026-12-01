@@ -1,0 +1,17 @@
+name: Beef Stir-Fry
+category: protein
+aliases:
+- name: Stir-fried beef
+description: Strips of beef fried quickly with vegetables and a savoury sauce.
+main_ingredients:
+- beef
+- peppers
+- onion
+- soy sauce
+served_with:
+- egg-fried-rice
+- white-rice
+tags:
+- chinese
+images: []
+verified: false

@@ -1,0 +1,11 @@
+name: Garlic Bread
+category: bread
+description: Bread spread with garlic butter and baked until crisp.
+main_ingredients:
+- bread
+- garlic
+- butter
+tags:
+- vegetarian
+images: []
+verified: false

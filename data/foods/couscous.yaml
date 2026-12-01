@@ -1,0 +1,19 @@
+name: Couscous
+category: rice
+aliases:
+- name: Seksu
+- name: Kuskus
+eaten_in:
+- MA
+- DZ
+- TN
+- LY
+- MR
+description: Steamed semolina grains served with a stew of vegetables and meat.
+main_ingredients:
+- semolina
+- vegetables
+- lamb
+- chickpeas
+images: []
+verified: false

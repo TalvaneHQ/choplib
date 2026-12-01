@@ -1,0 +1,13 @@
+name: Cookies
+category: dessert
+aliases:
+- name: Biscuits
+- name: Chocolate chip cookies
+description: Small, sweet baked biscuits, often with chocolate chips.
+main_ingredients:
+- flour
+- sugar
+- butter
+- chocolate chips
+images: []
+verified: false

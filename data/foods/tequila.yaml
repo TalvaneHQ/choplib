@@ -1,0 +1,9 @@
+name: Tequila
+category: spirit
+description: A Mexican spirit distilled from the blue agave plant.
+main_ingredients:
+- agave
+tags:
+- alcoholic
+images: []
+verified: false

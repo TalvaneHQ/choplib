@@ -1,0 +1,11 @@
+name: Caipirinha
+category: cocktail
+description: Brazilian sugar cane spirit muddled with lime and sugar.
+main_ingredients:
+- cachaca
+- lime
+- sugar
+tags:
+- alcoholic
+images: []
+verified: false

@@ -1,0 +1,13 @@
+name: Paella
+category: rice
+description: Saffron rice cooked in a wide pan with seafood, chicken and vegetables.
+main_ingredients:
+- rice
+- saffron
+- prawns
+- chicken
+- peppers
+tags:
+- spanish
+images: []
+verified: false

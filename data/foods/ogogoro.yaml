@@ -1,0 +1,14 @@
+name: Ogogoro
+category: spirit
+aliases:
+- name: Kai-kai
+- name: Sapele water
+eaten_in:
+- NG
+description: A strong clear spirit distilled from fermented palm sap.
+main_ingredients:
+- palm sap
+tags:
+- alcoholic
+images: []
+verified: false

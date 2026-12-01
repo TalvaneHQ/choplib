@@ -1,0 +1,16 @@
+name: Herbal Bitters
+category: spirit
+aliases:
+- name: Bitters
+eaten_in:
+- NG
+- GH
+description: A dark alcoholic drink infused with roots, barks and herbs.
+main_ingredients:
+- alcohol
+- herbs
+- roots
+tags:
+- alcoholic
+images: []
+verified: false

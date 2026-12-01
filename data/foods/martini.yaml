@@ -1,0 +1,12 @@
+name: Martini
+category: cocktail
+aliases:
+- name: Dry martini
+description: Gin or vodka stirred with dry vermouth, served with an olive or lemon twist.
+main_ingredients:
+- gin
+- dry vermouth
+tags:
+- alcoholic
+images: []
+verified: false

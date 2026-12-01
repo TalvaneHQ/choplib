@@ -1,0 +1,12 @@
+name: Chicken Salad
+category: salad
+aliases:
+- name: Grilled chicken salad
+description: Mixed salad leaves topped with sliced grilled chicken.
+main_ingredients:
+- chicken
+- lettuce
+- tomato
+- cucumber
+images: []
+verified: false

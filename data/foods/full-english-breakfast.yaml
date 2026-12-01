@@ -1,0 +1,16 @@
+name: Full English Breakfast
+category: breakfast
+aliases:
+- name: English breakfast
+- name: Full breakfast
+description: A cooked breakfast plate of eggs, sausage, bacon, baked beans, tomato and toast.
+main_ingredients:
+- egg
+- sausage
+- bacon
+- baked beans
+- toast
+tags:
+- british
+images: []
+verified: false

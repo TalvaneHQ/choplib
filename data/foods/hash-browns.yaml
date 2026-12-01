@@ -1,0 +1,10 @@
+name: Hash Browns
+category: breakfast
+description: Patties of grated potato fried until crisp.
+main_ingredients:
+- potato
+- oil
+tags:
+- vegetarian
+images: []
+verified: false

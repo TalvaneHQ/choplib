@@ -1,0 +1,24 @@
+name: Falafel
+category: street-food
+aliases:
+- name: Ta'amiya
+eaten_in:
+- EG
+- SD
+- LB
+- JO
+- SY
+- IL
+- PS
+description: Deep-fried balls of ground broad beans or chickpeas with herbs.
+main_ingredients:
+- broad beans
+- chickpeas
+- herbs
+- oil
+served_with:
+- hummus
+tags:
+- vegetarian
+images: []
+verified: false

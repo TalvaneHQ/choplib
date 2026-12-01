@@ -1,0 +1,11 @@
+name: Iced Tea
+category: soft-drink
+aliases:
+- name: Ice tea
+description: Chilled sweetened tea, often flavoured with lemon or peach.
+main_ingredients:
+- tea
+- sugar
+- lemon
+images: []
+verified: false

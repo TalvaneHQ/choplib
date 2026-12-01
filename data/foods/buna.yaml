@@ -1,0 +1,12 @@
+name: Buna
+category: hot-drink
+aliases:
+- name: Ethiopian coffee
+eaten_in:
+- ET
+- ER
+description: Coffee roasted, ground and brewed fresh in a clay pot as part of a coffee ceremony.
+main_ingredients:
+- coffee
+images: []
+verified: false

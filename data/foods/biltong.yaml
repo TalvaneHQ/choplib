@@ -1,0 +1,17 @@
+name: Biltong
+category: snack
+eaten_in:
+- ZA
+- NA
+- BW
+- ZW
+description: Strips of beef or game cured with vinegar and spices, then air-dried.
+main_ingredients:
+- beef
+- vinegar
+- coriander
+- salt
+tags:
+- bar-food
+images: []
+verified: false

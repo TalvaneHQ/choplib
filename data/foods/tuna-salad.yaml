@@ -1,0 +1,10 @@
+name: Tuna Salad
+category: salad
+description: Mixed salad with tuna, egg and vegetables.
+main_ingredients:
+- tuna
+- lettuce
+- egg
+- tomato
+images: []
+verified: false

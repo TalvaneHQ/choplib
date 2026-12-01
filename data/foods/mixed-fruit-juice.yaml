@@ -1,0 +1,12 @@
+name: Mixed Fruit Juice
+category: soft-drink
+aliases:
+- name: Fruit cocktail juice
+- name: Fresh juice
+description: A blend of several fresh fruit juices.
+main_ingredients:
+- pineapple
+- orange
+- watermelon
+images: []
+verified: false

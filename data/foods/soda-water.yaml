@@ -1,0 +1,9 @@
+name: Soda Water
+category: soft-drink
+aliases:
+- name: Club soda
+description: Plain carbonated water used as a mixer.
+main_ingredients:
+- carbonated water
+images: []
+verified: false

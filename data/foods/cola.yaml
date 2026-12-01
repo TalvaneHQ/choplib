@@ -1,0 +1,11 @@
+name: Cola
+category: soft-drink
+aliases:
+- name: Cola drink
+description: A sweet, dark fizzy drink flavoured with cola.
+main_ingredients:
+- carbonated water
+- sugar
+- cola flavour
+images: []
+verified: false

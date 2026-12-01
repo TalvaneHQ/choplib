@@ -4,8 +4,10 @@ Date: 2026-12-01. Status: accepted, first version under construction.
 
 ## What and why
 
-ChopLib is an open catalogue of local dishes, starting with Nigeria and Ghana, with names, other
-names, short facts and freely reusable images. Developers use it in their own apps (Django,
+ChopLib is an open catalogue of dishes and drinks, with names, other names, short facts and
+freely reusable images. It aims to hold everything a restaurant or hotel might put on a menu:
+African dishes from across the continent, international dishes, and drinks. It started with
+Nigeria and Ghana. Developers use it in their own apps (Django,
 React, mobile) for menus, ordering and stock lists, so nobody has to type "Amala" and hunt for a
 photo again. It is an open source project from Talvane, and Talvane's own products use it too.
 
@@ -61,8 +63,23 @@ Chosen: **C**, starting with A.
 - Seed records start with `verified: false` until someone who knows the dish checks them.
 - Hosting: GitHub Pages for the static API. Base URL is set in `choplib.toml`.
 
+## Scope (changed 2026-12-01)
+
+The first version covered Nigeria and Ghana only. The scope is now all of Africa, international
+dishes and drinks, because the restaurants and hotels using it serve all three and need one
+place to look. Consequences:
+
+- `eaten_in` accepts every ISO country code. A record with no `eaten_in` is eaten worldwide,
+  and the packages keep it in results for any country filter.
+- Drinks have their own categories: local drinks, soft drinks, hot drinks, cocktails, beer,
+  wine and spirits.
+- International dishes carry a cuisine tag such as `italian` or `chinese` where one clearly
+  applies.
+
 ## Left for later
 
 - The pull-request web form (approach C).
 - Server-side search, only if the catalogue outgrows client-side search.
-- More countries.
+- Deeper coverage of each region. The scope is already worldwide (see below).
+- Branded drinks and packaged products. These belong in ShelfLib; ChopLib lists the generic
+  drink, such as cola or lager.

@@ -1,0 +1,15 @@
+name: Harissa
+category: condiment
+eaten_in:
+- TN
+- DZ
+- LY
+- MA
+description: A hot paste of dried red chillies, garlic, spices and olive oil.
+main_ingredients:
+- chilli
+- garlic
+- cumin
+- olive oil
+images: []
+verified: false

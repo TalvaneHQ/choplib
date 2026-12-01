@@ -1,0 +1,11 @@
+name: Blue Lagoon
+category: cocktail
+description: Vodka and blue orange liqueur topped with lemonade.
+main_ingredients:
+- vodka
+- blue curacao
+- lemonade
+tags:
+- alcoholic
+images: []
+verified: false

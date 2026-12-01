@@ -1,0 +1,10 @@
+name: Non-Alcoholic Wine
+category: wine
+aliases:
+- name: Alcohol-free wine
+- name: Sparkling grape juice
+description: A wine-style drink with little or no alcohol.
+main_ingredients:
+- grapes
+images: []
+verified: false

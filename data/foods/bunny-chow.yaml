@@ -1,0 +1,14 @@
+name: Bunny Chow
+category: street-food
+aliases:
+- name: Bunny
+eaten_in:
+- ZA
+description: A hollowed-out loaf of bread filled with curry.
+main_ingredients:
+- bread
+- curry
+- mutton
+- potato
+images: []
+verified: false

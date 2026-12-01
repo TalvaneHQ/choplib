@@ -1,0 +1,12 @@
+name: Hot Dog
+category: sandwich
+description: A sausage in a long soft bun with mustard, ketchup and onions.
+main_ingredients:
+- sausage
+- bun
+- mustard
+- ketchup
+tags:
+- american
+images: []
+verified: false

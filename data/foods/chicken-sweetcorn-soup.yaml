@@ -1,0 +1,14 @@
+name: Chicken and Sweetcorn Soup
+category: soup
+aliases:
+- name: Sweetcorn soup
+- name: Chicken corn soup
+description: A thick soup of chicken, sweetcorn and egg ribbons.
+main_ingredients:
+- chicken
+- sweetcorn
+- egg
+tags:
+- chinese
+images: []
+verified: false

@@ -1,0 +1,11 @@
+name: Cupcake
+category: dessert
+description: A small sponge cake topped with icing.
+main_ingredients:
+- flour
+- sugar
+- egg
+- butter
+- icing
+images: []
+verified: false

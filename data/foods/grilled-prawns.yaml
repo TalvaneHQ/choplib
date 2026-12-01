@@ -1,0 +1,14 @@
+name: Grilled Prawns
+category: protein
+aliases:
+- name: Grilled shrimp
+- name: Garlic prawns
+- name: King prawns
+description: Large prawns grilled with garlic and butter.
+main_ingredients:
+- prawns
+- garlic
+- butter
+- lemon
+images: []
+verified: false

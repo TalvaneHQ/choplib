@@ -1,0 +1,14 @@
+name: French Onion Soup
+category: soup
+aliases:
+- name: Onion soup
+description: A soup of slowly browned onions in beef stock, topped with toasted bread and cheese.
+main_ingredients:
+- onion
+- beef stock
+- bread
+- cheese
+tags:
+- french
+images: []
+verified: false

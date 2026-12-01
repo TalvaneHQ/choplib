@@ -1,0 +1,12 @@
+name: Orange Soda
+category: soft-drink
+aliases:
+- name: Orange soft drink
+- name: Fizzy orange
+description: A sweet fizzy drink flavoured with orange.
+main_ingredients:
+- carbonated water
+- sugar
+- orange flavour
+images: []
+verified: false

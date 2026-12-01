@@ -1,0 +1,9 @@
+name: Scotch Egg
+category: snack
+description: A boiled egg wrapped in sausage meat, breaded and fried.
+main_ingredients:
+- egg
+- sausage meat
+- breadcrumbs
+images: []
+verified: false

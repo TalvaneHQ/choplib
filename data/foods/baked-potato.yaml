@@ -1,0 +1,12 @@
+name: Baked Potato
+category: side
+aliases:
+- name: Jacket potato
+description: A whole potato baked in its skin and served with butter or a filling.
+main_ingredients:
+- potato
+- butter
+tags:
+- vegetarian
+images: []
+verified: false

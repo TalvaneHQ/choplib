@@ -1,0 +1,14 @@
+name: Chichinga
+category: street-food
+aliases:
+- name: Kyinkyinga
+eaten_in:
+- GH
+description: Skewers of beef or chicken coated in spicy groundnut powder and grilled.
+main_ingredients:
+- beef
+- groundnut powder
+- pepper
+- onion
+images: []
+verified: false

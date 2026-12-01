@@ -1,0 +1,22 @@
+name: Mafé
+category: stew
+aliases:
+- name: Maafe
+- name: Domoda
+- name: Tigadegena
+eaten_in:
+- SN
+- ML
+- GM
+- GN
+- MR
+description: Meat simmered in a thick peanut and tomato sauce.
+main_ingredients:
+- beef
+- peanut butter
+- tomato
+- onion
+served_with:
+- white-rice
+images: []
+verified: false

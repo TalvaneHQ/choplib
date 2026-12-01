@@ -1,0 +1,14 @@
+name: Mixed Grill
+category: protein
+aliases:
+- name: Grill platter
+description: A platter of several grilled meats such as steak, chicken, sausage and lamb chops.
+main_ingredients:
+- beef
+- chicken
+- sausage
+- lamb
+served_with:
+- french-fries
+images: []
+verified: false

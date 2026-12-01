@@ -1,0 +1,9 @@
+name: Ice Cream
+category: dessert
+description: Frozen sweetened cream, served in scoops in flavours such as vanilla, chocolate and strawberry.
+main_ingredients:
+- cream
+- milk
+- sugar
+images: []
+verified: false

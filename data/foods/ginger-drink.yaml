@@ -1,0 +1,21 @@
+name: Ginger Drink
+category: drink
+aliases:
+- name: Ginger juice
+- name: Gnamakoudji
+eaten_in:
+- NG
+- GH
+- CI
+- SN
+- ML
+- BF
+- GN
+description: A sharp, spicy drink of fresh ginger blended with water, sugar and often pineapple or lemon.
+main_ingredients:
+- ginger
+- sugar
+- pineapple
+- lemon
+images: []
+verified: false
