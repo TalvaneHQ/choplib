@@ -2,27 +2,537 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ChopLib API</title>
-<style>
-  body { font: 16px/1.6 system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; color: #222; }
-  code { background: #f3f0ea; padding: .1rem .3rem; border-radius: 4px; }
-  h1 { margin-bottom: 0; } p.sub { margin-top: .2rem; color: #666; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ChopLib: an open catalogue of dishes and drinks</title>
+<meta name="description" content="Search an open catalogue of dishes and drinks with names, other names and freely reusable images. Use it in any app, or add what is missing.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/theme.js"></script>
+<script src="assets/app.js" defer></script>
 </head>
 <body>
-<h1>ChopLib</h1>
-<p class="sub">An open catalogue of dishes and drinks, with names and freely reusable images. An open source project by Talvane.</p>
-<h2>Endpoints</h2>
-<ul>
-  <li><code>api/v1/search-index.json</code>: everything an autocomplete needs</li>
-  <li><code>api/v1/foods.json</code>: every dish in full</li>
-  <li><code>api/v1/foods/&lt;slug&gt;.json</code>: one dish, e.g. <a href="api/v1/foods/amala.json">amala</a></li>
-  <li><code>api/v1/categories.json</code></li>
-  <li><code>api/v1/meta.json</code>: version, count, licence</li>
-</ul>
-<h2>Packages</h2>
-<p><code>pip install choplib</code> and <code>npm install choplib</code></p>
-<p>Data: CC0. Images: CC0 or public domain. Contribute on <a href="https://github.com/TalvaneHQ/choplib">GitHub</a>.</p>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-plate" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="13.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 20 20"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 20 20"><path d="m4.5 10.5 3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 20 20"><rect x="7" y="7" width="9.5" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 4.5H6a1.5 1.5 0 0 0-1.5 1.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-out" viewBox="0 0 20 20"><path d="M7.5 5.5h7v7M14 6l-8.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 20 20"><path d="m8 5.5 4.5 4.5L8 14.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M4.7 15.3l1.4-1.4M13.9 6.1l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 20 20"><path d="M16 11.5A6.5 6.5 0 0 1 8.5 4a6.5 6.5 0 1 0 7.5 7.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="app">
+  <header class="top">
+    <button class="icon-btn top__menu" type="button" id="menu-btn" aria-controls="side" aria-expanded="false" aria-label="Open navigation">
+      <svg width="20" height="20"><use href="#i-menu"/></svg>
+    </button>
+    <a class="brand" href="#/">
+      <svg class="brand__mark" width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="currentColor"/><circle cx="24" cy="24" r="13" fill="none" stroke="var(--ground)" stroke-width="3"/></svg>
+      <span class="brand__name">ChopLib</span>
+    </a>
+    <button class="search-btn" type="button" id="search-btn" aria-haspopup="dialog">
+      <svg width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg>
+      <span class="search-btn__label">Search dishes and drinks</span>
+      <kbd class="search-btn__key" id="search-key">Ctrl K</kbd>
+    </button>
+    <div class="top__end">
+      <a class="top__link" href="#/contribute">Contribute</a>
+      <a class="top__link" id="repo-link" href="https://github.com/TalvaneHQ/choplib" rel="noopener" >GitHub</a>
+      <button class="icon-btn" type="button" id="theme-btn" aria-label="Switch to dark theme">
+        <svg width="20" height="20" aria-hidden="true"><use id="theme-icon" href="#i-moon"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="side" id="side" aria-label="Site">
+    <nav class="nav" aria-label="Main">
+      <h2 class="nav__group">Catalogue</h2>
+      <ul class="nav__list">
+        <li><a class="nav__item" href="#/" data-nav="/"><span>All dishes and drinks</span><span class="nav__count" id="count-all"></span></a></li>
+      </ul>
+      <h2 class="nav__group">Food</h2>
+      <ul class="nav__list" id="nav-food"></ul>
+      <h2 class="nav__group">Drinks</h2>
+      <ul class="nav__list" id="nav-drinks"></ul>
+      <h2 class="nav__group">Contribute</h2>
+      <ul class="nav__list">
+        <li><a class="nav__item" href="#/contribute" data-nav="/contribute"><span>Ways to help</span></a></li>
+        <li><a class="nav__item" href="#/contribute/dish" data-nav="/contribute/dish"><span>Add a dish or drink</span></a></li>
+        <li><a class="nav__item" href="#/contribute/photo" data-nav="/contribute/photo"><span>Add a photo</span></a></li>
+        <li><a class="nav__item" href="#/contribute/check" data-nav="/contribute/check"><span>Check a record</span></a></li>
+      </ul>
+      <h2 class="nav__group">Developers</h2>
+      <ul class="nav__list">
+        <li><a class="nav__item" href="#/docs/quickstart" data-nav="/docs/quickstart"><span>Quickstart</span></a></li>
+        <li><a class="nav__item" href="#/docs/api" data-nav="/docs/api"><span>API reference</span></a></li>
+      </ul>
+    </nav>
+    <p class="side__foot">Data CC0. Code MIT.<br>An open source project by Talvane.</p>
+  </aside>
+
+  <main class="main" id="main" tabindex="-1">
+    <noscript>
+      <div class="page page--doc">
+        <h1>ChopLib</h1>
+        <p>An open catalogue of dishes and drinks, with names and freely reusable images. This site needs JavaScript to search the catalogue. The data itself is plain JSON: <a href="api/v1/foods.json">api/v1/foods.json</a>.</p>
+      </div>
+    </noscript>
+
+    <!-- Rendered by app.js: catalogue and dish pages -->
+    <div id="view"></div>
+
+    <!-- Ways to help -->
+    <section class="page page--doc" data-view="/contribute" data-title="Contribute" hidden>
+      <h1>Help finish the catalogue</h1>
+      <p class="lead">Every record starts without a photo and unchecked. You do not need to write code to fix that. Pick one job; each takes a few minutes.</p>
+      <ul class="jobs">
+        <li>
+          <a class="job" href="#/contribute/photo">
+            <span class="job__body"><span class="job__title">Add a photo</span><span class="job__text">Took a picture of a dish? Give it to everyone. <span id="need-photo-count"></span></span></span>
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-chev"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="job" href="#/contribute/check">
+            <span class="job__body"><span class="job__title">Check a record</span><span class="job__text">You know this dish well. Confirm its names and description, or say what is wrong. <span id="need-check-count"></span></span></span>
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-chev"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="job" href="#/contribute/dish">
+            <span class="job__body"><span class="job__title">Add a dish or drink</span><span class="job__text">Searched for something and it was not there? Add it.</span></span>
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-chev"/></svg>
+          </a>
+        </li>
+      </ul>
+      <h2>How a contribution travels</h2>
+      <ol class="steps">
+        <li><strong>You fill in a short form here.</strong> It checks the details as you type, so nothing bounces later.</li>
+        <li><strong>GitHub opens with everything filled in.</strong> You press one button to send it. A free GitHub account is needed.</li>
+        <li><strong>Automatic checks run, then a maintainer reviews.</strong> Nothing reaches apps until a person has approved it.</li>
+        <li><strong>It is published.</strong> Every app using ChopLib gets it with the next release.</li>
+      </ol>
+      <h2>What we cannot accept</h2>
+      <p>Photos from Unsplash, Pexels, Pixabay, Google Images, Instagram or restaurant websites. They are free to look at, but their terms do not let us pass them on in a library. Send photos you took, or images already marked CC0 or public domain.</p>
+      <p>Everything you contribute is released under <a href="#/docs/api?at=licence">CC0</a>, so any app can use it without asking.</p>
+    </section>
+
+    <!-- Add a dish -->
+    <section class="page page--form" data-view="/contribute/dish" data-title="Add a dish or drink" hidden>
+      <div class="form-col">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="#/contribute">Contribute</a><span aria-hidden="true">/</span><span>Add a dish or drink</span></nav>
+        <h1>Add a dish or drink</h1>
+        <p class="lead">Only the name and category are required. Everything else helps people find it.</p>
+
+        <form id="dish-form" novalidate>
+          <div class="field">
+            <label for="d-name">Name</label>
+            <input class="input" id="d-name" name="name" type="text" maxlength="80" autocomplete="off" required aria-describedby="d-name-msg">
+            <p class="field__msg" id="d-name-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="d-category">Category</label>
+            <select class="input" id="d-category" name="category" required aria-describedby="d-category-msg">
+              <option value="">Choose a category</option>
+            </select>
+            <p class="field__msg" id="d-category-msg" aria-live="polite"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Other names <span class="optional">optional</span></legend>
+            <p class="field__hint" id="d-aliases-hint">Names people search for: spellings, local names, names in other languages.</p>
+            <div id="d-aliases" class="rows"></div>
+            <button class="btn btn--quiet" type="button" id="d-alias-add"><svg width="18" height="18" aria-hidden="true"><use href="#i-plus"/></svg>Add another name</button>
+          </fieldset>
+
+          <div class="field">
+            <label for="d-country">Where is it commonly eaten? <span class="optional">optional</span></label>
+            <p class="field__hint" id="d-country-hint">Where it is eaten, not where it comes from. Leave empty if it is eaten worldwide, like pizza or cola.</p>
+            <div class="tokens" id="d-country-tokens"></div>
+            <input class="input" id="d-country" type="text" list="country-list" autocomplete="off" placeholder="Type a country, e.g. Ghana" aria-describedby="d-country-hint d-country-msg">
+            <p class="field__msg" id="d-country-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="d-description">Description <span class="optional">optional</span></label>
+            <p class="field__hint" id="d-description-hint">One or two plain sentences: what it is and what it is made from.</p>
+            <textarea class="input" id="d-description" name="description" rows="3" maxlength="400" aria-describedby="d-description-hint d-description-msg"></textarea>
+            <p class="field__msg field__msg--count" id="d-description-msg" aria-live="polite"><span></span><span id="d-description-count">0 / 400</span></p>
+          </div>
+
+          <div class="field">
+            <label for="d-ingredients">Main ingredients <span class="optional">optional</span></label>
+            <p class="field__hint" id="d-ingredients-hint">Separate with commas.</p>
+            <input class="input" id="d-ingredients" name="ingredients" type="text" autocomplete="off" placeholder="rice, black-eyed beans, sorghum leaves" aria-describedby="d-ingredients-hint d-ingredients-msg">
+            <p class="field__msg" id="d-ingredients-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="d-served">Usually served with <span class="optional">optional</span></label>
+            <p class="field__hint" id="d-served-hint">Pick dishes that are already in ChopLib.</p>
+            <div class="tokens" id="d-served-tokens"></div>
+            <input class="input" id="d-served" type="text" list="dish-list" autocomplete="off" placeholder="Type a dish, e.g. Shito" aria-describedby="d-served-hint d-served-msg">
+            <p class="field__msg" id="d-served-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="d-tags">Tags <span class="optional">optional</span></label>
+            <p class="field__hint" id="d-tags-hint">Short words such as breakfast, vegetarian, italian. Separate with commas.</p>
+            <input class="input" id="d-tags" name="tags" type="text" autocomplete="off" aria-describedby="d-tags-hint d-tags-msg">
+            <p class="field__msg" id="d-tags-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="form-end">
+            <button class="btn btn--primary" type="submit">Continue on GitHub<svg width="18" height="18" aria-hidden="true"><use href="#i-out"/></svg></button>
+            <button class="btn btn--quiet" type="reset">Clear the form</button>
+          </div>
+          <p class="form-note">GitHub opens in a new tab with the file ready. You need a free GitHub account.</p>
+        </form>
+
+        <div class="handoff" id="dish-handoff" hidden tabindex="-1">
+          <h2>Two clicks left, on GitHub</h2>
+          <ol class="steps">
+            <li>Press <strong>Commit changes</strong>. If GitHub offers to fork the repository, accept.</li>
+            <li>Press <strong>Create pull request</strong>, twice.</li>
+            <li>Checks run in a minute or two. A maintainer reviews it after that.</li>
+          </ol>
+          <p>GitHub did not open? <a id="dish-handoff-link" href="#" rel="noopener" target="_blank">Open it here</a>.</p>
+          <div class="form-end">
+            <button class="btn" type="button" id="dish-again">Add another</button>
+            <a class="btn btn--quiet" href="#/">Back to the catalogue</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="preview" aria-label="Preview">
+        <div class="preview__card" aria-hidden="true">
+          <span class="plate plate--lg"><svg><use href="#i-plate"/></svg></span>
+          <div>
+            <p class="preview__name" id="pv-name">Your dish</p>
+            <p class="preview__meta" id="pv-meta">Category</p>
+          </div>
+        </div>
+        <div class="code">
+          <div class="code__bar"><span id="pv-file">data/foods/your-dish.yaml</span><button class="code__copy" type="button" data-copy="#pv-yaml">Copy</button></div>
+          <pre><code id="pv-yaml"></code></pre>
+        </div>
+        <p class="preview__note">This file is what you will propose. Nothing is sent until you confirm on GitHub.</p>
+      </aside>
+    </section>
+
+    <!-- Add a photo -->
+    <section class="page page--form" data-view="/contribute/photo" data-title="Add a photo" hidden>
+      <div class="form-col">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="#/contribute">Contribute</a><span aria-hidden="true">/</span><span>Add a photo</span></nav>
+        <h1>Add a photo</h1>
+        <p class="lead">Only send an image you have the right to give away. You attach the file itself on GitHub, in the next step.</p>
+
+        <form id="photo-form" novalidate>
+          <div class="field">
+            <label for="p-dish">Which dish or drink?</label>
+            <input class="input" id="p-dish" type="text" list="dish-list" autocomplete="off" required aria-describedby="p-dish-msg">
+            <p class="field__msg" id="p-dish-msg" aria-live="polite"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>What kind of image is it?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="kind" value="photo" checked><span><strong>A photo</strong><span>Taken with a camera or phone.</span></span></label>
+              <label class="choice"><input type="radio" name="kind" value="illustration"><span><strong>An illustration</strong><span>Drawn or painted.</span></span></label>
+              <label class="choice"><input type="radio" name="kind" value="ai-generated"><span><strong>AI-generated</strong><span>Accepted only if it truly looks like the dish. It is labelled, so apps can leave it out.</span></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Where does it come from?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="origin" value="mine" checked><span><strong>I made it myself</strong><span>You release it under CC0, so anyone can use it.</span></span></label>
+              <label class="choice"><input type="radio" name="origin" value="found"><span><strong>It is already CC0 or public domain online</strong><span>For example on Wikimedia Commons.</span></span></label>
+            </div>
+          </fieldset>
+
+          <div id="p-found" hidden>
+            <div class="field">
+              <label for="p-license">Which licence does its page state?</label>
+              <select class="input" id="p-license">
+                <option value="CC0-1.0">CC0 1.0</option>
+                <option value="public-domain">Public domain</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p-source">Link to the page where you found it</label>
+              <p class="field__hint" id="p-source-hint">The page must state the licence. Must start with https://</p>
+              <input class="input" id="p-source" type="url" inputmode="url" maxlength="300" autocomplete="off" placeholder="https://commons.wikimedia.org/wiki/File:..." aria-describedby="p-source-hint p-source-msg">
+              <p class="field__msg" id="p-source-msg" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="p-credit">Who should be credited?</label>
+            <p class="field__hint" id="p-credit-hint">Your name, a nickname, or the original author. Shown as a courtesy; apps are not required to show it.</p>
+            <input class="input" id="p-credit" type="text" maxlength="80" autocomplete="name" required aria-describedby="p-credit-hint p-credit-msg">
+            <p class="field__msg" id="p-credit-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="p-alt">Describe what the image shows <span class="optional">optional</span></label>
+            <p class="field__hint" id="p-alt-hint">For people who cannot see it. Example: Waakye with shito, gari and a boiled egg.</p>
+            <input class="input" id="p-alt" type="text" maxlength="160" autocomplete="off" aria-describedby="p-alt-hint p-alt-msg">
+            <p class="field__msg" id="p-alt-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="note">
+            <p><strong>The file:</strong> JPEG, PNG or WebP, at least 400 pixels on its shortest side, under 10 MB. Location and other hidden data are removed before it is published, so it is safe to send straight from a phone.</p>
+          </div>
+
+          <div class="form-end">
+            <button class="btn btn--primary" type="submit">Continue on GitHub<svg width="18" height="18" aria-hidden="true"><use href="#i-out"/></svg></button>
+          </div>
+          <p class="form-note">GitHub opens in a new tab with these details filled in. You need a free GitHub account.</p>
+        </form>
+
+        <div class="handoff" id="photo-handoff" hidden tabindex="-1">
+          <h2>Now attach the image, on GitHub</h2>
+          <ol class="steps">
+            <li>Drag your image into the <strong>Image</strong> box, or paste it. Wait for the upload to finish.</li>
+            <li>Tick the box confirming you may give the image away.</li>
+            <li>Press <strong>Create</strong>. A maintainer checks it and adds it to the record.</li>
+          </ol>
+          <p>GitHub did not open? <a id="photo-handoff-link" href="#" rel="noopener" target="_blank">Open it here</a>.</p>
+          <div class="form-end">
+            <button class="btn" type="button" id="photo-again">Add another photo</button>
+            <a class="btn btn--quiet" href="#/">Back to the catalogue</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="preview" aria-label="Rules">
+        <h2 class="preview__title">Accepted</h2>
+        <ul class="ticks">
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>A photo you took yourself</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>An illustration you drew yourself</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>An image already marked CC0 or public domain, with a link to its page</li>
+        </ul>
+        <h2 class="preview__title">Not accepted</h2>
+        <ul class="ticks ticks--no">
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>Unsplash, Pexels, Pixabay</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>Google Images, Instagram</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>Restaurant websites and menus</li>
+        </ul>
+        <p class="preview__note">Those sites let you view and use their pictures, but not pass them on inside a library like this one.</p>
+      </aside>
+    </section>
+
+    <!-- Check a record -->
+    <section class="page page--form" data-view="/contribute/check" data-title="Check a record" hidden>
+      <div class="form-col">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="#/contribute">Contribute</a><span aria-hidden="true">/</span><span>Check a record</span></nav>
+        <h1>Check a record</h1>
+        <p class="lead">Records start unchecked. If you know a dish well, read its record and tell us whether it is right.</p>
+
+        <form id="check-form" novalidate>
+          <div class="field">
+            <label for="c-dish">Which dish or drink?</label>
+            <input class="input" id="c-dish" type="text" list="dish-list" autocomplete="off" required aria-describedby="c-dish-msg">
+            <p class="field__msg" id="c-dish-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="record" id="c-record" hidden></div>
+
+          <fieldset class="field">
+            <legend>Is the record right?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="verdict" value="correct" checked><span><strong>Yes, everything is right</strong><span>The name, other names and description are correct.</span></span></label>
+              <label class="choice"><input type="radio" name="verdict" value="change"><span><strong>Something needs changing</strong><span>A wrong name, a missing name, a description that is off.</span></span></label>
+            </div>
+          </fieldset>
+
+          <div class="field" id="c-change-field" hidden>
+            <label for="c-change">What should change?</label>
+            <p class="field__hint" id="c-change-hint">Be specific. Example: add the other name Tuwo; it is also eaten in Niger.</p>
+            <textarea class="input" id="c-change" rows="4" maxlength="1000" aria-describedby="c-change-hint c-change-msg"></textarea>
+            <p class="field__msg" id="c-change-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="c-know">How do you know this dish? <span class="optional">optional</span></label>
+            <p class="field__hint" id="c-know-hint">Example: I grew up eating it in Ibadan. It helps the maintainer trust the check.</p>
+            <input class="input" id="c-know" type="text" maxlength="200" autocomplete="off" aria-describedby="c-know-hint">
+          </div>
+
+          <div class="form-end">
+            <button class="btn btn--primary" type="submit">Continue on GitHub<svg width="18" height="18" aria-hidden="true"><use href="#i-out"/></svg></button>
+          </div>
+          <p class="form-note">GitHub opens in a new tab with your answer filled in. You need a free GitHub account.</p>
+        </form>
+
+        <div class="handoff" id="check-handoff" hidden tabindex="-1">
+          <h2>One click left, on GitHub</h2>
+          <ol class="steps">
+            <li>Read what was filled in, then press <strong>Create</strong>.</li>
+            <li>A maintainer updates the record and marks it checked.</li>
+          </ol>
+          <p>GitHub did not open? <a id="check-handoff-link" href="#" rel="noopener" target="_blank">Open it here</a>.</p>
+          <div class="form-end">
+            <button class="btn" type="button" id="check-again">Check another</button>
+            <a class="btn btn--quiet" href="#/">Back to the catalogue</a>
+          </div>
+        </div>
+      </div>
+      <aside class="preview" aria-label="What to check">
+        <h2 class="preview__title">What to look at</h2>
+        <ul class="ticks">
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>The name is spelled the way people write it</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Other names really mean this dish</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>The description would make sense to someone who eats it</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>The countries are places where it is commonly eaten</li>
+        </ul>
+        <p class="preview__note">We record where a dish is eaten, not where it comes from. That debate stays at the dinner table.</p>
+      </aside>
+    </section>
+
+    <!-- Quickstart -->
+    <section class="page page--doc" data-view="/docs/quickstart" data-title="Quickstart" hidden>
+      <h1>Quickstart</h1>
+      <p class="lead">Give your users a dish picker that already knows the menu. No API key, no sign-up, no rate limit.</p>
+
+      <h2>Try it</h2>
+      <p>This is the whole idea. Type a few letters, the way someone building a menu would.</p>
+      <div class="demo">
+        <label class="demo__label" for="demo-input">Add an item to your menu</label>
+        <input class="input" id="demo-input" type="text" autocomplete="off" placeholder="ama" role="combobox" aria-expanded="false" aria-controls="demo-list" aria-autocomplete="list">
+        <ul class="demo__list" id="demo-list" role="listbox" aria-label="Suggestions"></ul>
+        <p class="demo__out" id="demo-out" aria-live="polite">Your app would save the slug shown next to each suggestion.</p>
+      </div>
+
+      <h2>In any app that can fetch JSON</h2>
+      <p>Load the search index once, cache it, and filter it as the user types. It is small enough to keep in memory.</p>
+      <div class="code">
+        <div class="code__bar"><span>JavaScript</span><button class="code__copy" type="button" data-copy="#qs-fetch">Copy</button></div>
+        <pre><code id="qs-fetch"></code></pre>
+      </div>
+
+      <h2>Python and Django</h2>
+      <div class="code">
+        <div class="code__bar"><span>Terminal</span><button class="code__copy" type="button" data-copy="#qs-pip">Copy</button></div>
+        <pre><code id="qs-pip">pip install choplib</code></pre>
+      </div>
+      <div class="code">
+        <div class="code__bar"><span>Python</span><button class="code__copy" type="button" data-copy="#qs-py">Copy</button></div>
+        <pre><code id="qs-py">import choplib
+
+choplib.search("ama")                    # [Food(name='Amala', ...)]
+choplib.search("koose")                  # finds Akara by another name
+choplib.search("soup", country="GH")     # only what is eaten in Ghana
+food = choplib.get("amala")</code></pre>
+      </div>
+
+      <h2>JavaScript and TypeScript</h2>
+      <div class="code">
+        <div class="code__bar"><span>Terminal</span><button class="code__copy" type="button" data-copy="#qs-npm">Copy</button></div>
+        <pre><code id="qs-npm">npm install choplib</code></pre>
+      </div>
+      <div class="code">
+        <div class="code__bar"><span>JavaScript</span><button class="code__copy" type="button" data-copy="#qs-js">Copy</button></div>
+        <pre><code id="qs-js">import { search, get } from "choplib";
+
+search("ama");                           // [{ slug: "amala", name: "Amala", ... }]
+search("soup", { country: "GH" });
+const food = get("amala");</code></pre>
+      </div>
+      <p>Both packages carry the data inside them. They make no network calls and work offline.</p>
+
+      <h2>Save the slug</h2>
+      <p>When someone adds a dish to their menu, store its <code>slug</code> next to your own copy of the name and image. The slug lets you pull improvements later, and your user can still swap in their own photo.</p>
+
+      <h2>Choosing which images to show</h2>
+      <p>Every image says whether it is a <code>photo</code>, an <code>illustration</code> or <code>ai-generated</code>. If your app should only show real photographs, filter on <code>kind</code>.</p>
+    </section>
+
+    <!-- API reference -->
+    <section class="page page--doc" data-view="/docs/api" data-title="API reference" hidden>
+      <h1>API reference</h1>
+      <p class="lead">Plain JSON files, rebuilt whenever a contribution is approved. Read-only, with no key.</p>
+
+      <h2>Endpoints</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">File</th><th scope="col">What it holds</th></tr></thead>
+          <tbody>
+            <tr><td><a href="api/v1/search-index.json"><code>api/v1/search-index.json</code></a></td><td>Names, other names, category and thumbnail for every record. Everything an autocomplete needs.</td></tr>
+            <tr><td><a href="api/v1/foods.json"><code>api/v1/foods.json</code></a></td><td>Every record in full.</td></tr>
+            <tr><td><a href="api/v1/foods/amala.json"><code>api/v1/foods/&lt;slug&gt;.json</code></a></td><td>One record.</td></tr>
+            <tr><td><a href="api/v1/categories.json"><code>api/v1/categories.json</code></a></td><td>Category slugs and their names.</td></tr>
+            <tr><td><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a></td><td>Version, record count, build time and licence.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Base URL: <code id="api-base"></code></p>
+
+      <h2>A record</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><code>slug</code></td><td>Stable identifier. Save this in your app.</td></tr>
+            <tr><td><code>name</code></td><td>The most common name.</td></tr>
+            <tr><td><code>category</code></td><td>One category slug.</td></tr>
+            <tr><td><code>aliases</code></td><td>Other names, each with an optional <code>language</code>.</td></tr>
+            <tr><td><code>eaten_in</code></td><td>Country codes where it is commonly eaten. Missing means eaten worldwide.</td></tr>
+            <tr><td><code>description</code></td><td>One or two plain sentences.</td></tr>
+            <tr><td><code>main_ingredients</code></td><td>A short list of words.</td></tr>
+            <tr><td><code>served_with</code></td><td>Slugs of other records.</td></tr>
+            <tr><td><code>tags</code></td><td>Short labels such as <code>breakfast</code> or <code>italian</code>.</td></tr>
+            <tr><td><code>images</code></td><td>Each has <code>kind</code>, <code>license</code>, <code>credit</code> and <code>urls</code> in three sizes.</td></tr>
+            <tr><td><code>verified</code></td><td><code>true</code> once someone who knows the dish has checked the record.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Country filters and worldwide dishes</h2>
+      <p>A record with no <code>eaten_in</code>, such as pizza or cola, is eaten worldwide. The packages keep it in results for any country filter. Do the same if you filter the JSON yourself.</p>
+
+      <h2>Text is plain text</h2>
+      <p>Records never contain HTML, links, template syntax or spreadsheet formulas; the checks refuse them. Still, treat every field as text and let your framework escape it, as you would with any outside data.</p>
+
+      <h2 id="licence">Licence</h2>
+      <p>The data is released under CC0 1.0. Images are CC0 or public domain. You can use both in commercial apps without credit. Credit is recorded on each image and showing it is a kindness, not a condition. The code is MIT.</p>
+    </section>
+
+    <footer class="foot">
+      <p>ChopLib is an open source project by Talvane. Data CC0, code MIT.</p>
+      <p><a id="foot-repo" href="https://github.com/TalvaneHQ/choplib" rel="noopener">GitHub</a><a href="#/docs/api">API</a><a href="#/contribute">Contribute</a></p>
+    </footer>
+  </main>
+</div>
+
+<dialog class="palette" id="palette" aria-label="Search">
+  <div class="palette__head">
+    <svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg>
+    <input id="palette-input" type="text" autocomplete="off" spellcheck="false" placeholder="Search dishes, drinks and pages" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search">
+    <button class="palette__esc" type="button" id="palette-close">Esc</button>
+  </div>
+  <ul class="palette__list" id="palette-list" role="listbox" aria-label="Results"></ul>
+  <p class="palette__foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span></p>
+</dialog>
+
+<datalist id="dish-list"></datalist>
+<datalist id="country-list"></datalist>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 </body>
 </html>
